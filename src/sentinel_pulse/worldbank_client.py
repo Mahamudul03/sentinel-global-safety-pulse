@@ -50,15 +50,16 @@ def parse_worldbank_payload(payload: object) -> dict[str, dict[str, object]]:
 
 
 def fetch_worldbank_homicides(timeout: int = 35) -> dict[str, dict[str, object]]:
-    """Fetch live historical homicide rates per 100k across countries, with priority fallback."""
+    """Fetch live historical homicide rates per 100k, merging priority nations with global series."""
+    merged: dict[str, dict[str, object]] = {}
     for url in (WB_URL, WB_PRIORITY_URL):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 payload = json.loads(resp.read().decode("utf-8", "replace"))
-            parsed = parse_worldbank_payload(payload)
-            if parsed:
-                return parsed
+            merged.update(parse_worldbank_payload(payload))
         except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
             LOGGER.debug("World Bank endpoint %s failed: %s", url, exc)
-    raise TimeoutError("World Bank homicide indicator endpoints unavailable")
+    if not merged:
+        raise TimeoutError("World Bank homicide indicator endpoints unavailable")
+    return merged

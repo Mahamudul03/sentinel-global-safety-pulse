@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-14T08:33:54Z",
+  "generated_utc": "2026-12-14T09:10:29Z",
   "gdelt_source": "cached",
   "news_sources": {
     "mode": "cached"
   },
   "worldbank_status": "cached",
   "counts": {
-    "map_events": 54,
-    "gdelt_events": 43,
-    "news_articles": 113,
+    "map_events": 76,
+    "gdelt_events": 65,
+    "news_articles": 111,
     "community_reports": 0,
     "emergency_countries": 24,
     "worldbank_countries": 77
@@ -32,7 +32,7 @@
   "trending_keywords": [
     {
       "keyword": "forest",
-      "count": 16,
+      "count": 18,
       "kind": "adaptive"
     },
     {
@@ -41,63 +41,63 @@
       "kind": "adaptive"
     },
     {
+      "keyword": "shooting",
+      "count": 14,
+      "kind": "adaptive"
+    },
+    {
       "keyword": "australia",
-      "count": 15,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "china",
-      "count": 11,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "attack",
-      "count": 10,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "iran",
-      "count": 8,
+      "count": 14,
       "kind": "adaptive"
     },
     {
       "keyword": "bondi",
-      "count": 8,
+      "count": 11,
       "kind": "adaptive"
     },
     {
-      "keyword": "earthquake",
+      "keyword": "china",
+      "count": 10,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "year",
+      "count": 9,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "police",
       "count": 7,
+      "kind": "base"
+    },
+    {
+      "keyword": "india",
+      "count": 7,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "anniversary",
+      "count": 7,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "south",
+      "count": 7,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "killing",
+      "count": 6,
       "kind": "adaptive"
     },
     {
       "keyword": "killed",
-      "count": 7,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "shooting",
       "count": 6,
       "kind": "adaptive"
     },
     {
-      "keyword": "chef",
+      "keyword": "earthquake",
       "count": 6,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "indian",
-      "count": 6,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "india",
-      "count": 6,
-      "kind": "adaptive"
-    },
-    {
-      "keyword": "dies",
-      "count": 5,
       "kind": "adaptive"
     }
   ],

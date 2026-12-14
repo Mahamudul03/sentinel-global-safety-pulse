@@ -1,6 +1,6 @@
 [
   {
-    "id": "rss-prothomalo_en-1916911",
+    "id": "rss-prothomalo_en-3973276",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -30,7 +30,7 @@
     "severity": 68
   },
   {
-    "id": "rss-aljazeera-6114476",
+    "id": "rss-aljazeera-9057640",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -60,7 +60,7 @@
     "severity": 68
   },
   {
-    "id": "rss-aljazeera-2326462",
+    "id": "rss-aljazeera-989454",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -90,7 +90,37 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-8132356",
+    "id": "rss-bbc_world-7298970",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+    "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+    "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T01:45:17Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-918376",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -120,37 +150,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_world-2249461",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T19:22:18Z",
-    "category": "violent_assault",
-    "safety_matched": true,
-    "keywords": [
-      "killing"
-    ],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 68
-  },
-  {
-    "id": "rss-bbc_asia-2249461",
+    "id": "rss-bbc_asia-4612407",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -180,7 +180,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_world-6314942",
+    "id": "rss-bbc_world-4589557",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -210,7 +210,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-6314942",
+    "id": "rss-bbc_asia-4589557",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -240,7 +240,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-9908937",
+    "id": "rss-bbc_asia-5877796",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -270,7 +270,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-6319136",
+    "id": "rss-bbc_asia-8480005",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -300,7 +300,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-770376",
+    "id": "rss-bbc_asia-7168941",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -330,7 +330,7 @@
     "severity": 48
   },
   {
-    "id": "rss-dailystar-7225509",
+    "id": "rss-dailystar-5978103",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -360,7 +360,91 @@
     "severity": 68
   },
   {
-    "id": "rss-prothomalo_en-7763644",
+    "id": "rss-aljazeera-6369626",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "US Measles outbreak hits Amish community",
+    "summary": "US Measles outbreak hits Amish community",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T08:48:35Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-9957752",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+    "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T08:44:45Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-1407636",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+    "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T08:34:18Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-6033404",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -388,7 +472,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-4498208",
+    "id": "rss-bbc_world-3699289",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -416,7 +500,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-1782825",
+    "id": "rss-prothomalo_en-4558957",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -444,7 +528,35 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-6263579",
+    "id": "rss-gdacs-3166824",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "summary": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T08:11:49Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Khartoum, Sudan",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gdacs-4053399",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -472,7 +584,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-5137549",
+    "id": "rss-gdacs-3980728",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -500,7 +612,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-6194992",
+    "id": "rss-gdacs-7421209",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -528,7 +640,7 @@
     "severity": 53
   },
   {
-    "id": "rss-gdacs-6323402",
+    "id": "rss-gdacs-1036478",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -556,7 +668,35 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-1546555",
+    "id": "rss-aljazeera-2821313",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+    "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T07:58:46Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-1551272",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -584,7 +724,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-9035267",
+    "id": "rss-aljazeera-8628540",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -612,7 +752,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-8998628",
+    "id": "rss-aljazeera-549444",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -640,7 +780,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-4302539",
+    "id": "rss-prothomalo_en-9406508",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -668,7 +808,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-1167893",
+    "id": "rss-aljazeera-8652416",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -696,7 +836,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-6588936",
+    "id": "rss-aljazeera-8486809",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -724,7 +864,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-6732867",
+    "id": "rss-aljazeera-9589204",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -752,7 +892,35 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-787390",
+    "id": "rss-bbc_world-974842",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+    "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T06:38:01Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Kyiv, Ukraine",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-2479262",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -780,7 +948,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-3601342",
+    "id": "rss-prothomalo_en-8955004",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -808,7 +976,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-6559583",
+    "id": "rss-prothomalo_en-7925286",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -836,7 +1004,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-9189814",
+    "id": "rss-aljazeera-7986237",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -864,7 +1032,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-8944365",
+    "id": "rss-aljazeera-8980177",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -892,7 +1060,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-723160",
+    "id": "rss-prothomalo_en-4029832",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -920,7 +1088,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-866140",
+    "id": "rss-bbc_world-6646339",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -937,18 +1105,18 @@
     "lon": 116.4074,
     "verification": {
       "tier": "CORROBORATED",
-      "confidence_score": 85,
-      "source_count": 3,
+      "confidence_score": 75,
+      "source_count": 2,
       "domain": "bbc.co.uk",
       "reasons": [
         "Recognized outlet (bbc.co.uk)",
-        "Corroborated across 3 sources"
+        "Corroborated across 2 sources"
       ]
     },
-    "severity": 56
+    "severity": 53
   },
   {
-    "id": "rss-bbc_asia-866140",
+    "id": "rss-bbc_asia-6646339",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -965,18 +1133,18 @@
     "lon": 116.4074,
     "verification": {
       "tier": "CORROBORATED",
-      "confidence_score": 85,
-      "source_count": 3,
+      "confidence_score": 75,
+      "source_count": 2,
       "domain": "bbc.co.uk",
       "reasons": [
         "Recognized outlet (bbc.co.uk)",
-        "Corroborated across 3 sources"
+        "Corroborated across 2 sources"
       ]
     },
-    "severity": 56
+    "severity": 53
   },
   {
-    "id": "rss-aljazeera-7751761",
+    "id": "rss-aljazeera-822748",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -1004,7 +1172,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-1662391",
+    "id": "rss-aljazeera-2965569",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -1032,7 +1200,35 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-880615",
+    "id": "rss-bbc_world-122572",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Somalia's national airline takes off again after 35 years on the ground",
+    "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+    "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T05:18:43Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-5437398",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1060,63 +1256,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-9824352",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "China 5.4-magnitude earthquake kills 39, injures 90 in north-western region",
-    "summary": "",
-    "url": "https://en.prothomalo.com/international/asia/azwz0pqbao",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T04:38:22Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 55,
-      "source_count": 4,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Corroborated across 4 sources"
-      ]
-    },
-    "severity": 59
-  },
-  {
-    "id": "rss-prothomalo_en-9115301",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Bangladesh suffer multi-format sweep in South Africa, final T20 abandoned",
-    "summary": "",
-    "url": "https://en.prothomalo.com/sports/cricket/jsn60wq5ky",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T04:27:27Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-1901802",
+    "id": "rss-aljazeera-4193642",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -1144,7 +1284,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-9353640",
+    "id": "rss-aljazeera-2984167",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -1172,7 +1312,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-3386829",
+    "id": "rss-prothomalo_en-8968014",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -1200,7 +1340,7 @@
     "severity": 50
   },
   {
-    "id": "rss-aljazeera-1016807",
+    "id": "rss-aljazeera-617928",
     "source_id": "aljazeera",
     "source_name": "Al Jazeera",
     "region": "Global",
@@ -1217,130 +1357,18 @@
     "lon": 116.4074,
     "verification": {
       "tier": "CORROBORATED",
-      "confidence_score": 85,
-      "source_count": 3,
+      "confidence_score": 75,
+      "source_count": 2,
       "domain": "aljazeera.com",
       "reasons": [
         "Recognized outlet (aljazeera.com)",
-        "Corroborated across 3 sources"
+        "Corroborated across 2 sources"
       ]
     },
-    "severity": 56
+    "severity": 53
   },
   {
-    "id": "rss-aljazeera-4044035",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "New dawn for Italian football after under-17 World Cup win",
-    "summary": "Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T02:52:21Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-5386625",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Two killed, dozens trapped after Indian coal mine explosion",
-    "summary": "Officials in India&#039;s West Bengal state say 48 workers are feared trapped underground.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T02:15:28Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-161881",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Israeli teens confronted after spitting at Armenian monastery",
-    "summary": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T02:12:27Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-3178867",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Le Pen\u2019s curious far-right campaign in France\u2019s far-flung Mayotte",
-    "summary": "France\u2019s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T02:10:26Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Paris, France",
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-2971540",
+    "id": "rss-bbc_world-7234106",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1368,7 +1396,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-6188825",
+    "id": "rss-gdacs-6268115",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1396,7 +1424,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-3627125",
+    "id": "rss-gdacs-9470139",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1424,7 +1452,35 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-9788697",
+    "id": "rss-bbc_world-9297177",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Should India's bank customers be worried about their money?",
+    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T23:34:11Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-9297177",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -1452,7 +1508,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-8734755",
+    "id": "rss-gdacs-5189937",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1468,19 +1524,19 @@
     "lat": 39.9042,
     "lon": 116.4074,
     "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
       "domain": "gdacs.org",
       "reasons": [
         "Recognized outlet (gdacs.org)",
-        "Corroborated across 2 sources"
+        "Single observed source"
       ]
     },
-    "severity": 53
+    "severity": 50
   },
   {
-    "id": "rss-bbc_world-117547",
+    "id": "rss-bbc_world-5701845",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1508,7 +1564,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-1115254",
+    "id": "rss-bbc_world-9002043",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1536,7 +1592,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-8567982",
+    "id": "rss-bbc_world-2886647",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1564,35 +1620,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-4486472",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "TV actor Lee Majors dies aged 87",
-    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T16:43:12Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-6041369",
+    "id": "rss-gdacs-2247396",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1620,7 +1648,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-5809783",
+    "id": "rss-gdacs-1094661",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1648,7 +1676,7 @@
     "severity": 53
   },
   {
-    "id": "rss-gdacs-3364778",
+    "id": "rss-gdacs-8432894",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1676,7 +1704,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-6659004",
+    "id": "rss-prothomalo_en-7657250",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -1704,7 +1732,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-1119522",
+    "id": "rss-bbc_world-197648",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1732,7 +1760,7 @@
     "severity": 50
   },
   {
-    "id": "rss-prothomalo_en-6580344",
+    "id": "rss-prothomalo_en-6717869",
     "source_id": "prothomalo_en",
     "source_name": "Prothom Alo EN",
     "region": "Bangladesh",
@@ -1760,7 +1788,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-715651",
+    "id": "rss-bbc_world-4611968",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1788,7 +1816,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-9524157",
+    "id": "rss-gdacs-9876892",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -1816,7 +1844,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-1747681",
+    "id": "rss-bbc_world-6883846",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1844,63 +1872,7 @@
     "severity": 53
   },
   {
-    "id": "rss-bbc_world-3324814",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-    "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T03:36:30Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-1717710",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T02:25:54Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-1240447",
+    "id": "rss-bbc_asia-4088665",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -1928,7 +1900,35 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_world-181290",
+    "id": "rss-bbc_world-745022",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+    "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T00:02:27Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-8558223",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -1956,7 +1956,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-181290",
+    "id": "rss-bbc_asia-8558223",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -1984,7 +1984,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-1559851",
+    "id": "rss-gdacs-2501591",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2012,63 +2012,7 @@
     "severity": 53
   },
   {
-    "id": "rss-bbc_world-2755394",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Belgium's prime minister resigns after failed budget negotiations",
-    "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T19:03:04Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-2608731",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T13:56:31Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-1572264",
+    "id": "rss-gdacs-1871287",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2096,7 +2040,35 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-4250364",
+    "id": "rss-bbc_world-1250302",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "summary": "A number of people are dead and hundreds injured, local officials say.",
+    "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T11:33:13Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-8619721",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2124,7 +2096,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-1053247",
+    "id": "rss-gdacs-466579",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2152,7 +2124,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-4930180",
+    "id": "rss-bbc_asia-7303141",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2180,7 +2152,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-1113160",
+    "id": "rss-bbc_asia-8764714",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2208,7 +2180,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-5106542",
+    "id": "rss-bbc_asia-9246934",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2236,7 +2208,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-7205777",
+    "id": "rss-gdacs-3310457",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2264,7 +2236,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-2651960",
+    "id": "rss-bbc_asia-5828683",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2292,7 +2264,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-7222611",
+    "id": "rss-bbc_asia-388429",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2320,7 +2292,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-535621",
+    "id": "rss-gdacs-5923088",
     "source_id": "gdacs",
     "source_name": "GDACS Alerts",
     "region": "Global",
@@ -2348,35 +2320,7 @@
     "severity": 50
   },
   {
-    "id": "rss-gdacs-1659822",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034344",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-11T09:40:37Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-4636858",
+    "id": "rss-bbc_asia-987956",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2404,7 +2348,7 @@
     "severity": 50
   },
   {
-    "id": "rss-bbc_asia-6365377",
+    "id": "rss-bbc_asia-3586463",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -2432,7 +2376,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-1242063",
+    "id": "rss-cnn_world-2817025",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2460,7 +2404,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-54919",
+    "id": "rss-cnn_world-3700083",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2488,7 +2432,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-7366929",
+    "id": "rss-cnn_world-2514497",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2516,7 +2460,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-9410825",
+    "id": "rss-cnn_world-1654573",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2544,7 +2488,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-4002609",
+    "id": "rss-cnn_world-1888194",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2572,7 +2516,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-6413880",
+    "id": "rss-cnn_world-5921814",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2600,7 +2544,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-5084088",
+    "id": "rss-cnn_world-3526888",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2628,7 +2572,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-171247",
+    "id": "rss-cnn_world-3730760",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2656,7 +2600,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-1080009",
+    "id": "rss-cnn_world-7131932",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2684,7 +2628,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-8956148",
+    "id": "rss-cnn_world-8313636",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2712,7 +2656,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-1115561",
+    "id": "rss-cnn_world-2960021",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2740,7 +2684,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-6541271",
+    "id": "rss-cnn_world-9479524",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2768,7 +2712,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-2636399",
+    "id": "rss-cnn_world-1821346",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2796,7 +2740,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-2719403",
+    "id": "rss-cnn_world-3421346",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2824,7 +2768,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-7361022",
+    "id": "rss-cnn_world-3999052",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -2852,7 +2796,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-2412866",
+    "id": "rss-dailystar-2443666",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -2880,7 +2824,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-7296280",
+    "id": "rss-dailystar-7359457",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -2908,7 +2852,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-2635430",
+    "id": "rss-dailystar-7479043",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -2936,7 +2880,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-2138734",
+    "id": "rss-dailystar-4338966",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -2964,7 +2908,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-9331434",
+    "id": "rss-dailystar-6157773",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -2992,7 +2936,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-4429984",
+    "id": "rss-dailystar-5270458",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -3020,7 +2964,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-6368540",
+    "id": "rss-dailystar-780665",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -3048,7 +2992,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-8724284",
+    "id": "rss-dailystar-7056602",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -3076,7 +3020,7 @@
     "severity": 50
   },
   {
-    "id": "rss-dailystar-34137",
+    "id": "rss-dailystar-2944244",
     "source_id": "dailystar",
     "source_name": "The Daily Star",
     "region": "Bangladesh",
@@ -3104,7 +3048,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-5153679",
+    "id": "rss-cnn_world-5516098",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -3132,7 +3076,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-4430901",
+    "id": "rss-cnn_world-8650203",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",
@@ -3160,7 +3104,7 @@
     "severity": 50
   },
   {
-    "id": "rss-cnn_world-5286993",
+    "id": "rss-cnn_world-1130123",
     "source_id": "cnn_world",
     "source_name": "CNN World",
     "region": "Global",

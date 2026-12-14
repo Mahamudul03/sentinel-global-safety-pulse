@@ -1,4 +1,4 @@
-/* Main controller for Sentinel Global Safety Pulse */
+/* Main interactive controller for The Sentinel Project (GDELT Editorial Design Language) */
 
 (function () {
   const QUICK_FLIGHTS = {
@@ -36,7 +36,6 @@
     activeSource: "all",
     showCommunity: true,
     showHeatmap: false,
-    showPois: false,
     showUkPolice: false,
     spinOn: true,
     refreshSeconds: 30,
@@ -100,11 +99,7 @@
     try {
       localStorage.setItem(
         PREFS_KEY,
-        JSON.stringify({
-          lang: state.lang,
-          refreshSeconds: state.refreshSeconds,
-          consent: state.consent,
-        })
+        JSON.stringify({ lang: state.lang, refreshSeconds: state.refreshSeconds, consent: state.consent })
       );
       document.cookie = `sentinel_lang=${state.lang}; max-age=2592000; path=/; SameSite=Lax`;
     } catch (_) {}
@@ -123,13 +118,16 @@
     el("lang-toggle-btn").textContent = tr("langButton");
     el("spin-toggle-btn").textContent = state.spinOn ? tr("spinOn") : tr("spinOff");
     renderAll();
+    renderEmergencyCountrySelector();
   }
 
   function updateClocks() {
     const now = new Date();
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "Local";
-    el("local-clock").textContent = `${tz}: ${now.toLocaleTimeString(undefined, { hour12: false })}`;
-    el("utc-clock").textContent = `UTC: ${now.toISOString().slice(0, 19).replace("T", " ")}Z`;
+    const readout = el("clock-readout");
+    if (readout) {
+      readout.textContent = `UTC: ${now.toISOString().slice(11, 19)}Z · ${tz}: ${now.toLocaleTimeString(undefined, { hour12: false })}`;
+    }
     const preview = el("rep-timestamp-preview");
     if (preview) {
       preview.textContent = `Auto-Timestamp: ${window.formatDualTime(now.toISOString())}`;
@@ -158,14 +156,12 @@
     const highAlerts = merged.filter((e) => Number(e.severity) >= 65 || e.verification?.tier === "DISINFO_ALERT").length;
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
 
-    const cards = [
+    [
       { label: tr("kpiSignals"), val: String(merged.length), sub: tr("kpiSignalsSub") },
       { label: tr("kpiNews"), val: String(state.news.length + state.browserDynamicArticles.length), sub: tr("kpiNewsSub") },
       { label: tr("kpiAlerts"), val: String(highAlerts), sub: tr("kpiAlertsSub") },
       { label: tr("kpiActiveTz"), val: tz.split("/").pop().replace(/_/g, " "), sub: tr("kpiActiveTzSub") },
-    ];
-
-    cards.forEach((c) => {
+    ].forEach((c) => {
       const d = document.createElement("div");
       d.className = "kpi-card";
       d.innerHTML = `<div class="kpi-label"></div><div class="kpi-value"></div><div class="kpi-sub"></div>`;
@@ -272,13 +268,13 @@
 
     if (!filtered.length) {
       const empty = document.createElement("p");
-      empty.className = "muted-hint";
+      empty.className = "muted-note";
       empty.textContent = "No headlines match current filter. Click ALL keywords to reset.";
       listWrap.appendChild(empty);
       return;
     }
 
-    filtered.slice(0, 45).forEach((art) => {
+    filtered.slice(0, 24).forEach((art) => {
       const card = document.createElement("article");
       card.className = "feed-card";
       const tier = art.verification?.tier || "SINGLE_SOURCE";
@@ -311,6 +307,34 @@
     });
   }
 
+  function renderRegionBreakdown() {
+    const wrap = el("region-rank-list");
+    if (!wrap) return;
+    wrap.replaceChildren();
+    const counts = {};
+    getMergedEvents().forEach((ev) => {
+      const key = String(ev.place || "Global").split(",").pop().trim();
+      counts[key] = (counts[key] || 0) + 1;
+    });
+    const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 5);
+    if (!top.length) {
+      wrap.innerHTML = `<span class="muted-note">No active geographic counts for current filter.</span>`;
+      return;
+    }
+    top.forEach(([place, count]) => {
+      const row = document.createElement("div");
+      row.className = "region-rank-row";
+      row.style.cssText = "display:flex;justify-content:space-between;align-items:center;";
+      const nameSpan = document.createElement("span");
+      nameSpan.textContent = place;
+      const valSpan = document.createElement("strong");
+      valSpan.style.fontFamily = "var(--font-mono)";
+      valSpan.textContent = `${count} signals`;
+      row.append(nameSpan, valSpan);
+      wrap.appendChild(row);
+    });
+  }
+
   function renderEmergencyCountrySelector() {
     const sel = el("emergency-country-select");
     if (!sel.options.length && state.emergency.length) {
@@ -332,13 +356,12 @@
     const rec = state.emergency.find((c) => c.iso2 === iso2) || state.emergency[0];
     if (!rec) return;
 
-    const boxes = [
+    [
       [tr("hotlinePolice"), rec.police],
       [tr("hotlineFire"), rec.fire],
       [tr("hotlineMedical"), rec.medical],
       [tr("hotlineRegion"), `${rec.country} (${rec.iso2})`],
-    ];
-    boxes.forEach(([label, val]) => {
+    ].forEach(([label, val]) => {
       const d = document.createElement("div");
       d.className = "hotline-card";
       d.innerHTML = `<div class="hotline-label"></div><div class="hotline-num"></div>`;
@@ -349,41 +372,25 @@
 
     const wide = document.createElement("div");
     wide.className = "hotline-card hotline-wide";
-    wide.innerHTML = `<div class="hotline-label"></div><div class="muted-hint" style="margin:4px 0 0;color:#e2e8f0"></div>`;
+    wide.innerHTML = `<div class="hotline-label"></div><div class="muted-note" style="margin:4px 0 0;color:#1e293b"></div>`;
     wide.querySelector(".hotline-label").textContent = tr("hotlineDefense");
-    wide.querySelector(".muted-hint").textContent = `${rec.defense_security} — ${rec.notes}`;
+    wide.querySelector(".muted-note").textContent = `${rec.defense_security} — ${rec.notes}`;
     grid.appendChild(wide);
   }
 
-  async function renderWorldBankChart(iso2) {
+  function renderWorldBankChart(iso2) {
     const box = el("wb-chart-box");
     const iso3 = ISO2_TO_ISO3[iso2] || "BGD";
-    let entry = state.worldbank[iso3];
-
-    if (!entry) {
-      box.textContent = `Fetching live World Bank series for ${iso3}...`;
-      try {
-        const res = await fetch(`https://api.worldbank.org/v2/country/${iso3}/indicator/VC.IHR.PSRC.P5?date=2015:2024&format=json`);
-        const json = await res.json();
-        const rows = (json?.[1] || [])
-          .filter((r) => r.value !== null)
-          .map((r) => ({ year: Number(r.date), rate_per_100k: Number(r.value.toFixed(2)) }))
-          .sort((a, b) => a.year - b.year);
-        if (rows.length) {
-          entry = { iso3, country: json[1][0].country.value, series: rows };
-          state.worldbank[iso3] = entry;
-        }
-      } catch (_) {}
-    }
+    const entry = state.worldbank[iso3];
 
     box.replaceChildren();
     if (!entry || !entry.series?.length) {
-      box.innerHTML = `<span class="muted-hint">No recent World Bank VC.IHR.PSRC.P5 figures published for ${iso3}.</span>`;
+      box.innerHTML = `<span class="muted-note">No recent World Bank VC.IHR.PSRC.P5 figures cached for ${iso3}.</span>`;
       return;
     }
 
     const head = document.createElement("div");
-    head.className = "muted-hint";
+    head.className = "muted-note";
     head.style.margin = "0 0 8px";
     const last = entry.series[entry.series.length - 1];
     head.textContent = `${entry.country}: Intentional Homicides per 100k (${entry.series[0].year}–${last.year}, latest ${last.rate_per_100k})`;
@@ -406,15 +413,14 @@
       rect.setAttribute("y", String(y));
       rect.setAttribute("width", String(Math.max(8, barW)));
       rect.setAttribute("height", String(h));
-      rect.setAttribute("rx", "2");
-      rect.setAttribute("fill", "#38bdf8");
+      rect.setAttribute("fill", "#fb7b10");
 
       const lbl = document.createElementNS(svgNS, "text");
       lbl.setAttribute("x", String(x + Math.max(8, barW) / 2));
       lbl.setAttribute("y", "85");
       lbl.setAttribute("text-anchor", "middle");
       lbl.setAttribute("font-size", "8");
-      lbl.setAttribute("fill", "#94a3b8");
+      lbl.setAttribute("fill", "#475569");
       lbl.textContent = String(pt.year).slice(2);
 
       svg.append(rect, lbl);
@@ -427,13 +433,13 @@
     const status = el("overpass-status");
     const list = el("overpass-station-list");
     const c = window.SentinelGlobeMap.getCenter();
-    const d = 0.09; // ~10 km radius box
+    const d = 0.09;
     const bbox = `${(c.lat - d).toFixed(4)},${(c.lon - d).toFixed(4)},${(c.lat + d).toFixed(4)},${(c.lon + d).toFixed(4)}`;
 
     status.textContent = `Querying OpenStreetMap Overpass around (${c.lat.toFixed(3)}, ${c.lon.toFixed(3)})...`;
     list.replaceChildren();
 
-    const ql = `[out:json][timeout:18];(node["amenity"~"police|fire_station|hospital"](${bbox});way["amenity"~"police|fire_station|hospital"](${bbox}););out center 25;`;
+    const ql = `[out:json][timeout:18];(node["amenity"~"police|fire_station|hospital"](${bbox});way["amenity"~"police|fire_station|hospital"](${bbox}););out center 20;`;
     const mirrors = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 
     for (const endpoint of mirrors) {
@@ -458,11 +464,11 @@
             };
           })
           .filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon))
-          .slice(0, 20);
+          .slice(0, 15);
 
         window.SentinelGlobeMap.updateEmergencyPois(pois);
         el("poi-layer-btn").classList.add("active");
-        status.textContent = `Found ${pois.length} OSM facilities near (${c.lat.toFixed(2)}, ${c.lon.toFixed(2)}).`;
+        status.textContent = `Found ${pois.length} OSM stations near (${c.lat.toFixed(2)}, ${c.lon.toFixed(2)}).`;
 
         pois.forEach((p) => {
           const card = document.createElement("div");
@@ -471,10 +477,12 @@
           title.textContent = `[${p.kind.toUpperCase()}] ${p.name}`;
           const meta = document.createElement("div");
           meta.className = "feed-sub";
-          meta.style.marginTop = "4px";
-          meta.textContent = `${p.phone ? "Tel: " + p.phone : "Phone not listed on OSM"} ${p.address ? "· " + p.address : ""}`;
+          meta.textContent = `${p.phone ? "Tel: " + p.phone : "Phone not listed"} ${p.address ? "· " + p.address : ""}`;
           card.append(title, meta);
-          card.onclick = () => window.SentinelGlobeMap.flyTo(p.lat, p.lon, 13);
+          card.onclick = () => {
+            el("watching")?.scrollIntoView({ behavior: "smooth" });
+            window.SentinelGlobeMap.flyTo(p.lat, p.lon, 13);
+          };
           list.appendChild(card);
         });
         return;
@@ -485,7 +493,6 @@
   }
 
   async function maybeFetchUkPolice(lat, lon) {
-    // Only fetch UK Police API cleanly if requested & inside Great Britain bounding box
     if (!state.showUkPolice || lat < 49.8 || lat > 60.9 || lon < -8.6 || lon > 1.8) return;
     try {
       const res = await fetch(`https://data.police.uk/api/crimes-street/all-crime?lat=${lat.toFixed(4)}&lng=${lon.toFixed(4)}`);
@@ -499,7 +506,17 @@
     const q = queryText.trim();
     if (!q) return;
 
-    // Try Photon OSM geocoder first, fallback to Open-Meteo geocoder (both CORS: *)
+    const handleFound = (lat, lon, label, cc, zoom) => {
+      if (ISO2_TO_ISO3[cc]) {
+        state.activeIso2 = cc;
+        renderEmergencyCountrySelector();
+      }
+      el("watching")?.scrollIntoView({ behavior: "smooth" });
+      window.SentinelGlobeMap.flyTo(lat, lon, zoom);
+      showRegionBrief(lat, lon, label);
+      maybeFetchUkPolice(lat, lon);
+    };
+
     try {
       const r = await fetch(`https://photon.komoot.io/api/?q=${encodeURIComponent(q)}&limit=1`);
       const data = await r.json();
@@ -507,15 +524,7 @@
       if (f) {
         const [lon, lat] = f.geometry.coordinates;
         const p = f.properties || {};
-        const label = [p.name, p.city, p.state, p.country].filter(Boolean).join(", ");
-        const cc = String(p.countrycode || "").toUpperCase();
-        if (ISO2_TO_ISO3[cc]) {
-          state.activeIso2 = cc;
-          renderEmergencyCountrySelector();
-        }
-        window.SentinelGlobeMap.flyTo(lat, lon, p.type === "country" ? 4.8 : 9.5);
-        showRegionBrief(lat, lon, label || q);
-        maybeFetchUkPolice(lat, lon);
+        handleFound(lat, lon, [p.name, p.city, p.state, p.country].filter(Boolean).join(", ") || q, String(p.countrycode || "").toUpperCase(), p.type === "country" ? 4.8 : 9.5);
         return;
       }
     } catch (_) {}
@@ -525,14 +534,7 @@
       const d2 = await r2.json();
       const loc = d2?.results?.[0];
       if (loc) {
-        const cc = String(loc.country_code || "").toUpperCase();
-        if (ISO2_TO_ISO3[cc]) {
-          state.activeIso2 = cc;
-          renderEmergencyCountrySelector();
-        }
-        window.SentinelGlobeMap.flyTo(loc.latitude, loc.longitude, 9);
-        showRegionBrief(loc.latitude, loc.longitude, `${loc.name}, ${loc.country}`);
-        maybeFetchUkPolice(loc.latitude, loc.longitude);
+        handleFound(loc.latitude, loc.longitude, `${loc.name}, ${loc.country}`, String(loc.country_code || "").toUpperCase(), 9);
       }
     } catch (_) {}
   }
@@ -541,9 +543,7 @@
     const R = 6371;
     const dLat = ((lat2 - lat1) * Math.PI) / 180;
     const dLon = ((lon2 - lon1) * Math.PI) / 180;
-    const a =
-      Math.sin(dLat / 2) ** 2 +
-      Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
     return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   }
 
@@ -561,7 +561,7 @@
     stats.replaceChildren();
     [
       ["Signals (~350 km)", String(nearby.length)],
-      ["Open-Source Signal", tierLabel],
+      ["Signal Status", tierLabel],
     ].forEach(([k, v]) => {
       const pill = document.createElement("div");
       pill.className = "brief-stat-pill";
@@ -572,8 +572,8 @@
     });
 
     el("brief-note").textContent = nearby.length
-      ? `Latest nearby signal: ${nearby[0].title} (${nearby[0].verification?.tier || "SINGLE_SOURCE"}).`
-      : "No recent open news-wire events matched within 350 km. Use 'Scan Nearby Police & Fire' for local station contacts.";
+      ? `Latest signal: ${nearby[0].title} (${nearby[0].verification?.tier || "SINGLE_SOURCE"}).`
+      : "No recent open news-wire events matched within 350 km. Click Scan Police & Fire for local stations.";
   }
 
   async function runKeywordSweep(keyword) {
@@ -582,7 +582,6 @@
     state.activeKeyword = kw;
     renderAll();
 
-    // Rate-guarded live GDELT DOC 2.0 browser query (minimum 30s spacing to avoid 429)
     const now = Date.now();
     if (now - state.lastGdeltBrowserSweepTs < 30000) return;
     state.lastGdeltBrowserSweepTs = now;
@@ -592,7 +591,7 @@
       const res = await fetch(url);
       if (!res.ok) return;
       const data = await res.json();
-      const mapped = (data.articles || []).map((a, idx) => ({
+      state.browserDynamicArticles = (data.articles || []).map((a, idx) => ({
         id: `gdelt-live-${now}-${idx}`,
         source_name: `GDELT Live · ${a.domain || "Web"}`,
         title: a.title || kw,
@@ -604,7 +603,6 @@
           : new Date().toISOString(),
         verification: { tier: "SINGLE_SOURCE", confidence_score: 52 },
       }));
-      state.browserDynamicArticles = mapped;
       renderNewsWire();
       renderKpis();
     } catch (_) {}
@@ -657,7 +655,7 @@
     badge.className = `ver-badge ${badgeClass}`;
     badge.textContent = verdict;
     const detail = document.createElement("p");
-    detail.className = "muted-hint";
+    detail.className = "muted-note";
     detail.style.marginTop = "8px";
     detail.textContent = `Wire overlap matches: ${overlapCount}${matchedSources.length ? " (" + [...new Set(matchedSources)].slice(0, 3).join(", ") + ")" : ""}. Domain: ${host || "None provided"}. Red flags: ${redFlags.length ? redFlags.join(", ") : "None"}.`;
     out.append(badge, detail);
@@ -679,35 +677,18 @@
       localViews = Number(localStorage.getItem(SESSION_VIEWS_KEY) || "1");
     } catch (_) {}
 
-    const metrics = [
+    [
       ["GitHub Views (14d)", state.traffic.repo_views_14d ?? "Pending Actions Sync"],
       ["Unique Visitors (14d)", state.traffic.repo_unique_visitors_14d ?? "Pending Actions Sync"],
       ["Your Browser Sessions", String(localViews)],
       ["Local Draft Reports", String(state.localReports.length)],
-    ];
-    metrics.forEach(([lbl, val]) => {
+    ].forEach(([lbl, val]) => {
       const c = document.createElement("div");
       c.className = "traffic-card";
-      c.innerHTML = `<div class="hotline-label"></div><div class="hotline-num" style="font-size:0.86rem"></div>`;
+      c.innerHTML = `<div class="hotline-label"></div><div class="hotline-num" style="font-size:14px"></div>`;
       c.querySelector(".hotline-label").textContent = lbl;
       c.querySelector(".hotline-num").textContent = String(val);
       grid.appendChild(c);
-    });
-
-    const repoLinks = el("repo-links");
-    repoLinks.replaceChildren();
-    const base = "https://github.com/Mahamudul03/sentinel-global-safety-pulse";
-    [
-      ["Public GitHub Repository", base],
-      ["Live Scheduled Ingest Workflow", `${base}/actions/workflows/update-live-intel.yml`],
-      ["Moderated Anonymous Signals (Issues)", `${base}/issues`],
-    ].forEach(([lbl, href]) => {
-      const a = document.createElement("a");
-      a.href = href;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.textContent = lbl;
-      repoLinks.appendChild(a);
     });
   }
 
@@ -716,6 +697,7 @@
     renderCategoryFilters();
     renderKeywordPills();
     renderNewsWire();
+    renderRegionBreakdown();
     window.SentinelGlobeMap.updateSignals(getMergedEvents());
     renderConsentAndTraffic();
   }
@@ -775,7 +757,33 @@
     el("report-modal").classList.remove("hidden");
   }
 
+  function wireScrollSpy() {
+    const subnav = el("sub-navbar");
+    const leader = el("intro-leader");
+    if (!subnav || !leader) return;
+    window.addEventListener(
+      "scroll",
+      () => {
+        const threshold = leader.offsetTop + leader.offsetHeight - 125;
+        subnav.classList.toggle("stuck", window.scrollY > threshold);
+        const sections = ["#intro", "#watching", "#computing", "#downloading", "#blogging", "#actionbox"];
+        let activeHash = "#intro";
+        sections.forEach((id) => {
+          const node = document.querySelector(id);
+          if (node && window.scrollY >= node.offsetTop - 160) activeHash = id;
+        });
+        document.querySelectorAll(".sub-nav-list li").forEach((li) => {
+          const href = li.querySelector("a")?.getAttribute("href");
+          li.classList.toggle("active", href === activeHash);
+        });
+      },
+      { passive: true }
+    );
+  }
+
   function wireEvents() {
+    wireScrollSpy();
+
     el("area-search-form").addEventListener("submit", (e) => {
       e.preventDefault();
       locateArea(el("area-search-input").value);
@@ -785,6 +793,7 @@
       btn.addEventListener("click", () => {
         const target = QUICK_FLIGHTS[btn.getAttribute("data-fly")];
         if (!target) return;
+        el("watching")?.scrollIntoView({ behavior: "smooth" });
         window.SentinelGlobeMap.flyTo(target.lat, target.lon, target.zoom);
         if (target.iso2) {
           state.activeIso2 = target.iso2;
@@ -792,6 +801,13 @@
           showRegionBrief(target.lat, target.lon, btn.textContent);
           maybeFetchUkPolice(target.lat, target.lon);
         }
+      });
+    });
+
+    document.querySelectorAll("[data-filter-cat]").forEach((link) => {
+      link.addEventListener("click", () => {
+        state.activeCategory = link.getAttribute("data-filter-cat");
+        renderAll();
       });
     });
 
@@ -826,16 +842,6 @@
       applyTranslations();
     });
 
-    document.querySelectorAll(".dock-tab").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const key = tab.getAttribute("data-tab");
-        document.querySelectorAll(".dock-tab").forEach((t) => t.classList.remove("active"));
-        document.querySelectorAll(".dock-panel").forEach((p) => p.classList.remove("active"));
-        tab.classList.add("active");
-        el(`tab-${key}`).classList.add("active");
-      });
-    });
-
     el("heatmap-toggle-btn").addEventListener("click", (e) => {
       state.showHeatmap = !state.showHeatmap;
       e.currentTarget.classList.toggle("active", state.showHeatmap);
@@ -863,7 +869,7 @@
 
     el("close-brief-btn").addEventListener("click", () => el("region-brief-card").classList.add("hidden"));
     el("brief-scan-stations-btn").addEventListener("click", () => {
-      document.querySelector('[data-tab="security"]').click();
+      el("downloading")?.scrollIntoView({ behavior: "smooth" });
       scanNearbyStations();
     });
     el("brief-report-here-btn").addEventListener("click", () => {
@@ -892,7 +898,10 @@
     });
 
     el("corner-report-fab").addEventListener("click", () => openReportModal());
+    el("open-report-inline-btn").addEventListener("click", () => openReportModal());
+    el("actionbox-report-btn").addEventListener("click", () => openReportModal());
     el("close-report-modal-btn").addEventListener("click", () => el("report-modal").classList.add("hidden"));
+
     el("rep-use-center-btn").addEventListener("click", () => {
       const c = window.SentinelGlobeMap.getCenter();
       el("rep-lat").value = c.lat.toFixed(4);
