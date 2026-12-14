@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentinel Pulse — Global Safety, Crime Signals &amp; OSINT Observatory</title>
+  <meta
+    name="description"
+    content="Live open-source global geospatial crime-signal, news intelligence, emergency contact directory, and rumor verification observatory built on GDELT 2.0, World Bank, OSM Overpass, and international news wires."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://unpkg.com/maplibre-gl@5.8.0/dist/maplibre-gl.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.6" opacity="0.45" />
+          <circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="1.4" opacity="0.7" />
+          <path d="M16 3v5M16 24v5M3 16h5M24 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="16" cy="16" r="2.6" fill="#38bdf8" />
+        </svg>
+      </div>
+      <div>
+        <div class="brand-eyebrow" data-i18n="brandEyebrow">OPEN-SOURCE GLOBAL SAFETY OBSERVATORY</div>
+        <h1 class="brand-title" data-i18n="brandTitle">Sentinel Global Safety Pulse</h1>
+      </div>
+    </div>
+
+    <form class="search-cluster" id="area-search-form" autocomplete="off">
+      <div class="search-input-wrap">
+        <input
+          id="area-search-input"
+          type="search"
+          data-i18n-placeholder="searchPlaceholder"
+          placeholder="Search country, district, or city (e.g. Dhaka, Rangpur, London, Tokyo)..."
+          aria-label="Search country, district, or city"
+        />
+        <button type="submit" class="btn-primary-sm" data-i18n="searchBtn">Locate</button>
+      </div>
+      <div class="quick-regions" id="quick-regions">
+        <button type="button" class="chip-btn" data-fly="world" data-i18n="regionWorld">World</button>
+        <button type="button" class="chip-btn" data-fly="bd">Bangladesh</button>
+        <button type="button" class="chip-btn" data-fly="gb">UK</button>
+        <button type="button" class="chip-btn" data-fly="us">USA</button>
+        <button type="button" class="chip-btn" data-fly="jp">East Asia</button>
+        <button type="button" class="chip-btn" data-fly="ae">Middle East</button>
+      </div>
+    </form>
+
+    <div class="topbar-controls">
+      <div class="clock-stack">
+        <div class="clock-line" id="local-clock">Local: --</div>
+        <div class="clock-sub" id="utc-clock">UTC: --</div>
+      </div>
+
+      <div class="timer-box">
+        <label class="sr-only" for="refresh-interval">Auto-refresh cadence</label>
+        <select id="refresh-interval" aria-label="Auto-refresh interval">
+          <option value="5">5s</option>
+          <option value="10">10s</option>
+          <option value="15">15s</option>
+          <option value="30" selected>30s</option>
+          <option value="0" data-i18n="timerPaused">Pause</option>
+        </select>
+        <span class="countdown-pill" id="refresh-countdown">30s</span>
+        <button type="button" id="scan-now-btn" class="btn-ghost-sm" data-i18n="scanNow">Scan</button>
+      </div>
+
+      <div class="toggle-group">
+        <button type="button" id="proj-toggle-btn" class="btn-ghost-sm" data-i18n="projGlobe" title="Switch 3D Globe / 2D Flat Map">3D Globe</button>
+        <button type="button" id="spin-toggle-btn" class="btn-ghost-sm active" title="Toggle idle globe rotation" data-i18n="spinOn">Spin On</button>
+        <button type="button" id="lang-toggle-btn" class="btn-lang" aria-label="Switch language">বাংলা</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="telemetry-strip">
+    <div class="kpi-row" id="kpi-row"></div>
+    <div class="keyword-wire" aria-label="Active safety keywords">
+      <span class="wire-label" data-i18n="activeKeywordsLabel">Monitored &amp; Adaptive Keywords:</span>
+      <div class="keyword-pills" id="keyword-pills"></div>
+    </div>
+  </section>
+
+  <main class="workspace-grid">
+    <section class="globe-stage" aria-label="Interactive geospatial crime and safety globe">
+      <div id="map"></div>
+
+      <div class="map-overlay-top-left">
+        <div class="layer-bar" id="category-filters"></div>
+        <div class="layer-toggles">
+          <button type="button" class="toggle-pill" id="heatmap-toggle-btn" data-i18n="layerHeatmap">Density Heatmap</button>
+          <button type="button" class="toggle-pill" id="poi-layer-btn" data-i18n="layerEmergency">Emergency POIs</button>
+          <button type="button" class="toggle-pill" id="uk-police-btn" data-i18n="layerUkPolice">UK Street Police</button>
+          <button type="button" class="toggle-pill active" id="community-layer-btn" data-i18n="layerCommunity">Community Signals</button>
+        </div>
+      </div>
+
+      <div class="region-brief-card hidden" id="region-brief-card" aria-live="polite">
+        <div class="brief-header">
+          <div>
+            <span class="brief-eyebrow" id="brief-eyebrow">REGION BRIEF</span>
+            <h2 id="brief-title">Select a region on the globe</h2>
+          </div>
+          <button type="button" id="close-brief-btn" class="icon-close" aria-label="Close region panel">×</button>
+        </div>
+        <div class="brief-stats" id="brief-stats"></div>
+        <p class="brief-note" id="brief-note"></p>
+        <div class="brief-actions">
+          <button type="button" id="brief-scan-stations-btn" class="btn-primary-sm" data-i18n="scanStationsHere">Scan Nearby Police &amp; Fire</button>
+          <button type="button" id="brief-report-here-btn" class="btn-ghost-sm" data-i18n="reportHereBtn">Report at This Point</button>
+        </div>
+      </div>
+
+      <div class="map-disclaimer" id="map-disclaimer" data-i18n="mapDisclaimer">
+        Open-source OSINT media events (GDELT 2.0 + news RSS) &amp; optional community reports — not official police blotters.
+      </div>
+    </section>
+
+    <aside class="intel-dock" aria-label="Live verification, emergency, rumor, and traffic tools">
+      <nav class="dock-tabs" role="tablist">
+        <button type="button" class="dock-tab active" data-tab="wire" role="tab" aria-selected="true" data-i18n="tabWire">News &amp; Scraper</button>
+        <button type="button" class="dock-tab" data-tab="security" role="tab" aria-selected="false" data-i18n="tabSecurity">Security &amp; Police</button>
+        <button type="button" class="dock-tab" data-tab="rumor" role="tab" aria-selected="false" data-i18n="tabRumor">Rumor &amp; Fraud</button>
+        <button type="button" class="dock-tab" data-tab="traffic" role="tab" aria-selected="false" data-i18n="tabTraffic">Traffic &amp; Privacy</button>
+      </nav>
+
+      <div class="dock-panel active" id="tab-wire" role="tabpanel">
+        <div class="panel-block">
+          <div class="block-head">
+            <h2 data-i18n="liveWireHeading">Multi-Source News &amp; Keyword Scraper</h2>
+            <span class="meta-chip" id="sync-status-chip">Sync: --</span>
+          </div>
+          <form class="inline-form" id="custom-keyword-form">
+            <input
+              id="custom-keyword-input"
+              type="text"
+              data-i18n-placeholder="customKwPlaceholder"
+              placeholder="Run live keyword sweep (e.g. extortion, cyber, protest)..."
+            />
+            <button type="submit" class="btn-primary-sm" data-i18n="sweepBtn">Sweep</button>
+          </form>
+          <div class="source-filter-row" id="news-source-filters"></div>
+          <div class="wire-feed-list" id="wire-feed-list"></div>
+        </div>
+      </div>
+
+      <div class="dock-panel" id="tab-security" role="tabpanel">
+        <div class="panel-block">
+          <div class="block-head">
+            <h2 data-i18n="securityHeading">Emergency, Police, Fire &amp; Defense Directory</h2>
+          </div>
+          <div class="country-select-row">
+            <label for="emergency-country-select" data-i18n="countryLabel">Country:</label>
+            <select id="emergency-country-select"></select>
+          </div>
+          <div class="hotlines-grid" id="hotlines-grid"></div>
+
+          <div class="divider-head">
+            <h3 data-i18n="nearbyStationsHeading">Live Nearby Stations (OSM Overpass)</h3>
+            <button type="button" id="scan-overpass-btn" class="btn-primary-sm" data-i18n="scanViewportBtn">Scan Map Area</button>
+          </div>
+          <p class="muted-hint" id="overpass-status" data-i18n="overpassHint">
+            Zoom to a city or district, then click Scan Map Area for real Police, Fire &amp; Hospital contacts.
+          </p>
+          <div class="station-list" id="overpass-station-list"></div>
+
+          <div class="divider-head">
+            <h3 data-i18n="historicalHeading">Historical Multi-Year Context (World Bank VC.IHR.PSRC.P5)</h3>
+          </div>
+          <div class="wb-chart-box" id="wb-chart-box"></div>
+        </div>
+      </div>
+
+      <div class="dock-panel" id="tab-rumor" role="tabpanel">
+        <div class="panel-block">
+          <div class="block-head">
+            <h2 data-i18n="rumorHeading">Fraud Detection &amp; Rumor Verification Scanner</h2>
+          </div>
+          <p class="muted-hint" data-i18n="rumorIntro">
+            Cross-check any viral claim, screenshot headline, or link against live wire outlets, domain trust rules, and manipulation cues.
+          </p>
+          <form id="rumor-check-form" class="stacked-form">
+            <textarea
+              id="rumor-text-input"
+              rows="3"
+              data-i18n-placeholder="rumorTextPlaceholder"
+              placeholder="Paste suspicious headline, rumor claim, or forward message..."
+            ></textarea>
+            <input
+              id="rumor-url-input"
+              type="url"
+              data-i18n-placeholder="rumorUrlPlaceholder"
+              placeholder="Optional source URL (https://...)"
+            />
+            <button type="submit" class="btn-primary-sm" data-i18n="verifyClaimBtn">Run Verification Check</button>
+          </form>
+          <div id="rumor-result-box" class="rumor-result-box hidden"></div>
+
+          <div class="divider-head">
+            <h3 data-i18n="externalFactCheckHeading">Independent Fact-Check &amp; Scam Lookup Portals</h3>
+          </div>
+          <div class="factcheck-links">
+            <a href="https://rumorscanner.com/" target="_blank" rel="noopener noreferrer">Rumor Scanner Bangladesh</a>
+            <a href="https://www.reuters.com/fact-check/" target="_blank" rel="noopener noreferrer">Reuters Fact Check</a>
+            <a href="https://factcheck.afp.com/" target="_blank" rel="noopener noreferrer">AFP Fact Check</a>
+            <a href="https://toolbox.google.com/factcheck/explorer" target="_blank" rel="noopener noreferrer">Google Fact Check Explorer</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dock-panel" id="tab-traffic" role="tabpanel">
+        <div class="panel-block">
+          <div class="block-head">
+            <h2 data-i18n="trafficHeading">Visitor Consent, Timezone &amp; Traffic Telemetry</h2>
+          </div>
+          <div class="consent-status-card" id="consent-status-card"></div>
+          <div class="consent-btn-row">
+            <button type="button" id="request-geo-btn" class="btn-primary-sm" data-i18n="enableLocationBtn">Enable Browser Location</button>
+            <button type="button" id="toggle-cookies-btn" class="btn-ghost-sm" data-i18n="togglePrefBtn">Save Preferences Cookie</button>
+          </div>
+
+          <div class="divider-head">
+            <h3 data-i18n="trafficMetricsHeading">Public Repo &amp; Live Session Engagement</h3>
+          </div>
+          <div class="traffic-grid" id="traffic-grid"></div>
+          <p class="muted-hint" data-i18n="privacyGuarantee">
+            Privacy guarantee: static GitHub Pages architecture never harvests private IP logs or unconsented GPS data. Coordinates remain local unless you explicitly submit an anonymous signal.
+          </p>
+
+          <div class="divider-head">
+            <h3 data-i18n="repoLinksHeading">Open-Source Project &amp; Workflows</h3>
+          </div>
+          <div class="repo-links" id="repo-links"></div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Corner Floating Anonymous Incident Trigger -->
+  <button
+    type="button"
+    id="corner-report-fab"
+    class="corner-fab"
+    aria-label="Share anonymous safety or crime experience"
+  >
+    <span class="fab-dot"></span>
+    <span data-i18n="fabReport">Share Incident / Experience</span>
+  </button>
+
+  <!-- Anonymous Report Modal -->
+  <div class="modal-backdrop hidden" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="brief-eyebrow" data-i18n="reportEyebrow">ANONYMOUS COMMUNITY SIGNAL</span>
+          <h2 id="report-modal-title" data-i18n="reportModalTitle">Log Anonymous Incident or Unsafe Zone</h2>
+        </div>
+        <button type="button" id="close-report-modal-btn" class="icon-close" aria-label="Close modal">×</button>
+      </div>
+
+      <form id="anonymous-report-form" class="stacked-form">
+        <div class="form-row-2">
+          <div>
+            <label for="rep-category" data-i18n="repCategoryLabel">Incident Type</label>
+            <select id="rep-category" required>
+              <option value="bribery_extortion" data-i18n="catBribery">Bribery / Usury / Extortion (ঘুষ / সুদ / চাঁদাবাজি)</option>
+              <option value="robbery_theft" data-i18n="catRobbery">Robbery / Theft / Hijack (ডাকাতি / ছিনতাই)</option>
+              <option value="fraud_cyber" data-i18n="catFraud">Fraud / Scam / Cyber (প্রতারণা / সাইবার)</option>
+              <option value="violent_assault" data-i18n="catViolent">Violent Assault (সহিংস হামলা)</option>
+              <option value="unrest_security" data-i18n="catUnrest">Unsafe Zone / Harassment (অনিরাপদ এলাকা)</option>
+              <option value="rumor_disinfo" data-i18n="catRumor">Suspected Rumor / Hoax (গুজব)</option>
+            </select>
+          </div>
+          <div>
+            <label for="rep-place" data-i18n="repPlaceLabel">Area / District / Country</label>
+            <input id="rep-place" type="text" required placeholder="e.g. Mirpur 10, Dhaka, Bangladesh" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div>
+            <label for="rep-lat">Latitude</label>
+            <input id="rep-lat" type="number" step="0.0001" required />
+          </div>
+          <div>
+            <label for="rep-lon">Longitude</label>
+            <input id="rep-lon" type="number" step="0.0001" required />
+          </div>
+        </div>
+
+        <div class="helper-inline">
+          <button type="button" id="rep-use-center-btn" class="btn-ghost-sm" data-i18n="useMapCenterBtn">Use Current Map Center</button>
+          <button type="button" id="rep-use-gps-btn" class="btn-ghost-sm" data-i18n="useMyGpsBtn">Use My Permitted Location</button>
+        </div>
+
+        <div>
+          <label for="rep-title" data-i18n="repTitleLabel">Brief Headline (No personal names/phones)</label>
+          <input id="rep-title" type="text" maxlength="110" required data-i18n-placeholder="repTitlePlaceholder" placeholder="e.g. Unauthorized toll extortion near bus stand" />
+        </div>
+
+        <div>
+          <label for="rep-notes" data-i18n="repNotesLabel">Observed Context &amp; Safety Advice</label>
+          <textarea id="rep-notes" rows="3" maxlength="320" required data-i18n-placeholder="repNotesPlaceholder" placeholder="Time of day, pattern observed, caution advice for travelers..."></textarea>
+        </div>
+
+        <div class="timestamp-preview" id="rep-timestamp-preview"></div>
+
+        <div class="modal-footer-actions">
+          <button type="submit" class="btn-primary-sm" data-i18n="saveLocalPreviewBtn">Save Live Preview on Map</button>
+          <button type="button" id="publish-github-issue-btn" class="btn-accent-sm" data-i18n="submitPublicIssueBtn">Submit to Public Moderated Feed (GitHub)</button>
+        </div>
+      </form>
+      <p class="muted-hint" id="report-feedback-msg"></p>
+    </div>
+  </div>
+
+  <!-- Non-blocking Consent Toast -->
+  <div class="consent-toast hidden" id="consent-toast" role="region" aria-label="Privacy and location preferences">
+    <p data-i18n="consentBannerText">
+      Allow optional browser location (for nearby police/fire stations &amp; local risk check) and functional preference cookies (EN/BN &amp; timezone display)?
+    </p>
+    <div class="consent-toast-actions">
+      <button type="button" id="consent-accept-btn" class="btn-primary-sm" data-i18n="consentAccept">Allow Location &amp; Preferences</button>
+      <button type="button" id="consent-decline-btn" class="btn-ghost-sm" data-i18n="consentDecline">Stay Private</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@5.8.0/dist/maplibre-gl.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/globe_map.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

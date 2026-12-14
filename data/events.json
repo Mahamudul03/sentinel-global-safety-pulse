@@ -1,0 +1,1530 @@
+[
+  {
+    "id": "gdelt-1337910655",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Iran kuwait us base attack",
+    "place": "Ali Al Salem Air Base, Kuwait (general), Kuwait",
+    "fips_country": "KU",
+    "lat": 29.35,
+    "lon": 47.5211,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -10.07,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 83,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "bostonglobe.com",
+      "reasons": [
+        "External domain (bostonglobe.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bostonglobe.com/2026/12/14/world/iran-kuwait-us-base-attack/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910804",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "A1848676",
+    "place": "Turbat, Punjab, Pakistan",
+    "fips_country": "PK",
+    "lat": 30.5372,
+    "lon": 73.8128,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -9.03,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 82,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848676.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910328",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Cyclist dies garbage truck woodlands",
+    "place": "China",
+    "fips_country": "CH",
+    "lat": 35.0,
+    "lon": 105.0,
+    "cameo_code": "192",
+    "goldstein": -9.5,
+    "avg_tone": -8.7,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 81,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "asiaone.com",
+      "reasons": [
+        "External domain (asiaone.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.asiaone.com:443/singapore/cyclist-dies-garbage-truck-woodlands",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910880",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Iran claims it has destroyed us drone communication center in kuwait",
+    "place": "Ali Al-Salem Air Base, Kuwait (general), Kuwait",
+    "fips_country": "KU",
+    "lat": 29.35,
+    "lon": 47.5211,
+    "cameo_code": "194",
+    "goldstein": -10.0,
+    "avg_tone": -8.25,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 81,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/iran-claims-it-has-destroyed-us-drone-communication-center-in-kuwait",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910177",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "A1848674",
+    "place": "Aurad, Karnataka, India",
+    "fips_country": "IN",
+    "lat": 18.25,
+    "lon": 77.4333,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -7.4,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 80,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848674.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910634",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "A1848674",
+    "place": "Bengaluru, Karnataka, India",
+    "fips_country": "IN",
+    "lat": 12.9833,
+    "lon": 77.5833,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -7.4,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 80,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848674.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910654",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Iran claims drone attack on air base in kuwait used by the u s military and other mideast news",
+    "place": "Hodeida, Al ?udaydah, Yemen",
+    "fips_country": "YM",
+    "lat": 14.7978,
+    "lon": 42.9545,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -6.38,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 79,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "winnipegfreepress.com",
+      "reasons": [
+        "External domain (winnipegfreepress.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.winnipegfreepress.com/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910656",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Iran claims a drone attack on kuwait s ali al salem airbase used by the us military",
+    "place": "United States",
+    "fips_country": "US",
+    "lat": 39.8282,
+    "lon": -98.5795,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.69,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "stcatharinesstandard.ca",
+      "reasons": [
+        "External domain (stcatharinesstandard.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.stcatharinesstandard.ca/news/world/middle-east/iran-claims-a-drone-attack-on-kuwait-s-ali-al-salem-airbase-used-by-the-us-military/article_4fb3e995-9097-53d8-a18c-d2afd3950f94.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910731",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Lebanon turns against hezbollah as iran s influence wanes",
+    "place": "Beirut, Beyrouth, Lebanon",
+    "fips_country": "LE",
+    "lat": 33.8719,
+    "lon": 35.5097,
+    "cameo_code": "191",
+    "goldstein": -9.5,
+    "avg_tone": -5.35,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/lebanon-turns-against-hezbollah-as-iran-s-influence-wanes",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910734",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Lebanon turns against hezbollah as iran s influence wanes",
+    "place": "Israel",
+    "fips_country": "IS",
+    "lat": 31.5,
+    "lon": 34.75,
+    "cameo_code": "191",
+    "goldstein": -9.5,
+    "avg_tone": -5.35,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/lebanon-turns-against-hezbollah-as-iran-s-influence-wanes",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910837",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Russia says it struck 4 vessels in black sea allegedly used for ukraine s military needs",
+    "place": "Tambov, Tambovskaya Oblast', Russia",
+    "fips_country": "RS",
+    "lat": 52.7317,
+    "lon": 41.4433,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.61,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/russia-says-it-struck-4-vessels-in-black-sea-allegedly-used-for-ukraine-s-military-needs",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910968",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Gcc denounces houthi assaults in taiz amid escalating humanitarian crisis",
+    "place": "Mulayha, Ta\u0091izz, Yemen",
+    "fips_country": "YM",
+    "lat": 13.5865,
+    "lon": 43.9565,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -5.39,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "arabnews.com",
+      "reasons": [
+        "External domain (arabnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910468",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Avengers doomsday just finished",
+    "place": "London, London, City of, United Kingdom",
+    "fips_country": "UK",
+    "lat": 51.5,
+    "lon": -0.1167,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -4.42,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 77,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "mega993online.com",
+      "reasons": [
+        "External domain (mega993online.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://mega993online.com/ixp/442/p/avengers-doomsday-just-finished/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910892",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Ukrainian strikes target aircraft plant in russias taganrog",
+    "place": "Kyiv, Kyyiv, Misto, Ukraine",
+    "fips_country": "UP",
+    "lat": 50.4333,
+    "lon": 30.5167,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -3.29,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/ukrainian-strikes-target-aircraft-plant-in-russias-taganrog",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910893",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Ukrainian strikes target aircraft plant in russias taganrog",
+    "place": "Rostov Oblast, Rostovskaya Oblast', Russia",
+    "fips_country": "RS",
+    "lat": 47.0,
+    "lon": 42.0,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -3.29,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/ukrainian-strikes-target-aircraft-plant-in-russias-taganrog",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910222",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Woolies losses go to 180m with meat processing still going slow",
+    "place": "Brisbane, Queensland, Australia",
+    "fips_country": "AS",
+    "lat": -27.5,
+    "lon": 153.017,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -2.83,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "beefcentral.com",
+      "reasons": [
+        "External domain (beefcentral.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.beefcentral.com/news/woolies-losses-go-to-180m-with-meat-processing-still-going-slow/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910828",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Uk accuses russia of june cyberattack on british energy sector",
+    "place": "Burnham, Somerset, United Kingdom",
+    "fips_country": "UK",
+    "lat": 51.2417,
+    "lon": -2.9953,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -2.16,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "bignewsnetwork.com",
+      "reasons": [
+        "External domain (bignewsnetwork.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "http://www.bignewsnetwork.com/news/279502487/uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910829",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Uk accuses russia of june cyberattack on british energy sector",
+    "place": "Kremlin, Moskva, Russia",
+    "fips_country": "RS",
+    "lat": 55.7522,
+    "lon": 37.6156,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -2.16,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "bignewsnetwork.com",
+      "reasons": [
+        "External domain (bignewsnetwork.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "http://www.bignewsnetwork.com/news/279502487/uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910482",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Russia was behind cyber attack on uk energy sector burnham says",
+    "place": "Moscow, Moskva, Russia",
+    "fips_country": "RS",
+    "lat": 55.7522,
+    "lon": 37.6156,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -1.81,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/russia-was-behind-cyber-attack-on-uk-energy-sector-burnham-says",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910147",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "A1848675",
+    "place": "Chennai, Tamil Nadu, India",
+    "fips_country": "IN",
+    "lat": 13.0833,
+    "lon": 80.2833,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -0.69,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848675.html",
+    "published_utc": "2025-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910153",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "How to watch silenced online",
+    "place": "Sydney, New South Wales, Australia",
+    "fips_country": "AS",
+    "lat": -33.8833,
+    "lon": 151.217,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": 3.63,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "techradar.com",
+      "reasons": [
+        "External domain (techradar.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-silenced-online",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910315",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Waitrose expands export reach to 50 markets 5 new countries in 2026",
+    "place": "Hong Kong",
+    "fips_country": "HK",
+    "lat": 22.25,
+    "lon": 114.1667,
+    "cameo_code": "192",
+    "goldstein": -9.5,
+    "avg_tone": 2.16,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "esmmagazine.com",
+      "reasons": [
+        "External domain (esmmagazine.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.esmmagazine.com/private-label/waitrose-expands-export-reach-to-50-markets-5-new-countries-in-2026-327986",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910397",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Fridah ongili babu owino presidential ambition tmp launch",
+    "place": "Embakasi, Nairobi Area, Kenya",
+    "fips_country": "KE",
+    "lat": -1.3,
+    "lon": 36.9167,
+    "cameo_code": "192",
+    "goldstein": -9.5,
+    "avg_tone": 0.53,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "nairobiwire.com",
+      "reasons": [
+        "External domain (nairobiwire.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://nairobiwire.com/2026/12/fridah-ongili-babu-owino-presidential-ambition-tmp-launch.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910585",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "The wonder girls montana sisters of 90 plus years",
+    "place": "Montana, United States",
+    "fips_country": "US",
+    "lat": 46.9048,
+    "lon": -110.326,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": 0.46,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "nbcmontana.com",
+      "reasons": [
+        "External domain (nbcmontana.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://nbcmontana.com/news/montana-moment/the-wonder-girls-montana-sisters-of-90-plus-years",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910777",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Iran unveils new generation of 358 air defence missile system at vietnam expo",
+    "place": "Iran",
+    "fips_country": "IR",
+    "lat": 32.0,
+    "lon": 53.0,
+    "cameo_code": "194",
+    "goldstein": -10.0,
+    "avg_tone": 0.0,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/iran-unveils-new-generation-of-358-air-defence-missile-system-at-vietnam-expo",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910810",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "A1848675",
+    "place": "Kovilpatti, Tamil Nadu, India",
+    "fips_country": "IN",
+    "lat": 9.1667,
+    "lon": 77.8667,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -0.69,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848675.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910220",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "For all the reassurance that light will triumph over darkness monday just felt deeply sad  p61m66",
+    "place": "Bondi Beach, New South Wales, Australia",
+    "fips_country": "AS",
+    "lat": -33.8902,
+    "lon": 151.276,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -1.8,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 69,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theage.com.au",
+      "reasons": [
+        "External domain (theage.com.au)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.theage.com.au/national/nsw/for-all-the-reassurance-that-light-will-triumph-over-darkness-monday-just-felt-deeply-sad-20261214-p61m66.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910221",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "For all the reassurance that light will triumph over darkness monday just felt deeply sad  p61m66",
+    "place": "Sydney, New South Wales, Australia",
+    "fips_country": "AS",
+    "lat": -33.8833,
+    "lon": 151.217,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -1.8,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 69,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theage.com.au",
+      "reasons": [
+        "External domain (theage.com.au)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.theage.com.au/national/nsw/for-all-the-reassurance-that-light-will-triumph-over-darkness-monday-just-felt-deeply-sad-20261214-p61m66.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910881",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "terror"
+    ],
+    "title": "Pip edwards bondi beach terror attack anniversary palestinian",
+    "place": "Bondi Beach, New South Wales, Australia",
+    "fips_country": "AS",
+    "lat": -33.8902,
+    "lon": 151.276,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -1.3,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 69,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailymail.com",
+      "reasons": [
+        "External domain (dailymail.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dailymail.com/tvshowbiz/article-16367261/pip-edwards-bondi-beach-terror-attack-anniversary-palestinian.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910946",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Baker hughes reveals key areas of activity in azerbaijan",
+    "place": "Azerbaijan",
+    "fips_country": "AJ",
+    "lat": 40.5,
+    "lon": 47.5,
+    "cameo_code": "186",
+    "goldstein": -10.0,
+    "avg_tone": 1.64,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/baker-hughes-reveals-key-areas-of-activity-in-azerbaijan",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910805",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "A1848676",
+    "place": "Quetta, Balochistan, Pakistan",
+    "fips_country": "PK",
+    "lat": 30.199,
+    "lon": 67.0097,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -9.03,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "prokerala.com",
+      "reasons": [
+        "External domain (prokerala.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.prokerala.com/news/articles/a1848676.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910685",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Netanyahu embraces the israeli anti arab protests",
+    "place": "Tel Aviv, Tel Aviv, Israel",
+    "fips_country": "IS",
+    "lat": 32.0667,
+    "lon": 34.7667,
+    "cameo_code": "1712",
+    "goldstein": -9.2,
+    "avg_tone": -5.06,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 55,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "politicaldog101.com",
+      "reasons": [
+        "External domain (politicaldog101.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://politicaldog101.com/2026/12/netanyahu-embraces-the-israeli-anti-arab-protests/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910686",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Netanyahu embraces the israeli anti arab protests",
+    "place": "Gaza, Israel (general), Israel",
+    "fips_country": "IS",
+    "lat": 31.4167,
+    "lon": 34.3333,
+    "cameo_code": "1712",
+    "goldstein": -9.2,
+    "avg_tone": -5.06,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 55,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "politicaldog101.com",
+      "reasons": [
+        "External domain (politicaldog101.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://politicaldog101.com/2026/12/netanyahu-embraces-the-israeli-anti-arab-protests/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910396",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Second chance employment key to stronger economy philly urban league says",
+    "place": "Philadelphia, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 39.9523,
+    "lon": -75.1638,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -4.27,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 54,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "phillytrib.com",
+      "reasons": [
+        "External domain (phillytrib.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.phillytrib.com/news/local_news/second-chance-employment-key-to-stronger-economy-philly-urban-league-says/article_7a4839ba-39b1-4167-97a9-43f098e57325.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910650",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Strait of hormuz tensions rise as us rejects irans claim of five tanker mine strikes",
+    "place": "Israel",
+    "fips_country": "IS",
+    "lat": 31.5,
+    "lon": 34.75,
+    "cameo_code": "172",
+    "goldstein": -5.0,
+    "avg_tone": -4.73,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 54,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "openthemagazine.com",
+      "reasons": [
+        "External domain (openthemagazine.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://openthemagazine.com/world/strait-of-hormuz-tensions-rise-as-us-rejects-irans-claim-of-five-tanker-mine-strikes",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910908",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Second chance employment key to stronger economy philly urban league says",
+    "place": "University Of Pennsylvania, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 39.9509,
+    "lon": -75.1935,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -4.27,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 54,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "phillytrib.com",
+      "reasons": [
+        "External domain (phillytrib.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.phillytrib.com/news/local_news/second-chance-employment-key-to-stronger-economy-philly-urban-league-says/article_7a4839ba-39b1-4167-97a9-43f098e57325.html",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910253",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "laundering"
+    ],
+    "title": "Us arrests former bahamian police chief on drug money laundering charges",
+    "place": "Bahamas, The",
+    "fips_country": "BF",
+    "lat": 24.0,
+    "lon": -76.0,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -5.68,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/us-arrests-former-bahamian-police-chief-on-drug-money-laundering-charges",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910923",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "laundering"
+    ],
+    "title": "Us arrests former bahamian police chief on drug money laundering charges",
+    "place": "Florida, United States",
+    "fips_country": "US",
+    "lat": 27.8333,
+    "lon": -81.717,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -5.68,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "news.az",
+      "reasons": [
+        "External domain (news.az)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.az/news/us-arrests-former-bahamian-police-chief-on-drug-money-laundering-charges",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910697",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Bbc drama food uncomfortable thought iplayer",
+    "place": "Manchester, Manchester, United Kingdom",
+    "fips_country": "UK",
+    "lat": 53.5,
+    "lon": -2.2167,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -2.94,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "express.co.uk",
+      "reasons": [
+        "External domain (express.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.express.co.uk/showbiz/tv-radio/2273423/bbc-drama-food-uncomfortable-thought-iplayer",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910466",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Royal family live prince harry put foot in it peace charles",
+    "place": "Paris, France (general), France",
+    "fips_country": "FR",
+    "lat": 48.8667,
+    "lon": 2.3333,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": 2.39,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "express.co.uk",
+      "reasons": [
+        "External domain (express.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.express.co.uk/news/royal/2273864/royal-family-live-prince-harry-put-foot-in-it-peace-charles",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910467",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Royal family live prince harry put foot in it peace charles",
+    "place": "Sussex, East Sussex, United Kingdom",
+    "fips_country": "UK",
+    "lat": 50.9167,
+    "lon": -0.0833,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": 2.39,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "express.co.uk",
+      "reasons": [
+        "External domain (express.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.express.co.uk/news/royal/2273864/royal-family-live-prince-harry-put-foot-in-it-peace-charles",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910578",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Us ag secretary urges more states to ban cell cultured meat",
+    "place": "Florida, United States",
+    "fips_country": "US",
+    "lat": 27.8333,
+    "lon": -81.717,
+    "cameo_code": "172",
+    "goldstein": -5.0,
+    "avg_tone": 0.0,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "beefcentral.com",
+      "reasons": [
+        "External domain (beefcentral.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.beefcentral.com/news/us-ag-secretary-urges-more-states-to-ban-cell-cultured-meat/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "gdelt-1337910801",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Remigration policy far right europe",
+    "place": "United Kingdom",
+    "fips_country": "UK",
+    "lat": 54.0,
+    "lon": -4.0,
+    "cameo_code": "141",
+    "goldstein": -6.5,
+    "avg_tone": -0.79,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "khaama.com",
+      "reasons": [
+        "External domain (khaama.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.khaama.com/remigration-policy-far-right-europe/",
+    "published_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "rss-prothomalo_en-1916911",
+    "source_type": "news_prothomalo_en",
+    "category": "violent_assault",
+    "keywords": [
+      "killing"
+    ],
+    "title": "Mystery behind killing of intellectuals remains unsolved: Nahid Islam",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://en.prothomalo.com/bangladesh/politics/i2gg5iktmt",
+    "published_utc": "2026-12-14T08:07:24Z"
+  },
+  {
+    "id": "rss-aljazeera-2326462",
+    "source_type": "news_aljazeera",
+    "category": "violent_assault",
+    "keywords": [
+      "killing"
+    ],
+    "title": "Death tolls rises after earthquake hits northwest China",
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+    "published_utc": "2026-12-14T05:17:33Z"
+  },
+  {
+    "id": "rss-bbc_asia-8132356",
+    "source_type": "news_bbc_asia",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-14T01:45:17Z"
+  },
+  {
+    "id": "rss-bbc_world-2249461",
+    "source_type": "news_bbc_world",
+    "category": "violent_assault",
+    "keywords": [
+      "killing"
+    ],
+    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-13T19:22:18Z"
+  },
+  {
+    "id": "rss-bbc_asia-2249461",
+    "source_type": "news_bbc_asia",
+    "category": "violent_assault",
+    "keywords": [
+      "killing"
+    ],
+    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-13T19:22:18Z"
+  },
+  {
+    "id": "rss-bbc_world-6314942",
+    "source_type": "news_bbc_world",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-13T19:02:42Z"
+  },
+  {
+    "id": "rss-bbc_asia-6314942",
+    "source_type": "news_bbc_asia",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-13T19:02:42Z"
+  },
+  {
+    "id": "rss-bbc_asia-9908937",
+    "source_type": "news_bbc_asia",
+    "category": "violent_assault",
+    "keywords": [
+      "killing"
+    ],
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-10T23:43:05Z"
+  },
+  {
+    "id": "rss-bbc_asia-6319136",
+    "source_type": "news_bbc_asia",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+    "place": "Ottawa, Canada",
+    "lat": 45.4215,
+    "lon": -75.6972,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-10T12:21:28Z"
+  },
+  {
+    "id": "rss-bbc_asia-770376",
+    "source_type": "news_bbc_asia",
+    "category": "fraud_cyber",
+    "keywords": [
+      "scam"
+    ],
+    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "place": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "severity": 48,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-10T11:25:53Z"
+  },
+  {
+    "id": "rss-dailystar-7225509",
+    "source_type": "news_dailystar",
+    "category": "violent_assault",
+    "keywords": [
+      "assault"
+    ],
+    "title": "CU sexual assault: Fingers pointed at BCL men",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.thedailystar.net/news/bangladesh/crime-justice/news/cu-sexual-assault-fingers-pointed-bcl-men-3076216",
+    "published_utc": "2022-07-21T21:00:00Z"
+  }
+]

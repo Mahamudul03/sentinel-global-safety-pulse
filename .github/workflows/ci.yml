@@ -1,0 +1,22 @@
+name: CI Tests & Lint
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dev test dependencies
+        run: python -m pip install pytest ruff && python -m pip install -e . --no-deps
+      - name: Run Ruff lint check
+        run: ruff check src scripts tests
+      - name: Run Pytest suite
+        run: pytest -v

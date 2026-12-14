@@ -1,0 +1,136 @@
+{
+  "generated_utc": "2026-12-14T08:33:54Z",
+  "gdelt_source": "cached",
+  "news_sources": {
+    "mode": "cached"
+  },
+  "worldbank_status": "cached",
+  "counts": {
+    "map_events": 54,
+    "gdelt_events": 43,
+    "news_articles": 113,
+    "community_reports": 0,
+    "emergency_countries": 24,
+    "worldbank_countries": 77
+  },
+  "base_keywords": [
+    "crime",
+    "robbery",
+    "bribery",
+    "extortion",
+    "fraud",
+    "cybercrime",
+    "scam",
+    "homicide",
+    "assault",
+    "protest",
+    "riot",
+    "rumor",
+    "misinformation",
+    "police"
+  ],
+  "trending_keywords": [
+    {
+      "keyword": "forest",
+      "count": 16,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "fire",
+      "count": 16,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "australia",
+      "count": 15,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "china",
+      "count": 11,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "attack",
+      "count": 10,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "iran",
+      "count": 8,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "bondi",
+      "count": 8,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "earthquake",
+      "count": 7,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "killed",
+      "count": 7,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "shooting",
+      "count": 6,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "chef",
+      "count": 6,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "indian",
+      "count": 6,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "india",
+      "count": 6,
+      "kind": "adaptive"
+    },
+    {
+      "keyword": "dies",
+      "count": 5,
+      "kind": "adaptive"
+    }
+  ],
+  "categories": {
+    "violent_assault": {
+      "color": "#f43f5e",
+      "en": "Violent Crime & Assault",
+      "bn": "\u09b8\u09b9\u09bf\u0982\u09b8 \u0985\u09aa\u09b0\u09be\u09a7 \u0993 \u09b9\u09be\u09ae\u09b2\u09be"
+    },
+    "robbery_theft": {
+      "color": "#fb923c",
+      "en": "Robbery, Theft & Burglary",
+      "bn": "\u09a1\u09be\u0995\u09be\u09a4\u09bf, \u099b\u09bf\u09a8\u09a4\u09be\u0987 \u0993 \u099a\u09c1\u09b0\u09bf"
+    },
+    "fraud_cyber": {
+      "color": "#a78bfa",
+      "en": "Fraud, Cyber & Financial Crime",
+      "bn": "\u09aa\u09cd\u09b0\u09a4\u09be\u09b0\u09a3\u09be, \u09b8\u09be\u0987\u09ac\u09be\u09b0 \u0993 \u0986\u09b0\u09cd\u09a5\u09bf\u0995 \u0985\u09aa\u09b0\u09be\u09a7"
+    },
+    "bribery_extortion": {
+      "color": "#facc15",
+      "en": "Bribery, Usury & Extortion",
+      "bn": "\u0998\u09c1\u09b7, \u09b8\u09c1\u09a6, \u099a\u09be\u0981\u09a6\u09be\u09ac\u09be\u099c\u09bf \u0993 \u09a6\u09c1\u09b0\u09cd\u09a8\u09c0\u09a4\u09bf"
+    },
+    "unrest_security": {
+      "color": "#38bdf8",
+      "en": "Civil Unrest & Security Alert",
+      "bn": "\u0985\u09b8\u09cd\u09a5\u09bf\u09b0\u09a4\u09be \u0993 \u09a8\u09bf\u09b0\u09be\u09aa\u09a4\u09cd\u09a4\u09be \u09b8\u09a4\u09b0\u09cd\u0995\u09a4\u09be"
+    },
+    "rumor_disinfo": {
+      "color": "#e879f9",
+      "en": "Rumor / Hoax / Fact-Check Alert",
+      "bn": "\u0997\u09c1\u099c\u09ac \u0993 \u09ad\u09c1\u09df\u09be \u09a4\u09a5\u09cd\u09af \u09b8\u09a4\u09b0\u09cd\u0995\u09a4\u09be"
+    }
+  }
+}

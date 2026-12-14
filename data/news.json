@@ -1,0 +1,3190 @@
+[
+  {
+    "id": "rss-prothomalo_en-1916911",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Mystery behind killing of intellectuals remains unsolved: Nahid Islam",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/politics/i2gg5iktmt",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T08:07:24Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-aljazeera-6114476",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "\u2018Killing\u2019 of students in farm marks another grim year for Indian Muslims",
+    "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T07:45:38Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-aljazeera-2326462",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Death tolls rises after earthquake hits northwest China",
+    "summary": "A magnitude 5.8 earthquake struck China&#039;s northwestern Gansu province, killing more than 60 people.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T05:17:33Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-8132356",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+    "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+    "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T01:45:17Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_world-2249461",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T19:22:18Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-2249461",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T19:22:18Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_world-6314942",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T19:02:42Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-6314942",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T19:02:42Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-9908937",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-10T23:43:05Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "killing"
+    ],
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-6319136",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+    "summary": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
+    "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-10T12:21:28Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "murder"
+    ],
+    "place": "Ottawa, Canada",
+    "lat": 45.4215,
+    "lon": -75.6972,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_asia-770376",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-10T11:25:53Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "scam"
+    ],
+    "place": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-dailystar-7225509",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "CU sexual assault: Fingers pointed at BCL men",
+    "summary": "Those who sexually assaulted a female student on Chittagong University campus on July 17 night are members of Bangladesh Chhatra League, said police sources and CU BCL insiders.",
+    "url": "https://www.thedailystar.net/news/bangladesh/crime-justice/news/cu-sexual-assault-fingers-pointed-bcl-men-3076216",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-21T21:00:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "assault"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-prothomalo_en-7763644",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "TOP SHOTS (14 December 2026)",
+    "summary": "",
+    "url": "https://en.prothomalo.com/photo/znlpyzkm1d",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T08:16:27Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-4498208",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T08:13:56Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Kyiv, Ukraine",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-1782825",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Cases rise among children in winter, new vaccine under discussion",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/v9aldnneh5",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T08:13:16Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-6263579",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Cameroon, Chad",
+    "summary": "On 10/12/2026, a forest fire started in Cameroon, Chad, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T08:09:18Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-5137549",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in South Africa",
+    "summary": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T08:08:33Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Johannesburg, South Africa",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-6194992",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "summary": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T08:03:38Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Khartoum, Sudan",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gdacs-6323402",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T08:03:30Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-1546555",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Faridpur boy killed by falling object had metal fragment lodged in right rib: Physician",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/3hb6yfnceh",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T07:35:07Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-9035267",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Mussolini, Lazio & the legacy of fascism",
+    "summary": "Game Theory explores why Mussolini\u2019s legacy continues to surface in Italian football",
+    "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T07:33:45Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-8998628",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Is the Trump administration abandoning Lebanon?",
+    "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+    "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T07:32:34Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-4302539",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Misty winter morning in rural Sylhet",
+    "summary": "",
+    "url": "https://en.prothomalo.com/photo/aafsg1jmnr",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T07:19:08Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Sylhet, Bangladesh",
+    "lat": 24.8949,
+    "lon": 91.8687,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-1167893",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "\u2018No personal remarks\u2019: India\u2019s cricket board warns after Gambhir outburst",
+    "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.",
+    "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T06:54:14Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-6588936",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Nithya Raman sworn in as Los Angeles mayor",
+    "summary": "Raman says the US city is suffering from a &#039;crisis of spirit&#039; and urges residents to &#039;raise your expectations&#039;.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T06:50:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-6732867",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Search underway for dozens trapped by India mine blast",
+    "summary": "At least two workers have died and dozens remain trapped after a coal mine explosion in India&#039;s West Bengal state.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T06:48:23Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-787390",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "KNF not responding, but Bawm leaders have not given up",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/qjsnedtvu2",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T06:17:47Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-3601342",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Jamaat Ameer pays tribute to martyred intellectuals",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/politics/0endu5qxx5",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T06:10:19Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-6559583",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Facebook, WhatsApp, Messenger and Instagram services resume after reported disruption",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/lxsuxfna3o",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T06:07:37Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-9189814",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Tributes at Sydney\u2019s Bondi Beach on anniversary of Hanukkah massacre",
+    "summary": "Surf lifesavers have paused at Sydney\u2019s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T06:04:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Sydney, Australia",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-8944365",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Iran claims drone attack on Kuwaiti airbase",
+    "summary": "Kuwait&#039;s Foreign Ministry condemns &#039;repeated, criminal Iranian attacks&#039; on the country.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T05:35:32Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Tehran, Iran",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-723160",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Rain likely in 2 divisions, cold wave expected despite less fog today",
+    "summary": "",
+    "url": "https://en.prothomalo.com/environment/climate-change/3pzs7myd55",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T05:34:45Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-866140",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T05:33:36Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 85,
+      "source_count": 3,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 56
+  },
+  {
+    "id": "rss-bbc_asia-866140",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T05:33:36Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 85,
+      "source_count": 3,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 56
+  },
+  {
+    "id": "rss-aljazeera-7751761",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "How anti-Muslim hatred was made respectable in the US",
+    "summary": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
+    "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T05:32:24Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-1662391",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "G20 Miami summit: Who\u2019s attending, who\u2019s not and what\u2019s on the agenda?",
+    "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T05:31:51Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-880615",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Trump to host new Israeli PM in Florida next week",
+    "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+    "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T05:17:58Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-9824352",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "China 5.4-magnitude earthquake kills 39, injures 90 in north-western region",
+    "summary": "",
+    "url": "https://en.prothomalo.com/international/asia/azwz0pqbao",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T04:38:22Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 59
+  },
+  {
+    "id": "rss-prothomalo_en-9115301",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Bangladesh suffer multi-format sweep in South Africa, final T20 abandoned",
+    "summary": "",
+    "url": "https://en.prothomalo.com/sports/cricket/jsn60wq5ky",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T04:27:27Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-1901802",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Trump \u2018not happy\u2019 with Houthi targeting of Saudi Arabia",
+    "summary": "US President Donald Trump said he was \u2018not happy\u2019 with Houthi attacks on Saudi Arabia.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T03:52:09Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-9353640",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Australia\u2019s Albanese calls for human oversight as AI cyberattacks escalate",
+    "summary": "Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T03:41:08Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-3386829",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Abducted and killed, body tied up and dumped in river",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/fmssai9mms",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T03:15:09Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-1016807",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Earthquake in northwest China kills at least 61 people",
+    "summary": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T03:02:15Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 85,
+      "source_count": 3,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 56
+  },
+  {
+    "id": "rss-aljazeera-4044035",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "New dawn for Italian football after under-17 World Cup win",
+    "summary": "Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T02:52:21Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-5386625",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Two killed, dozens trapped after Indian coal mine explosion",
+    "summary": "Officials in India&#039;s West Bengal state say 48 workers are feared trapped underground.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T02:15:28Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-161881",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Israeli teens confronted after spitting at Armenian monastery",
+    "summary": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T02:12:27Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-aljazeera-3178867",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Le Pen\u2019s curious far-right campaign in France\u2019s far-flung Mayotte",
+    "summary": "France\u2019s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T02:10:26Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-2971540",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+    "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T01:08:02Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Ottawa, Canada",
+    "lat": 45.4215,
+    "lon": -75.6972,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-6188825",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in C\u00f4te d'Ivoire",
+    "summary": "On 11/12/2026, a forest fire started in C\u00f4te d'Ivoire, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T00:04:07Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-3627125",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-14T00:02:17Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-9788697",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Should India's bank customers be worried about their money?",
+    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T23:34:11Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-8734755",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green earthquake (Magnitude 5.4M, Depth:10km) in China 13/12/2026 21:13 UTC, 40 thousand in MMI VI.",
+    "summary": "On 12/13/2026 9:13:20 PM, an earthquake occurred in China potentially affecting 40 thousand in MMI VI. The earthquake had Magnitude 5.4M, Depth:10km.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-13T21:29:15Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-bbc_world-117547",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T20:59:41Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-1115254",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Journey drummer Deen Castronovo dies aged 62",
+    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+    "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T20:10:42Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-8567982",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T18:45:13Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Jerusalem",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-4486472",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "TV actor Lee Majors dies aged 87",
+    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T16:43:12Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-6041369",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-13T16:02:09Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-5809783",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "summary": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-13T16:01:24Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Khartoum, Sudan",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gdacs-3364778",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in South Sudan",
+    "summary": "On 12/12/2026, a forest fire started in South Sudan, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-13T16:00:56Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Khartoum, Sudan",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-6659004",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Mystery remains over how metal objects struck the ground after loud explosions",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/dimrkvmsxh",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-13T15:49:43Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-1119522",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T11:33:40Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-prothomalo_en-6580344",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "Fear persists in Faridpur\u2019s Charkumari; no police presence overnight, no expert team arrives",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/46wtolt7cm",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-13T11:18:41Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.prothomalo.com",
+      "reasons": [
+        "External domain (en.prothomalo.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-715651",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T10:38:08Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-9524157",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-13T08:01:15Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-1747681",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+    "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T04:13:21Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-bbc_world-3324814",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+    "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T03:36:30Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-1717710",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Escaped tiger recaptured alive in India after a week on loose",
+    "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T02:25:54Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-1240447",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-13T00:27:57Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-181290",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "500 applications and no luck: A top student's battle to find a job in China",
+    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T22:59:55Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-181290",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "500 applications and no luck: A top student's battle to find a job in China",
+    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T22:59:55Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-1559851",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "summary": "On 10/12/2026, a forest fire started in South Sudan, Central African Republic, until 12/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034419",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-12T20:03:09Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Khartoum, Sudan",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-bbc_world-2755394",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T19:03:04Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_world-2608731",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T13:56:31Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-1572264",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034414",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-12T12:03:06Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-4250364",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034410",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-12T08:03:08Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-1053247",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-12T08:02:15Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-4930180",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+    "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-12T00:27:21Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-1113160",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+    "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-11T23:37:14Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-5106542",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+    "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+    "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-11T23:09:01Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Asia",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-7205777",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
+    "summary": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind ",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-11T20:21:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-2651960",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-11T17:03:26Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Asia",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-7222611",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Viral star Punch, the Japanese baby monkey, dies",
+    "summary": "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.",
+    "url": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-11T14:13:49Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Asia",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-535621",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 10/12/2026, a forest fire started in Australia, until 12/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034387",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-11T12:00:44Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gdacs-1659822",
+    "source_id": "gdacs",
+    "source_name": "GDACS Alerts",
+    "region": "Global",
+    "title": "Green forest fire notification in Australia",
+    "summary": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034344",
+    "domain": "gdacs.org",
+    "published_utc": "2026-12-11T09:40:37Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "gdacs.org",
+      "reasons": [
+        "Recognized outlet (gdacs.org)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-4636858",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+    "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-10T19:28:58Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lon": 149.13,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-6365377",
+    "source_id": "bbc_asia",
+    "source_name": "BBC Asia",
+    "region": "Asia",
+    "title": "Elephants join search for Indian tiger on the loose for six days",
+    "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+    "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-10T09:53:36Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-1242063",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
+    "summary": "Bringing the second day of this year's Coachella to a close, K-Pop girl group Blackpink made history Saturday night when they became the first Asian act to ever headline the festival. To a crowd of, reportedly, over 125,000 people, Jennie, Jisoo, Lisa and Ros\u00e9",
+    "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-18T15:39:40Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-54919",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Still haven't filed your taxes? Here's what you need to know",
+    "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+    "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-14T20:07:40Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-7366929",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Markets digest bank earnings after recent turmoil",
+    "summary": "",
+    "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-14T20:00:28Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-9410825",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Retail spending fell in March as consumers pull back",
+    "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+    "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-14T14:29:52Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-4002609",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Analysis: Fox News is about to enter the true No Spin Zone",
+    "summary": "This is it.",
+    "url": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-14T06:41:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-6413880",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
+    "summary": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
+    "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-13T21:13:04Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-5084088",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "'I was up to my waist down a hippo's throat.' He survived, and here's his advice",
+    "summary": "Paul Templer was living his best life.",
+    "url": "https://www.cnn.com/travel/article/hippo-attack-avoid-survive-paul-templer/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-12T12:44:43Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-171247",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Michael Jordan's 1998 NBA Finals sneakers sell for a record $2.2 million",
+    "summary": "In 1998, Michael Jordan laced up a pair of his iconic black and red Air Jordan 13s to bring home a Bulls victory during Game 2 of his final NBA championship \u2014 and now they are the most expensive sneakers ever to sell at auction. The game-winning sneakers sold ",
+    "url": "https://www.cnn.com/style/article/michael-jordan-sneakers-1998-finals-sothebys-auction-record/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-12T03:17:57Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-1080009",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "How Playboy cut ties with Hugh Hefner to create a post-MeToo brand",
+    "summary": "Hugh Hefner launched Playboy Magazine 70 years ago this year. The first issue included a nude photograph of Marilyn Monroe, which he had purchased and published without her knowledge or consent.",
+    "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-11T07:10:28Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-8956148",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
+    "summary": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
+    "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-10T12:22:59Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-1115561",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Here's the real reason to turn on airplane mode when you fly",
+    "summary": "We all know the routine by heart: \"Please ensure your seats are in the upright position, tray tables stowed, window shades are up, laptops are stored in the overhead bins and electronic devices are set to flight mode.\"",
+    "url": "https://www.cnn.com/travel/article/airplane-mode-reasons-why/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-07T12:52:23Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-6541271",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "'A definitive backslide.' Inside fashion's worrying runway trend",
+    "summary": "Now that the Fall-Winter 2023 catwalks have been disassembled, it's clear one trend was more pervasive than any collective penchant for ruffles, pleated skirts or tailored coats.",
+    "url": "https://www.cnn.com/style/article/fashion-week-fall-winter-2023-size-diversity-skinny-wegovy/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-04-06T20:53:38Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-2636399",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Relaxed entry rules make it easier than ever to visit this stunning Asian nation",
+    "summary": "Due to its remoteness and short summer season, Mongolia has long been a destination overlooked by travelers.",
+    "url": "https://www.cnn.com/travel/article/mongolia-reasons-to-visit-2023/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-03-31T04:25:31Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-2719403",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Scientists identify secret ingredient in Leonardo da Vinci paintings",
+    "summary": "\"Old Masters\" such as Leonardo da Vinci, Sandro Botticelli and Rembrandt may have used proteins, especially egg yolk, in their oil paintings, according to a new study.",
+    "url": "https://www.cnn.com/style/article/old-masters-da-vinci-egg-yolk-painting-scn/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-03-30T17:43:18Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-7361022",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "The surreal facades of America's strip clubs",
+    "summary": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer Fran\u00e7ois Prost was looking for something altogether different during his recent road trip across Ame",
+    "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2023-03-06T14:13:40Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-2412866",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "CU admin identifies 2 molesters",
+    "summary": "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night.",
+    "url": "https://www.thedailystar.net/youth/education/campus/news/cu-admin-identifies-2-molesters-3076956",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-22T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Chattogram, Bangladesh",
+    "lat": 22.3569,
+    "lon": 91.7832,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-7296280",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Rohingya genocide case to proceed",
+    "summary": "The World Court yesterday rejected Myanmar\u2019s objections to a genocide case over its treatment of the Muslim Rohingya minority, paving the way for the case to be heard in full.",
+    "url": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-22T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Yangon, Myanmar",
+    "lat": 16.8409,
+    "lon": 96.1735,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-2635430",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Need 1 week to assess situation",
+    "summary": "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week\u2019s time to address the issue.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-22T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-2138734",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Wasfia 1st Bangladeshi to conquer K2",
+    "summary": "Renowned Bangladeshi mountaineer Wasfia Nazreen conquered the treacherous K2 in Pakistan, becoming the first person from Bangladesh to summit the second-tallest mountain in the world.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-22T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-9331434",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Noab hikes newspaper price by Tk 2 from Jul 25",
+    "summary": "All newspapers owned by the members of Newspaper Owners\u2019 Association of Bangladesh (Noab) will see a price increase of at least Tk 2 per issue from July 25.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/noab-hikes-newspaper-price-tk-2-jul-25-3076201",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-21T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-4429984",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Yet-to-start mega projects: Consider putting them on hold",
+    "summary": "Given the current economic situation, the government should consider suspending mega projects the physical work of which has yet to begin, economist Debapriya Bhattacharya said yesterday.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/yet-start-mega-projects-consider-putting-them-hold-3076221",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-21T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-6368540",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "\u2018You cannot remain silent\u2019",
+    "summary": "The High Court yesterday came down hard on Bangladesh Railway for mismanagement, ticket scalping and carrying passengers on the train roofs.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/you-cannot-remain-silent-3076231",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-21T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-8724284",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "Electricity crisis may worsen",
+    "summary": "The government\u2019s plan for one to two hours of daily power cuts is failing, especially in the north, and the signs are that the electricity crisis may worsen across the country in the coming days.",
+    "url": "https://www.thedailystar.net/news/bangladesh/news/power-crisis-may-worsen-3075341",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-20T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-dailystar-34137",
+    "source_id": "dailystar",
+    "source_name": "The Daily Star",
+    "region": "Bangladesh",
+    "title": "EC\u2019s dialogue hits a snag as BNP skips it",
+    "summary": "The BNP yesterday skipped Election Commission\u2019s dialogue seeking recommendations of political parties on how to hold a free and fair general election.",
+    "url": "https://www.thedailystar.net/news/bangladesh/politics/news/ecs-dialogue-parties-runs-snag-3075346",
+    "domain": "thedailystar.net",
+    "published_utc": "2022-07-20T12:00:00Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-5153679",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "These were the best and worst places for air quality in 2021, new report shows",
+    "summary": "Air pollution spiked to unhealthy levels around the world in 2021, according to a new report.",
+    "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2022-03-22T16:43:47Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-4430901",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Not only is Lake Powell's water level plummeting because of drought, its total capacity is shrinking, too",
+    "summary": "Lake Powell, the second-largest human-made reservoir in the US, has lost nearly 7% of its potential storage capacity since 1963, when Glen Canyon Dam was built, a new report shows.",
+    "url": "https://www.cnn.com/2022/03/21/us/lake-powell-capacity-shrinking-drought-climate/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2022-03-21T19:54:24Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-cnn_world-5286993",
+    "source_id": "cnn_world",
+    "source_name": "CNN World",
+    "region": "Global",
+    "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
+    "summary": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
+    "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
+    "domain": "cnn.com",
+    "published_utc": "2022-03-20T07:01:50Z",
+    "category": "unrest_security",
+    "safety_matched": false,
+    "keywords": [],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "cnn.com",
+      "reasons": [
+        "Recognized outlet (cnn.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  }
+]
