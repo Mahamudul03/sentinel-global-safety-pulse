@@ -2,8 +2,8 @@ name: Update Live OSINT Feed & Deploy Pages
 
 on:
   schedule:
-    # Free GitHub Actions refresh every 20 minutes (aligned with 15-min GDELT cycles)
-    - cron: "*/20 * * * *"
+    # Off-peak staggered 30-minute cron avoids GitHub Actions top-of-hour queue drops
+    - cron: "11,41 * * * *"
   workflow_dispatch:
   push:
     branches: ["main"]

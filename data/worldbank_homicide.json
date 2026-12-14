@@ -660,6 +660,18 @@
     "country": "Australia",
     "series": [
       {
+        "year": 2015,
+        "rate_per_100k": 0.99
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.93
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.84
+      },
+      {
         "year": 2018,
         "rate_per_100k": 0.88
       },
@@ -807,6 +819,18 @@
     "iso3": "BGD",
     "country": "Bangladesh",
     "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 2.53
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 2.23
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 2.19
+      },
       {
         "year": 2018,
         "rate_per_100k": 2.34
@@ -1036,6 +1060,18 @@
     "country": "Brazil",
     "series": [
       {
+        "year": 2015,
+        "rate_per_100k": 28.85
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 30.12
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 31.16
+      },
+      {
         "year": 2018,
         "rate_per_100k": 27.16
       },
@@ -1136,6 +1172,18 @@
     "country": "Canada",
     "series": [
       {
+        "year": 2015,
+        "rate_per_100k": 1.7
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.69
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 1.81
+      },
+      {
         "year": 2018,
         "rate_per_100k": 1.78
       },
@@ -1219,6 +1267,18 @@
     "iso3": "CHN",
     "country": "China",
     "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.66
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.61
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.57
+      },
       {
         "year": 2018,
         "rate_per_100k": 0.53
@@ -1668,6 +1728,18 @@
     "country": "France",
     "series": [
       {
+        "year": 2015,
+        "rate_per_100k": 1.56
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.2
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 1.09
+      },
+      {
         "year": 2018,
         "rate_per_100k": 1.06
       },
@@ -1715,6 +1787,18 @@
     "iso3": "DEU",
     "country": "Germany",
     "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.83
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.16
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.98
+      },
       {
         "year": 2018,
         "rate_per_100k": 0.95
@@ -2072,6 +2156,18 @@
     "country": "India",
     "series": [
       {
+        "year": 2015,
+        "rate_per_100k": 3.34
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 3.15
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 3.08
+      },
+      {
         "year": 2018,
         "rate_per_100k": 3.03
       },
@@ -2134,5 +2230,541 @@
     ],
     "latest_year": 2023,
     "latest_rate": 0.65
+  },
+  "ARE": {
+    "iso3": "ARE",
+    "country": "United Arab Emirates",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.69
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.68
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.69
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.45
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.69
+      }
+    ],
+    "latest_year": 2022,
+    "latest_rate": 0.69
+  },
+  "GBR": {
+    "iso3": "GBR",
+    "country": "United Kingdom",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.95
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.17
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 1.18
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 1.09
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 1.15
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.95
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 1.12
+      }
+    ],
+    "latest_year": 2021,
+    "latest_rate": 1.12
+  },
+  "JPN": {
+    "iso3": "JPN",
+    "country": "Japan",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.29
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.28
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.24
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 0.26
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.25
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.25
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.23
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.23
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 0.23
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 0.23
+  },
+  "KOR": {
+    "iso3": "KOR",
+    "country": "Korea, Rep.",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.74
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.69
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.58
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 0.6
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.57
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.59
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.47
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.5
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 0.48
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 0.48
+  },
+  "MYS": {
+    "iso3": "MYS",
+    "country": "Malaysia",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 1.59
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.43
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 1.17
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 0.98
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.93
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.75
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.71
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.69
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 0.73
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 0.73
+  },
+  "NGA": {
+    "iso3": "NGA",
+    "country": "Nigeria",
+    "series": [
+      {
+        "year": 2016,
+        "rate_per_100k": 32.44
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 21.1
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 15.75
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 15.75
+  },
+  "NLD": {
+    "iso3": "NLD",
+    "country": "Netherlands",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.61
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.55
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.76
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 0.57
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.71
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.69
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.71
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.8
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 0.69
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 0.69
+  },
+  "PAK": {
+    "iso3": "PAK",
+    "country": "Pakistan",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 4.37
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 3.87
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 3.69
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 3.63
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 3.47
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 3.55
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 3.79
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 4.08
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 4.33
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 4.33
+  },
+  "SAU": {
+    "iso3": "SAU",
+    "country": "Saudi Arabia",
+    "series": [
+      {
+        "year": 2018,
+        "rate_per_100k": 0.74
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.94
+      }
+    ],
+    "latest_year": 2019,
+    "latest_rate": 0.94
+  },
+  "SGP": {
+    "iso3": "SGP",
+    "country": "Singapore",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 0.25
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 0.32
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 0.2
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 0.16
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 0.21
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 0.18
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 0.11
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 0.12
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 0.07
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 0.07
+  },
+  "SWE": {
+    "iso3": "SWE",
+    "country": "Sweden",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 1.14
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 1.07
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 1.12
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 1.06
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 1.08
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 1.2
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 1.08
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 1.11
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 1.15
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 1.15
+  },
+  "TUR": {
+    "iso3": "TUR",
+    "country": "Turkiye",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 2.79
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 3.31
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 3.06
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 2.56
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 2.4
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 2.49
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 2.5
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 2.62
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 3.23
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 3.23
+  },
+  "USA": {
+    "iso3": "USA",
+    "country": "United States",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 4.87
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 5.29
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 5.21
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 4.89
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 4.93
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 6.35
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 6.78
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 6.51
+      },
+      {
+        "year": 2023,
+        "rate_per_100k": 5.76
+      }
+    ],
+    "latest_year": 2023,
+    "latest_rate": 5.76
+  },
+  "ZAF": {
+    "iso3": "ZAF",
+    "country": "South Africa",
+    "series": [
+      {
+        "year": 2015,
+        "rate_per_100k": 32.92
+      },
+      {
+        "year": 2016,
+        "rate_per_100k": 33.21
+      },
+      {
+        "year": 2017,
+        "rate_per_100k": 35.28
+      },
+      {
+        "year": 2018,
+        "rate_per_100k": 35.87
+      },
+      {
+        "year": 2019,
+        "rate_per_100k": 35.79
+      },
+      {
+        "year": 2020,
+        "rate_per_100k": 32.98
+      },
+      {
+        "year": 2021,
+        "rate_per_100k": 40.94
+      },
+      {
+        "year": 2022,
+        "rate_per_100k": 43.72
+      }
+    ],
+    "latest_year": 2022,
+    "latest_rate": 43.72
   }
 }

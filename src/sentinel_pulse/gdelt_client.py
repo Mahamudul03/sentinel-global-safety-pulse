@@ -74,11 +74,16 @@ def parse_export_csv_text(csv_text: str, max_events: int = 160) -> list[dict[str
 
         ver = score_verification(summary, url=source_url, num_sources=num_sources)
         sev = severity_score(category, cameo_code=cameo, num_sources=num_sources, avg_tone=avg_tone)
-        iso_date = (
-            f"{sqldate[:4]}-{sqldate[4:6]}-{sqldate[6:8]}T00:00:00Z"
-            if len(sqldate) == 8
-            else ""
-        )
+        dateadded = row[59].strip()
+        if len(dateadded) == 14 and dateadded.isdigit():
+            iso_date = (
+                f"{dateadded[:4]}-{dateadded[4:6]}-{dateadded[6:8]}"
+                f"T{dateadded[8:10]}:{dateadded[10:12]}:{dateadded[12:14]}Z"
+            )
+        elif len(sqldate) == 8:
+            iso_date = f"{sqldate[:4]}-{sqldate[4:6]}-{sqldate[6:8]}T00:00:00Z"
+        else:
+            iso_date = ""
 
         events.append(
             {
@@ -103,11 +108,14 @@ def parse_export_csv_text(csv_text: str, max_events: int = 160) -> list[dict[str
             }
         )
 
-    events.sort(key=lambda item: (int(item["severity"]), int(item["num_sources"])), reverse=True)
+    events.sort(
+        key=lambda item: (str(item["published_utc"]), int(item["severity"]), int(item["num_sources"])),
+        reverse=True,
+    )
     return events[:max_events]
 
 
-def fetch_latest_gdelt_events(max_events: int = 160, timeout: int = 20) -> tuple[list[dict[str, object]], str]:
+def fetch_latest_gdelt_events(max_events: int = 240, timeout: int = 20) -> tuple[list[dict[str, object]], str]:
     """Download latest GDELT v2 export zip referenced by lastupdate.txt and parse safety signals."""
     req = urllib.request.Request(LASTUPDATE_URL, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=timeout) as resp:

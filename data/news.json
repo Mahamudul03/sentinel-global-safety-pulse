@@ -1,18 +1,691 @@
 [
   {
-    "id": "rss-prothomalo_en-3973276",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
+    "id": "rss-gnews_crime_global-8446809",
+    "source_id": "gnews_crime_global",
+    "source_name": "ABC7 Bay Area",
+    "region": "Global",
+    "title": "59-year-old arrested for allegedly shooting man in head with arrow in San Jose, police say",
+    "summary": "59-year-old arrested for allegedly shooting man in head with arrow in San Jose, police say &nbsp;&nbsp; ABC7 Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0NMclpudHBBb1czdWVfbEV6QnpFNVBTWWV3RHYtbEFjX2E4RlpWN01jNHRUZjVUdkZKeWRvVVpHeDBPUy1kbHpsZTNGRnR0dXZOckJ5eE5GQTdRR1U5N2VXMzI1ZndMMFJkankwSHhrWmxsYXkzbkFDUHRjakd5U1FzY3ZuSnYtOVk4Z0dmbnZyYWEwQmd3ZWxTUFN1SXJOajJkTWJHUFlxRGpEVUNF0gG0AUFVX3lxTFBNakI2d1pOMS1jOVpIZUxCWkprdFdYQVpyNTRfOVVXTFYwYnFfUFBRWnh0cXN3Z0lETWxHZmdTd3A4VWVuRV9pMnpzamRzdVhkWXVUZW5aYkpZWGhzRUVRZW9mdlQwTkluaUNvZ1hzUVJucWRRVFdscG9ZWGk2TkJ3REpLQmo3Q2FJbVJabXBoTzMzUmJ5aFlmaWlWeDNGcHUxNF9vcFdaV2ZlTHJfWTFBNWhXQw?oc=5",
+    "domain": "abc7news.com",
+    "published_utc": "2026-12-14T19:08:49Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "arrested",
+      "police",
+      "shooting"
+    ],
+    "place": "San Jose, USA",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abc7news.com",
+      "reasons": [
+        "External domain (abc7news.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-aljazeera-238524",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "Thirteen killed in Colombia\u2019s Cauca region amid wave of attacks",
+    "summary": "President Abelardo de la Espriella accused two trucks of men of carrying out a predawn shooting in the province Cauca.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T18:51:45Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Bogot\u00e1, Colombia",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-8576080",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "The Washington Post",
+    "region": "Global",
+    "title": "Opinion | The U.S. needs a national fraud strategy to fight scammers",
+    "summary": "Opinion | The U.S. needs a national fraud strategy to fight scammers &nbsp;&nbsp; The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3FjRlp5cHlTeTlSRFp5UWtzdmtpM1ZOLXp6SXlocHpjUkZfLVZLYjg1akZGa0FvRDBWSF9GY3Z3Qmg0SmlPeWJBTllEVTRXNjZzR01oOUw5V2Rsa1RJT0FJZHdRLUMzQUdSdXJha28wS1lnSFN2cjdGcGtVSGd6OWFWOWtUUURfN2s1Q0VKMUFBRnYzMnhKM091TUxIQVY4SE5SRmw4ak0?oc=5",
+    "domain": "washingtonpost.com",
+    "published_utc": "2026-12-14T18:28:45Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "fraud"
+    ],
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "washingtonpost.com",
+      "reasons": [
+        "External domain (washingtonpost.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_bd_crime-1631970",
+    "source_id": "gnews_bd_crime",
+    "source_name": "Daily Voice Of Asia",
     "region": "Bangladesh",
-    "title": "Mystery behind killing of intellectuals remains unsolved: Nahid Islam",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/politics/i2gg5iktmt",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T08:07:24Z",
+    "title": "Two crude bombs at the Secretariat bring back the weeks of arson",
+    "summary": "Two crude bombs at the Secretariat bring back the weeks of arson &nbsp;&nbsp; Daily Voice Of Asia",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVJES2UtSlA0Q0hsc2I1NURvWmFYWGMzTlJDa05ZM0ZlWlFfdnpieUp4eUVnWlo3MVZWTU9MN211OE5na3ZEZTVKQzJGdkdkWTVnUm9oejh3YUppejVUd2dKelhIMW56RmFrYTJHbEdTUXNBeFJ3T1RhcHBBNHc0QkFGMGNmSGxjLWlDWUkyUVhXcFZoT25VSE5QeXZob2tPU0E?oc=5",
+    "domain": "dailyvoa.com",
+    "published_utc": "2026-12-14T18:27:50Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "arson"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailyvoa.com",
+      "reasons": [
+        "External domain (dailyvoa.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_crime_global-3050340",
+    "source_id": "gnews_crime_global",
+    "source_name": "WLKY",
+    "region": "Global",
+    "title": "Bloomington police identify suspect in deadly shooting at College Mall",
+    "summary": "Bloomington police identify suspect in deadly shooting at College Mall &nbsp;&nbsp; WLKY",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXZfLWlZZ05xbFc1eGE3a1dJUHV2N2IzVXlORHBGU1BGeXRMRndMMndjeVlPSmd2S0M0YXZXVnpzYW83bXhPemhFM0twbmdTS3V6UzR1VlUyNTQ4RWp6WXNoVk15bGZoNFBlSjJnSVZtN05sNHhneG5HNEtma1pRTHpZZHdtY0lVMGRTc0JvWQ?oc=5",
+    "domain": "wlky.com",
+    "published_utc": "2026-12-14T18:23:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "police",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "wlky.com",
+      "reasons": [
+        "External domain (wlky.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 74
+  },
+  {
+    "id": "rss-dhaka_tribune-7774350",
+    "source_id": "dhaka_tribune",
+    "source_name": "Dhaka Tribune",
+    "region": "Bangladesh",
+    "title": "Miscreants set passenger bus on fire in Dhaka's Badda",
+    "summary": "Fire Service and police confirmed the incident involving an Achim Paribahan bus on Monday night Details",
+    "url": "https://www.dhakatribune.com/bangladesh/dhaka/427580/miscreants-set-passenger-bus-on-fire-in-dhaka-s",
+    "domain": "dhakatribune.com",
+    "published_utc": "2026-12-14T18:21:28Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "dhakatribune.com",
+      "reasons": [
+        "Recognized outlet (dhakatribune.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-8728731",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Inc.com",
+    "region": "Global",
+    "title": "Holiday Cybercrime Is Surging. Visa Says AI Is Making It Worse",
+    "summary": "Holiday Cybercrime Is Surging. Visa Says AI Is Making It Worse &nbsp;&nbsp; Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUFPc2pzQXBHbGptSEVFSnpWVy1qTmR6STVpejFOUVVvdnNNTFpvYTdaSnp5UFlqTlFFLTVrNk5sa3prQkFtZ2Y0QVNtNlRKS25Ob3BuNnk3Q2djbEo4dkFYS3NxcFpNMlpqM2hNaUxyc0lfcmt4VThZN2pObU5EY2hucWVlLXNlX0N4QUVlaTVod19YYmU4Q3l6MnczSnFFcEtDdTlB?oc=5",
+    "domain": "inc.com",
+    "published_utc": "2026-12-14T18:20:51Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "cybercrime"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "inc.com",
+      "reasons": [
+        "External domain (inc.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-bbc_world-2233305",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+    "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T18:17:42Z",
     "category": "violent_assault",
     "safety_matched": true,
     "keywords": [
       "killing"
+    ],
+    "place": "Kyiv, Ukraine",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-bbc_world-6725247",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "At least 13 killed in armed attack in Colombia, president says",
+    "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+    "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T18:16:02Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "armed attack",
+      "shooting"
+    ],
+    "place": "Bogot\u00e1, Colombia",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-4232534",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Bitdefender",
+    "region": "Global",
+    "title": "Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure",
+    "summary": "Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure &nbsp;&nbsp; Bitdefender",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGxzUW9QanpEeGowMDdsMTJCR2xpY1RFV3dUNVVmQzhzVjYwb0dQQ1dRQUFYc3FLMEZGbUxpMjdxZVZZcERRM1hBbDg5Rmg2OWVRWmRERGtrd3BZOXg4anhna0JVSS1kb1JVY0NhaVFvaGpxZlAzOTlCNXV6YXp4N1RERU5VU3ZCb2IySXh0VXc2dFNKZ2pfbHVHOEFxRUdPRk5lZGJHX0pvS1d1VERQMkVfcWw4SUJJRjVkaC1ocFlLdDhVVWpv?oc=5",
+    "domain": "bitdefender.com",
+    "published_utc": "2026-12-14T18:14:47Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "bitdefender.com",
+      "reasons": [
+        "External domain (bitdefender.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 54
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-768656",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Central Nebraska Today",
+    "region": "Global",
+    "title": "Elderly G.I. woman may lose $20,000 cash in fraud incident",
+    "summary": "Elderly G.I. woman may lose $20,000 cash in fraud incident &nbsp;&nbsp; Central Nebraska Today",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTgyWG9qMUNjNDJ6a3VDOTA1QnpJRnFYMW1OQzJnZUpVWXdGemtLYm1EX19sUUtDcTJ3MTM4cmE5UEM1akllWTZncU9mRVVnT2FDb3ppQlNWYXVSWjFhOWRCSWJYcE0xR0ppNU5JS2pfNFpRSkhsZTVaY1Izd1A3TFpCMXFtbG1NVTlpRTNXRVlGM0lxb2MyT0ktQzdXNzdNMThNdUh2MA?oc=5",
+    "domain": "centralnebraskatoday.com",
+    "published_utc": "2026-12-14T18:11:00Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "fraud"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "centralnebraskatoday.com",
+      "reasons": [
+        "External domain (centralnebraskatoday.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-5089611",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "The Herald Journal",
+    "region": "Global",
+    "title": "Goldenwest fraud experts share tips to avoid scams",
+    "summary": "Goldenwest fraud experts share tips to avoid scams &nbsp;&nbsp; The Herald Journal",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYUs2MkxXZ2FFbzVjTktkT1l5MjdDMkNUNEktWUR2RDl4OTI0bFFBdnR0aWl2NFRISlo4bVdQcVQzai1MUlV3MlBtNU4zTkxyMHF5bHRzQVNJaDZsck96TWpvb25odHVkNU5Tbk9aZlQzbENFcEVFRnVDSVhfUHR6ZTgyY0h3d1N3WXRNdWg3ZEU1QTd6SUh6NjZDcjNJZjRoZEhkb05xX2NRczJJZmViV1YxZEVzU2RxclJyTnZ6NURxanhiVFlJ?oc=5",
+    "domain": "hjnews.com",
+    "published_utc": "2026-12-14T18:00:00Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "fraud"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "hjnews.com",
+      "reasons": [
+        "External domain (hjnews.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-bbc_world-658453",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "region": "Global",
+    "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+    "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.co.uk",
+    "published_utc": "2026-12-14T17:53:10Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "murder"
+    ],
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-2095469",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Military.com",
+    "region": "Global",
+    "title": "Dishonorably Discharged Army Soldier Imprisoned for $350K Scam Targeting Disabled Veterans",
+    "summary": "Dishonorably Discharged Army Soldier Imprisoned for $350K Scam Targeting Disabled Veterans &nbsp;&nbsp; Military.com",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjVNZnZtMVl4dHpIQU5sUXFYQjNob3B5SnBkXzJUbllJd2ZNbVY2LUhjdFQzc3BoVW1zb1hYMVBqcXo3TFNiU0t3eDBwM3lvNHRsazFIWVNzMGNSYmFYb3RLc1MyT21rZWdmR1M0T2FmWDB0dVpGQnRqblBtTTdSczFMTERNbnc5Yzc2bjFmRGxORVFIMHdJMTNGQ3JYUWMtSTZHeXlvcw?oc=5",
+    "domain": "military.com",
+    "published_utc": "2026-12-14T17:51:37Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "scam"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "military.com",
+      "reasons": [
+        "External domain (military.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_crime_global-4049153",
+    "source_id": "gnews_crime_global",
+    "source_name": "WZTV",
+    "region": "Global",
+    "title": "Brentwood man charged in deadly shooting at Franklin home",
+    "summary": "Brentwood man charged in deadly shooting at Franklin home &nbsp;&nbsp; WZTV",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3RnMG9mbGRsWlRCYmFHSS1oaWw1R1ZKY0VlV1RRbUZ1Z3p5UkhsN1d0dGg1WXNfUXd1VTU1Vjc4eEdsRzRlNFQ1YVNQUWtYZGZzMnFyQXdnYVpKTVpDbHZhMS1FYnpTTkxHdDdEOE5CMll0bHFGVmNrNDJCR252d0dONGN4dEE2bmxrT3RWMA?oc=5",
+    "domain": "fox17.com",
+    "published_utc": "2026-12-14T17:51:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "charged",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "fox17.com",
+      "reasons": [
+        "External domain (fox17.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 74
+  },
+  {
+    "id": "rss-gnews_crime_global-146138",
+    "source_id": "gnews_crime_global",
+    "source_name": "The New York Times",
+    "region": "Global",
+    "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai",
+    "summary": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai &nbsp;&nbsp; The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEt0Y1NxU3VkbjZSV3J1b3FSZ3k0a3pEckNKWVBhMVJUM2FXZi04R2ktdi1uWlFiQjJQUnpNTnM2VEZnRjQ4RUhLaXhmYUxySWdJSG1jVGtUU2hIX3ltLVJQVVhUNGNOVkdWaXRSR0E3X3g5cU5IRm5VZWh2VkJyb3BCSGxVdkc4YTN0WXJHMmpvaW5YSkp3ZThNSzFZeVE?oc=5",
+    "domain": "nytimes.com",
+    "published_utc": "2026-12-14T17:49:17Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "murder"
+    ],
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "nytimes.com",
+      "reasons": [
+        "External domain (nytimes.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-aljazeera-4412617",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "region": "Global",
+    "title": "UK\u2019s Metropolitan Police arrest senior officers amid corruption probe",
+    "summary": "UK media report that those arrested include a senior officer in the force&#039;s anti-corruption unit.",
+    "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "published_utc": "2026-12-14T17:39:50Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "arrest",
+      "arrested",
+      "corruption",
+      "police"
+    ],
+    "place": "London, UK",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gnews_crime_global-6301739",
+    "source_id": "gnews_crime_global",
+    "source_name": "ICE | U.S. Immigration and Customs Enforcement (.gov)",
+    "region": "Global",
+    "title": "RICO, drug trafficking, and murder charges filed against 13 alleged \u201cFather Killers\u201d gang members in HSTF-led Indianapolis investigation",
+    "summary": "RICO, drug trafficking, and murder charges filed against 13 alleged \u201cFather Killers\u201d gang members in HSTF-led Indianapolis investigation &nbsp;&nbsp; ICE | U.S. Immigration and Customs Enforcement (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTU0c3R6V3FsRXpYdVdhU0hYQ3h5ZXRKRWQ1aE9pR0N3Y0RlbjQ1YU1xVWxjbE9MdlBDYWtDaHlROERIMURlTmFfU2FQZUw0ODB2cXZ2WEwxQWpfdzVuSVZORXFmMVVQeXptUzhwT2hQdFlRMXZqb0lUODRJN1NiLXk1U3laVGxuRlBNSkRLNVlVQmkwaEt6NWdpcDgyanRZS2tzTEM1WHZqNndCWlQ4TXdTblRBUFl3ZE9R?oc=5",
+    "domain": "ice.gov",
+    "published_utc": "2026-12-14T17:30:23Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "gang",
+      "murder",
+      "trafficking"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 70,
+      "source_count": 1,
+      "domain": "ice.gov",
+      "reasons": [
+        "Official government/institutional domain",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-3864669",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "The Record from Recorded Future News",
+    "region": "Global",
+    "title": "International law enforcement maneuver takes down Akira ransomware gang",
+    "summary": "International law enforcement maneuver takes down Akira ransomware gang &nbsp;&nbsp; The Record from Recorded Future News",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zdjYtaDFodWNUTlZ3Zl84bk9rUUZVaWNaeUVELUNKQmhMQWhEYmVlMmhoVkFYQV9uOTJzRUVDYUwxd1BnbHpHbTAtRkN3c1VaSnVfMS1CaUJXSmt2X3c?oc=5",
+    "domain": "therecord.media",
+    "published_utc": "2026-12-14T17:19:42Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "gang",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "therecord.media",
+      "reasons": [
+        "External domain (therecord.media)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 51
+  },
+  {
+    "id": "rss-gnews_crime_global-5087086",
+    "source_id": "gnews_crime_global",
+    "source_name": "KETV",
+    "region": "Global",
+    "title": "Council Bluffs police say physical disturbance led to deadly shooting",
+    "summary": "Council Bluffs police say physical disturbance led to deadly shooting &nbsp;&nbsp; KETV",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSy1famhCd1pFcDlYdmV0Njc5UXlZYW9mSWg3QmlwOGd1aXpOM3F0emlnaTBtak1aakxCOFJKcHh5UmQ4Y1UxeEdDWkh5N2FNdnJyZ2RGazJxdnRYRVNKWExOaWQ5Q28wcTVsNkN5T2k1ekdiX1gxRDduWG5VZE1TRy1CcURTdjNiSDNTbFFEMmc?oc=5",
+    "domain": "ketv.com",
+    "published_utc": "2026-12-14T17:19:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "police",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "ketv.com",
+      "reasons": [
+        "External domain (ketv.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_crime_global-8382456",
+    "source_id": "gnews_crime_global",
+    "source_name": "FOX 4 News Dallas-Fort Worth",
+    "region": "Global",
+    "title": "Dallas Shooting: 21-year-old man killed in West Oak Cliff",
+    "summary": "Dallas Shooting: 21-year-old man killed in West Oak Cliff &nbsp;&nbsp; FOX 4 News Dallas-Fort Worth",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2hMcExwdTc0SFJyODJ3dzZlVWV6cVJqZldUWnhibExzOXhoSHQ0WVUyS3ljODlQNVgyejV1dk0tMV92MzR3bF9UbTNJYy13WnpoVG8yMms5Z29aOTRKTXBmV29VLVVFM251ZlRKUmR1NEQ5bjdqNVdxeldDX0c4U01LRzNfM0xFVTlz0gGQAUFVX3lxTE1nU2JZSG1VOXI2bWhUcEJCYVhpdjZpSzNveXNSQUo1dWpNQ0Jzb2VyYXNvY1RpY2pWUEx0RkdhSVBFSEcxaE9sWDQ4SlR4a0Iwd1ZuUWxnYUNZUEpSZHl4TDZIRzM1THBteENMWkRpSFRTeEF1dm0wWnY1TFRYNmpxX29IcVdNQ0d3bmN2R0YyZg?oc=5",
+    "domain": "fox4news.com",
+    "published_utc": "2026-12-14T17:11:22Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "fox4news.com",
+      "reasons": [
+        "External domain (fox4news.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_crime_global-5532653",
+    "source_id": "gnews_crime_global",
+    "source_name": "ABC10",
+    "region": "Global",
+    "title": "Who was David Alston? 21-year-old victim of Milwaukee shooting rushed gunman",
+    "summary": "Who was David Alston? 21-year-old victim of Milwaukee shooting rushed gunman &nbsp;&nbsp; ABC10",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS3UtejllanZOWEkwUEtfeTVBbHFydzlKQlVHbFdWZnV0dHBjQXVLNFpVcFlhQXhTVmxXYkhfYkY1MU9xcGhtRjZQTm1xTm1COVI2S3pWOUtYWVd0T25MaXJaMGtBTzVScElQYTNKYUk1MUJjRWNLOFFHWTR2alZpaDR2dXhqR19WWDl0Y3BtdHJTNkFtb2Y4czE5NjFzdDBHU3d1WU51UWE0NU9wcGthY2NhZWdEdEloYldabDVOaTkyeU1GejZtZGJnY1I5UTZPZmlHbm1TN210Wkk?oc=5",
+    "domain": "abc10.com",
+    "published_utc": "2026-12-14T17:10:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "gunman",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abc10.com",
+      "reasons": [
+        "External domain (abc10.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-prothomalo_en-3298228",
+    "source_id": "prothomalo_en",
+    "source_name": "Prothom Alo EN",
+    "region": "Bangladesh",
+    "title": "NCP leader hospitalised after alleged abduction and torture in Muksudpur",
+    "summary": "",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/xrb4ldev4t",
+    "domain": "en.prothomalo.com",
+    "published_utc": "2026-12-14T17:06:18Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "abduction"
     ],
     "place": "Dhaka, Bangladesh",
     "lat": 23.8103,
@@ -30,19 +703,690 @@
     "severity": 68
   },
   {
-    "id": "rss-aljazeera-9057640",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
+    "id": "rss-gnews_crime_global-3909132",
+    "source_id": "gnews_crime_global",
+    "source_name": "WSMV",
     "region": "Global",
-    "title": "\u2018Killing\u2019 of students in farm marks another grim year for Indian Muslims",
-    "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T07:45:38Z",
+    "title": "'Not random.' Brentwood man charged after fatal shooting at Franklin home in Tennessee",
+    "summary": "'Not random.' Brentwood man charged after fatal shooting at Franklin home in Tennessee &nbsp;&nbsp; WSMV",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVhMNFNmT0JLenFWNHJnVzJiaTA5VGdoOXhIeXpROVNXdml5WDlKQjVZSlRVSS1PNko2N2h2Uy1sSWhPVUkxWlRjaENzbUE4V3RfejBHelB0WkFkbzRhZzZySnFMZkdGQ0tmVGRWWW1nTGlTVDkxUC04VTBxVVVXY2NpdTN4QzdEZnhDeUJ3WmNXcjdZZkRXV2RMTjdxUkdjQ0plV0hCWVo2ZU1Q?oc=5",
+    "domain": "wsmv.com",
+    "published_utc": "2026-12-14T17:01:00Z",
     "category": "violent_assault",
     "safety_matched": true,
     "keywords": [
-      "killing"
+      "charged",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "wsmv.com",
+      "reasons": [
+        "External domain (wsmv.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-5334292",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "WUSA9",
+    "region": "Global",
+    "title": "Scam surge: Authorities say 3 fraud schemes cost residents $200K in St. Mary's Co.",
+    "summary": "Scam surge: Authorities say 3 fraud schemes cost residents $200K in St. Mary's Co. &nbsp;&nbsp; WUSA9",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2drWU1PQjRhSWt1OU9FNkxrbFJkTW02YXUxaXp4Rlg3Wko5X2ZnOG1TWmxLN3RTYVFhOGF0YjBleG9WYVdCNEZLNVo1QlpDMGVqX0lndERVOXE2OFJ6ZDZxU3NHbEQ0dms5QVFCMnExQzBPR1Q3RUxVUm5fWWp1V0dqdmpNQTltNW9ucmhxNkRIT241WVVNQk1rcDltOXhUQmpZUWc1Nk1OT193RHhwQm1HZlREWU0?oc=5",
+    "domain": "wusa9.com",
+    "published_utc": "2026-12-14T16:52:00Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "fraud",
+      "scam"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wusa9.com",
+      "reasons": [
+        "External domain (wusa9.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-8725794",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "The Hacker News",
+    "region": "Global",
+    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    "summary": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown &nbsp;&nbsp; The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VZXdLbWJ6cEc1ZlM1QjdqVFREM0RXVmhnd3BibkRhbHFsWkw4R2R3cUljbXN4S2ZZZXYyM0ZkRXc2Tkh1c3ZWdDNsal9Ed0xTQlIzMHVQYnVOdzVhSS00LUNTUWl5Mk4wR25Wc1dLR1RVc2hza3pYR2JZc2w?oc=5",
+    "domain": "thehackernews.com",
+    "published_utc": "2026-12-14T16:52:00Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "police",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "thehackernews.com",
+      "reasons": [
+        "External domain (thehackernews.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 57
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-142084",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Reuters",
+    "region": "Global",
+    "title": "Multinational operation disrupts Akira ransomware group, police say",
+    "summary": "Multinational operation disrupts Akira ransomware group, police say &nbsp;&nbsp; Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
+    "domain": "reuters.com",
+    "published_utc": "2026-12-14T16:49:15Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "police",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 85,
+      "source_count": 4,
+      "domain": "reuters.com",
+      "reasons": [
+        "Recognized outlet (reuters.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 57
+  },
+  {
+    "id": "rss-gnews_crime_global-9074012",
+    "source_id": "gnews_crime_global",
+    "source_name": "CBS News",
+    "region": "Global",
+    "title": "Man charged in deadly College Mall shooting near Indiana University campus in Bloomington",
+    "summary": "Man charged in deadly College Mall shooting near Indiana University campus in Bloomington &nbsp;&nbsp; CBS News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVBqOEEwendlWGliR2ZuUGNNMHl2b3MzcVgtbW5kWTliVnl0N3NGbE93UEdZXzRlV0ZyaEtXMWdIVloyMERVQk5vQUtKU0dPNzdBNnpPT1B1WXdzVXpPQ2pMc19rZF92NTZjbXZQWDRoV0FRTzV6SXBaOFNUaXItaDJPeUFSX1V6akp2aTBZeEo0c2xJR1R0cW83SDZqM1JoMmRuSkMtaFdFWnBFRUE?oc=5",
+    "domain": "cbsnews.com",
+    "published_utc": "2026-12-14T16:40:00Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "charged",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "cbsnews.com",
+      "reasons": [
+        "External domain (cbsnews.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 77
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-2370453",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "ABC30 Fresno",
+    "region": "Global",
+    "title": "Fresno Superior Court warning community of jury scam",
+    "summary": "Fresno Superior Court warning community of jury scam &nbsp;&nbsp; ABC30 Fresno",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSE82TGFzN243S0RVNHVMMHJSSlZYSGI4ekhlMm95WnJXa3VaWDJSeU50SzY4NXA3MHpzOGRhV2wzNXVmUjMtOGE4TU5EaFR2R0R0T1RVUHhjbThoUG82bFJabzJsRmtNMXY4Y28tQ0lIUnFaTnJ4VlJfYXd2MlNWZldNQ0tBdmRfTExZ?oc=5",
+    "domain": "abc30.com",
+    "published_utc": "2026-12-14T16:33:37Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "scam"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abc30.com",
+      "reasons": [
+        "External domain (abc30.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_crime_global-5524862",
+    "source_id": "gnews_crime_global",
+    "source_name": "United States Coast Guard (.mil)",
+    "region": "Global",
+    "title": "Coast Guard competitive shooting team makes history at 66th Interservice Pistol Championsh",
+    "summary": "Coast Guard competitive shooting team makes history at 66th Interservice Pistol Championsh &nbsp;&nbsp; United States Coast Guard (.mil)",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWU9QaUNpd3JlVl9TMmh2WXRpOXVaem95TC13MzliMi1FTWl5V3BoNjhaUGUtWE9DQnBoRnpRQjcwMWZpOFZ3ZDI5Vm9ydHhrYnlmd1pUTUdjNEdHdGd0RDkwSUFqdUlTZkxVMnoxWl9QX3d5eXlwVnVKU1Bsbi1UaUdRN3NjbEN3dHVkYmR2NzRxSVRfQ3A4clp6dmhkdnNiZko5d0RzWHlRZzI2MXpTLXZ5TnZXOHZuX0xWLU83OWVablJyZ3c?oc=5",
+    "domain": "mycg.uscg.mil",
+    "published_utc": "2026-12-14T16:31:40Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 70,
+      "source_count": 1,
+      "domain": "mycg.uscg.mil",
+      "reasons": [
+        "Official government/institutional domain",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-dhaka_tribune-7984551",
+    "source_id": "dhaka_tribune",
+    "source_name": "Dhaka Tribune",
+    "region": "Bangladesh",
+    "title": "Embezzlement case: Ex-BKTTC accountant Abdul Karim sentenced to 25 years",
+    "summary": "Convict, absconding since the case began, will serve a maximum of seven years as sentences run concurrently Details",
+    "url": "https://www.dhakatribune.com/bangladesh/court/427570/embezzlement-case-ex-bkttc-accountant-abdul-karim",
+    "domain": "dhakatribune.com",
+    "published_utc": "2026-12-14T15:42:41Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "embezzlement"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "dhakatribune.com",
+      "reasons": [
+        "Recognized outlet (dhakatribune.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_bd_crime-2957147",
+    "source_id": "gnews_bd_crime",
+    "source_name": "News On AIR",
+    "region": "Bangladesh",
+    "title": "Bangladesh Police arrest former Awami League MP and two other senior party leaders",
+    "summary": "Bangladesh Police arrest former Awami League MP and two other senior party leaders &nbsp;&nbsp; News On AIR",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTNRbEQyOEVtT2Mxd2RrQ1EtbDNsZFpfRXhLb1VnR0RGTklzOHhaMWdST0ptNjZ0VkozNFhadmhyR3hJVnlYcWNLaXY1LXY1Rk9peC1JV0g4d2ZVX1g3cU9seXFKYlpNeEMtdnRSUllRbXhTbEN0aXdpb2NiVUFYT01NWGFPX2x5Uldzbm04Ykt6N3VwdHhqdG9yTS1mdzNfc0ZhZU9JdkMzTmNT?oc=5",
+    "domain": "newsonair.gov.in",
+    "published_utc": "2026-12-14T15:42:20Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "arrest",
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "newsonair.gov.in",
+      "reasons": [
+        "External domain (newsonair.gov.in)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 56
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-164796",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "CyberScoop",
+    "region": "Global",
+    "title": "Akira ransomware gang\u2019s infrastructure seized in 12-country crackdown",
+    "summary": "Akira ransomware gang\u2019s infrastructure seized in 12-country crackdown &nbsp;&nbsp; CyberScoop",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVNtblJmZ3NacERqRWtmbTZ1amtqdE9rS1h4R0NOQ3BXczUtczNVNHF1NC01WC0tQjVnemgxNGtqWFpQQ1FrSjIyVE9zNnctdEswLUs4NGZ0c3h4MHZBUU93UVQzdWEzM0NhUDRyelU0dVF6QUgxeWJLbk1JQks1eWd5TS1lZmtINnVNNnFOREptVjUzdVBJ?oc=5",
+    "domain": "cyberscoop.com",
+    "published_utc": "2026-12-14T15:38:23Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "crackdown",
+      "gang",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "cyberscoop.com",
+      "reasons": [
+        "External domain (cyberscoop.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 56
+  },
+  {
+    "id": "rss-gnews_bd_crime-1179514",
+    "source_id": "gnews_bd_crime",
+    "source_name": "Bonik Barta",
+    "region": "Bangladesh",
+    "title": "BDT 66bn vehicle project underway to address acute police fleet shortage",
+    "summary": "BDT 66bn vehicle project underway to address acute police fleet shortage &nbsp;&nbsp; Bonik Barta",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR0puQjVkeDVvZWlVclVlRGttY2c0b0J2UG12ZzVQNkhjMFF2Zl96aTkwdUNjcy1tRW5YbGR2dTlaUGkwQTlFQXRBZGtEaldTQm1BalJwU21xY2xsT3Y4dmZYRQ?oc=5",
+    "domain": "en.bonikbarta.com",
+    "published_utc": "2026-12-14T15:28:04Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.bonikbarta.com",
+      "reasons": [
+        "External domain (en.bonikbarta.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gnews_crime_global-2504105",
+    "source_id": "gnews_crime_global",
+    "source_name": "City of Norfolk (.gov)",
+    "region": "Global",
+    "title": "Man dies following Amelia Street shooting Sunday afternoon",
+    "summary": "Man dies following Amelia Street shooting Sunday afternoon &nbsp;&nbsp; City of Norfolk (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NSF9OenRjS0RQaTc3WDhKLTFZbFpZQ3NMUExlMEl0aG52RVZZX3lRdnRub3NkM3FJbnNWTklCR3AyNjZZQ1R1NFJ3STJiSnVYMmJDb0NKdzF6QmJfU3c?oc=5",
+    "domain": "norfolk.gov",
+    "published_utc": "2026-12-14T15:13:01Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 70,
+      "source_count": 1,
+      "domain": "norfolk.gov",
+      "reasons": [
+        "Official government/institutional domain",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-2836977",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Huntress",
+    "region": "Global",
+    "title": "Aurora Ransomware: From VPN Access to Encryption",
+    "summary": "Aurora Ransomware: From VPN Access to Encryption &nbsp;&nbsp; Huntress",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RcVJlZm5taGpUWm1hRTRHa0V4Umo4czEySzhTdW00bEg0aG5CcXVLYjJ6YldJTnQzTElEMVFzWDZSaGdaWExBcEJPN01jVGNkUDRJUVAwcEYxQ0k?oc=5",
+    "domain": "huntress.com",
+    "published_utc": "2026-12-14T15:02:45Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "huntress.com",
+      "reasons": [
+        "External domain (huntress.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-dailystar_crime-9262502",
+    "source_id": "dailystar_crime",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "region": "Bangladesh",
+    "title": "Opratim murder case: Six testify in trial of two minors",
+    "summary": "Next hearing on January 10",
+    "url": "https://www.thedailystar.net/news/crime-justice/news/opratim-murder-case-six-testify-trial-two-minors-4360876",
+    "domain": "thedailystar.net",
+    "published_utc": "2026-12-14T14:58:25Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "murder"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-3365620",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Help Net Security",
+    "region": "Global",
+    "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+    "summary": "Police disrupt over 300 servers and domains used by Akira ransomware &nbsp;&nbsp; Help Net Security",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcV8xTllRTHJKS0VVYTVVZXpaOThybFl0ZEtOSGRscUlfODQ3aTQza1M2YkpmSFZLeXF4ZHV6cTFBNUFBMnN0Z1NZX3FBSVNhcUdSNVNGWWx3U1h1aWVBMVNSdDF5OC0tZDh2TTVmdmpqbk85N19xZHZwcW1hNkVWMS1hTQ?oc=5",
+    "domain": "helpnetsecurity.com",
+    "published_utc": "2026-12-14T14:51:36Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "police",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "helpnetsecurity.com",
+      "reasons": [
+        "External domain (helpnetsecurity.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "severity": 54
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-5790773",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Department of Justice (.gov)",
+    "region": "Global",
+    "title": "Office of Public Affairs | Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+    "summary": "Office of Public Affairs | Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme &nbsp;&nbsp; Department of Justice (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTBQQ1NYSVhWWm53bzE2UDJwOUpDcTRPMTM3YVV5ZUhFTUhQOXpCQTBUdjBMeWZVWjRtV3NNSlFjZHljM1RNWVpyd1o1YkdpMmxoMGdSb0EtQ1EzWTBuQWZsLWNmX1FmWFkwTWhTSm1zWFNMbG1Rem0tNDVmTHQ0T1E2eld5ek13Ymo4NU85Y1hPN1VJd2pvdFc2LW5aTzFLcFVZSkhR?oc=5",
+    "domain": "justice.gov",
+    "published_utc": "2026-12-14T14:50:05Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "fraud"
+    ],
+    "place": "Madrid, Spain",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 70,
+      "source_count": 1,
+      "domain": "justice.gov",
+      "reasons": [
+        "Official government/institutional domain",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_crime_global-3315520",
+    "source_id": "gnews_crime_global",
+    "source_name": "ABC7 Chicago",
+    "region": "Global",
+    "title": "Sister remembers Aurora man killed in Milwaukee mosque shooting as 'hero'",
+    "summary": "Sister remembers Aurora man killed in Milwaukee mosque shooting as 'hero' &nbsp;&nbsp; ABC7 Chicago",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVlwdF9BajFzbzhBOXhMcTlrQkRJWjgyZnNDWmwxaEhpeHYxbko3SE1wRERvb08yQ2JRS1I1c19GdktUQkNHTDB6d0JBbVFiQTk2bkVKbTBmUG5ZbnVBZlhnTUJmODI2UDRpWmlGQ0RQMmp5WERPMmd4X3V4dkRsQjVSOXdEVnNZaTNhaVhNbFYxRmF4VlFNb1hZOHloYjczc181ZVdyY9IBrAFBVV95cUxPTUFTV0lqeUhxMEVneU5NU09yUkJiLWY0SUQ2Y0Fid2ZJdUVIUkFrdnR2QTNSVDBpbkp0NS1SNzhyNzVhSzAwU1dMZlFPTzE3WE44U1doRHJGb0RBVGlEb0tuclg5SklEN0Q2czF3aHhPbjdnZm5lbTJCa2VwblZ2S09TQlphcndKMDdsQnYxbkdXRzhZc2NvTEo4VHBCTWRTamN0Z1I1T2tid2xv?oc=5",
+    "domain": "abc7chicago.com",
+    "published_utc": "2026-12-14T14:49:34Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Chicago, USA",
+    "lat": 41.8781,
+    "lon": -87.6298,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "abc7chicago.com",
+      "reasons": [
+        "External domain (abc7chicago.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-7701008",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "The Register",
+    "region": "Global",
+    "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+    "summary": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in &nbsp;&nbsp; The Register",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
+    "domain": "theregister.com",
+    "published_utc": "2026-12-14T14:31:00Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theregister.com",
+      "reasons": [
+        "External domain (theregister.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-3864915",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "SecurityWeek",
+    "region": "Global",
+    "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+    "summary": "Suspected Kazu Ransomware Operator Arrested in Morocco &nbsp;&nbsp; SecurityWeek",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDFOaE9kU09hajZDZGx0U2hRMUhWUFBLbEZpcEFaVXVJaUpOQUhXZDNnb2ozMmNMaTVLblUtV1c2a3F4VW5vNGlMRkFNV0VPZjJtTDVfdVphVkx2bzMzSWRNUTVneGExNDBSWDZDdktBWkVyRWJNRlJhZF9CQVhrajN5dW9peWgyTXNKddIBkgFBVV95cUxOV0Z4dlZLdjlRUW9XQlZnQmpWR2VCMmJpX0ctS3h3ZC0xX1FHRkVETEZUbm1ZTVk3SkFyT2h1WkpUa0N3ZFlnd0lMVXJ2SUg1dUhMaGxtQ196MUZHTWtCcXpBeFNoMGstNXdoaE9KY3BrR09od0Z6b3NVYnFjUW1mNlFtS3pHdEZsQmRDUjFSZGM0Zw?oc=5",
+    "domain": "securityweek.com",
+    "published_utc": "2026-12-14T14:27:10Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "arrested",
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "securityweek.com",
+      "reasons": [
+        "External domain (securityweek.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 48
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-413389",
+    "source_id": "gnews_cyber_fraud",
+    "source_name": "Europol",
+    "region": "Global",
+    "title": "Ransomware group \u2018Akira\u2019 targeted in global operation",
+    "summary": "Ransomware group \u2018Akira\u2019 targeted in global operation &nbsp;&nbsp; Europol",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
+    "domain": "europol.europa.eu",
+    "published_utc": "2026-12-14T14:05:48Z",
+    "category": "fraud_cyber",
+    "safety_matched": true,
+    "keywords": [
+      "ransomware"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "europol.europa.eu",
+      "reasons": [
+        "External domain (europol.europa.eu)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 51
+  },
+  {
+    "id": "rss-gnews_crime_global-8437706",
+    "source_id": "gnews_crime_global",
+    "source_name": "FOX 26 Houston",
+    "region": "Global",
+    "title": "1 killed in Houston drive-by shooting at birthday party on Blueberry Street",
+    "summary": "1 killed in Houston drive-by shooting at birthday party on Blueberry Street &nbsp;&nbsp; FOX 26 Houston",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzJGam1UdEVHc1U5SVJNOFdUVVRuRk9HV2xDSkdvVTN5ZE9WM29OcEc3Yk5TZ3M4azk0TTk0VWdmT1I4VFFJRnVmYjJQTGZRNTI1YW5nV2w5WFotZGxWTnF6UHljdS13MlhzcUpzV1hCQTJNRnV2al9id0NnOUliZlB6UHRidHN6eTVQVlBMT0EyQjdHZ2Y1RUIzUG8wdWMyS3fSAacBQVVfeXFMTVBCNFZPWkRURXJLdnYzZXR4UUt4bVBwTmhtN2ZZVTZJSnFGYjRoSkt0X002MHpRTEhraEtDMGFhdC0tb1d5VFVXdEhzR1R4WXh4RTJiVjRhQnB2QlBRZHRKckhUUXdURTNYaHJaMEEtUkxKWEJqLXBWVUJlUGVwZG1BdV8taUZKLUhwY3gtS0wzNlZDUmE0QXZpX0cyQ1h6NmQyanRKcHc?oc=5",
+    "domain": "fox26houston.com",
+    "published_utc": "2026-12-14T14:02:20Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Houston, USA",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "fox26houston.com",
+      "reasons": [
+        "External domain (fox26houston.com)",
+        "Single observed source"
+      ]
+    },
+    "severity": 68
+  },
+  {
+    "id": "rss-gnews_crime_global-2210708",
+    "source_id": "gnews_crime_global",
+    "source_name": "FOX 9 Minneapolis-St. Paul",
+    "region": "Global",
+    "title": "Mall shooting prompts lockdown at Indiana University",
+    "summary": "Mall shooting prompts lockdown at Indiana University &nbsp;&nbsp; FOX 9 Minneapolis-St. Paul",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdWJ3Y1FVbzVNanl5YXlnMkMybS03NUpUaE5jbXpYMlZLNGlLeGVucjQycko2NXgxR3o0VDJtVWJLcWNhTHZJenZNdDJyWlVGVnN4ZkllVVNUaTlETzQtNGktVVNWMkYwcUV0V1JPRm5sZkVDRHU4dUt1a1Q4Z1N3VdIBhgFBVV95cUxQaXY4cUE1UHJCUk9ISDBXMG1FWC1ndXVocGNMMDNXZFAwR1pfU3lFVmw1WUl2dUQ2UGlYaW8zVXY1T1RVVTdGM2pLUVdPaG9jWjhYMzhPXzJFd1pialM1ZXRiUlRCM0lzQ1c3TmM3YmdZb3lKZk8xZWZDOXQyVlBIdVJERG5WZw?oc=5",
+    "domain": "fox9.com",
+    "published_utc": "2026-12-14T13:08:32Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "lockdown",
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "fox9.com",
+      "reasons": [
+        "External domain (fox9.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_crime_global-3623037",
+    "source_id": "gnews_crime_global",
+    "source_name": "CNN",
+    "region": "Global",
+    "title": "They followed the national playbook to prevent a school shooting. It wasn\u2019t enough",
+    "summary": "They followed the national playbook to prevent a school shooting. It wasn\u2019t enough &nbsp;&nbsp; CNN",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkp3NWFNX05WMUdHNF81Rzlfb3BMTHBKQXNGSGRJaXZ3V0JBakk1X0VkYmNadmdZS19HeUREbDBZeFI5ZTZFQ3JySVg0d0ViNEVteEF1dE9UNU12TmtWdHNtTDJJaFJxV2xBMWdvQUxLTWVJMjNDYmlrU1dfR081VloxUFQ5SWc?oc=5",
+    "domain": "cnn.com",
+    "published_utc": "2026-12-14T11:00:21Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
     ],
     "place": "Global",
     "lat": null,
@@ -51,46 +1395,229 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 60,
       "source_count": 1,
-      "domain": "aljazeera.com",
+      "domain": "cnn.com",
       "reasons": [
-        "Recognized outlet (aljazeera.com)",
+        "Recognized outlet (cnn.com)",
         "Single observed source"
       ]
     },
     "severity": 68
   },
   {
-    "id": "rss-aljazeera-989454",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Death tolls rises after earthquake hits northwest China",
-    "summary": "A magnitude 5.8 earthquake struck China&#039;s northwestern Gansu province, killing more than 60 people.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T05:17:33Z",
-    "category": "violent_assault",
+    "id": "rss-gnews_bd_crime-4397082",
+    "source_id": "gnews_bd_crime",
+    "source_name": "The Defense Post",
+    "region": "Bangladesh",
+    "title": "Bangladesh to Deploy 317 Troops, Police to Haiti Gang Suppression Force",
+    "summary": "Bangladesh to Deploy 317 Troops, Police to Haiti Gang Suppression Force &nbsp;&nbsp; The Defense Post",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCTTUtZGlKdU8yWk9WNy0wY25hTmpnUTRRU0ZucU5MLWp6RWwydmhhZDVDMEtMWWE3UVhQSm1DN0xLODBGMzR1RmtLTHFLMFNVSFE0UTBvX00tRGNIcE9EY0JiOU91NGEwbl9YOUQ5VQ?oc=5",
+    "domain": "thedefensepost.com",
+    "published_utc": "2026-12-14T10:00:20Z",
+    "category": "unrest_security",
     "safety_matched": true,
     "keywords": [
-      "killing"
+      "gang",
+      "police"
     ],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "thedefensepost.com",
+      "reasons": [
+        "External domain (thedefensepost.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 59
+  },
+  {
+    "id": "rss-dailystar_crime-7157542",
+    "source_id": "dailystar_crime",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "region": "Bangladesh",
+    "title": "Man abducted from fair, shot and abandoned on bridge in Khulna",
+    "summary": "Wife alleges gang had been demanding Tk one crore in extortion",
+    "url": "https://www.thedailystar.net/news/crime-justice/news/man-abducted-fair-shot-and-abandoned-bridge-khulna-4360681",
+    "domain": "thedailystar.net",
+    "published_utc": "2026-12-14T09:56:57Z",
+    "category": "bribery_extortion",
+    "safety_matched": true,
+    "keywords": [
+      "extortion",
+      "gang"
+    ],
+    "place": "Khulna, Bangladesh",
+    "lat": 22.8456,
+    "lon": 89.5403,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 60,
       "source_count": 1,
-      "domain": "aljazeera.com",
+      "domain": "thedailystar.net",
       "reasons": [
-        "Recognized outlet (aljazeera.com)",
+        "Recognized outlet (thedailystar.net)",
         "Single observed source"
       ]
     },
-    "severity": 68
+    "severity": 52
   },
   {
-    "id": "rss-bbc_world-7298970",
+    "id": "rss-gnews_bd_crime-4025017",
+    "source_id": "gnews_bd_crime",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "region": "Bangladesh",
+    "title": "Bangladesh, Maldives sign two MoUs to strengthen police cooperation",
+    "summary": "Bangladesh, Maldives sign two MoUs to strengthen police cooperation &nbsp;&nbsp; Bangladesh Sangbad Sangstha (BSS)",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUQmh5cnc1LUdaalF3aF8wQTlTTG9uT0ZqbFhzNmE4WjZlUk9qMVR3ZFZCSWVsU0JVYXpielctbklHNkxJZlhMaGdfMA?oc=5",
+    "domain": "bssnews.net",
+    "published_utc": "2026-12-14T09:41:02Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "bssnews.net",
+      "reasons": [
+        "External domain (bssnews.net)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gnews_crime_global-9679743",
+    "source_id": "gnews_crime_global",
+    "source_name": "NPR",
+    "region": "Global",
+    "title": "Father remembers son killed in Milwaukee mosque shooting",
+    "summary": "Father remembers son killed in Milwaukee mosque shooting &nbsp;&nbsp; NPR",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUFrRC1ibHpjaU01MGpYQWZwcjIxckNfSXZkZS1QTmU5bmMzYi1fSklZYmUwTWx3RmktSHVNOURNNWptWjNRQW1xd3U0VFh5UjJiUDFPZGdpcGQ5ZzdMX1M1OEpRcHdwRW5lNk1kcHNGQzJCLXZLR2U2NEk0TldzV01ST1l4RU1DZTBGWEFtZ2VFSEJmQlNNQ3JvTTdRcURyaTlj?oc=5",
+    "domain": "npr.org",
+    "published_utc": "2026-12-14T09:16:45Z",
+    "category": "violent_assault",
+    "safety_matched": true,
+    "keywords": [
+      "shooting"
+    ],
+    "place": "Global",
+    "lat": null,
+    "lon": null,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "npr.org",
+      "reasons": [
+        "External domain (npr.org)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 71
+  },
+  {
+    "id": "rss-gnews_bd_crime-2709615",
+    "source_id": "gnews_bd_crime",
+    "source_name": "The Financial Express",
+    "region": "Bangladesh",
+    "title": "Dhaka police arrest 509, including 57 linked to banned groups",
+    "summary": "Dhaka police arrest 509, including 57 linked to banned groups &nbsp;&nbsp; The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY29aTFdpazVadkgxLTRfVi1WZVJvUmZkOWxIbjJhZC05QzR4MFNvZDhiN19uTi16REZDM20ydFRqeG11dnZfeU1ob1UtYTZLaC1nSWdhMHd6ODFIQ0lwTHZ6RHJqWlVndnA5RkJxd1RJb3B1WlRCXy1hdXY0clZoZkpKZTkzMFpDNHFaa1lzbWdVYVltZi1uN21zb1pHaTJMNEZrQm9wZw?oc=5",
+    "domain": "thefinancialexpress.com.bd",
+    "published_utc": "2026-12-14T04:36:01Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "arrest",
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "thefinancialexpress.com.bd",
+      "reasons": [
+        "External domain (thefinancialexpress.com.bd)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gnews_bd_crime-5088399",
+    "source_id": "gnews_bd_crime",
+    "source_name": "Antigua News",
+    "region": "Bangladesh",
+    "title": "Bangladesh prepares to send 317 soldiers and police officers to Haiti",
+    "summary": "Bangladesh prepares to send 317 soldiers and police officers to Haiti &nbsp;&nbsp; Antigua News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXlDWWJBWDFfZjk2QjZQU0RuMkg3WjFrSnJ0YzhwenByOU5oUTZBdHhXV0xWWnI0bXpDV0tKOC1oUW5aUi1TS0xqWEhpSURPcS1WMHpSMTRuSGRpWmpZV0tFeXc3bVE0ZmFjTFRXUUJRX2l5MDl2R0t5LUN6RWZyNGtVWUltYXF1MlI4dm9FbjJWbU1tZFE?oc=5",
+    "domain": "antigua.news",
+    "published_utc": "2026-12-14T04:30:55Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "antigua.news",
+      "reasons": [
+        "External domain (antigua.news)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 59
+  },
+  {
+    "id": "rss-gnews_bd_crime-791819",
+    "source_id": "gnews_bd_crime",
+    "source_name": "The St Kitts Nevis Observer",
+    "region": "Bangladesh",
+    "title": "Bangladesh to deploy 317 military and police personnel to Haiti",
+    "summary": "Bangladesh to deploy 317 military and police personnel to Haiti &nbsp;&nbsp; The St Kitts Nevis Observer",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHptRmxWclgxWXFnbmN4eEZmOVN3MHFYUFR1QTNyQXpyM010RWN1TGtTOWQ5SFhtdDBBTFhiU1U3MlVkS2lMeVNrZ2NkdWR3QlZKQjlnM2hJeVc5bmNNWnRxM2JYMGdQRWppNlFFY01iZnlJbU5mVE9mRnlZRmtmR3hVMFNxZ1FIcEgxdE9CX1FFZF9GV2FvZlNfUGtRLVpBNzlnaHQxRQ?oc=5",
+    "domain": "thestkittsnevisobserver.com",
+    "published_utc": "2026-12-14T03:53:47Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "thestkittsnevisobserver.com",
+      "reasons": [
+        "External domain (thestkittsnevisobserver.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 59
+  },
+  {
+    "id": "rss-bbc_world-9156477",
     "source_id": "bbc_world",
     "source_name": "BBC World",
     "region": "Global",
@@ -120,7 +1647,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-918376",
+    "id": "rss-bbc_asia-3853933",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -150,12 +1677,42 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-4612407",
+    "id": "rss-gnews_bd_crime-2890998",
+    "source_id": "gnews_bd_crime",
+    "source_name": "Caribbean National Weekly",
+    "region": "Bangladesh",
+    "title": "Bangladesh to deploy 317 military and police personnel to Haiti",
+    "summary": "Bangladesh to deploy 317 military and police personnel to Haiti &nbsp;&nbsp; Caribbean National Weekly",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmxEZ2c4c2FEMkhaYm1OclpCRHd0MWhBaTZQbW9oWGpEWXhJcUlOSmJCQUxPbnBadGRrZ09ubkRwaUlwVkRFRG03OW5qUFNlVWtrRG54NXRycFNxblEtdmZhZDBnMnRSRUJLVy1GX2FhZ19TOXNyVk1IeVNjc0VhQ0Z4V0lfVnhmVUcyRnkwVWZzd2NuLVFZaXAzTFQxRjZmdGNNLUhiQWpNWkxSNnc?oc=5",
+    "domain": "caribbeannationalweekly.com",
+    "published_utc": "2026-12-14T00:44:00Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "caribbeannationalweekly.com",
+      "reasons": [
+        "External domain (caribbeannationalweekly.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "severity": 59
+  },
+  {
+    "id": "rss-bbc_asia-2890480",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
-    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+    "title": "Family of chef killed in attack on NYC subway calls for unity",
+    "summary": "More than 100 rallies were held on Saturday as protesters demanded accountability for the killing of Liang Jie Cai.",
     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
     "domain": "bbc.co.uk",
     "published_utc": "2026-12-13T19:22:18Z",
@@ -164,9 +1721,9 @@
     "keywords": [
       "killing"
     ],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
+    "place": "Asia",
+    "lat": null,
+    "lon": null,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 60,
@@ -180,37 +1737,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_world-4589557",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T19:02:42Z",
-    "category": "violent_assault",
-    "safety_matched": true,
-    "keywords": [
-      "shooting"
-    ],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 68
-  },
-  {
-    "id": "rss-bbc_asia-4589557",
+    "id": "rss-bbc_asia-8187598",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -240,7 +1767,98 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-5877796",
+    "id": "rss-gnews_bd_crime-8631948",
+    "source_id": "gnews_bd_crime",
+    "source_name": "The Business Standard",
+    "region": "Bangladesh",
+    "title": "DMP asks traffic police not to fine vehicles for using regular fog lights",
+    "summary": "DMP asks traffic police not to fine vehicles for using regular fog lights &nbsp;&nbsp; The Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW5UakpNdXZ1UnRQbTdGTWZwWTZieFFjMDE4SmFSVjlWVmF4SDdONm1SSnc5SVZHMzVseDdRel9CQlc5YVFSa0dseGVCM1Rodkptc1BlT3dZSklpSzNHSm9yVUt5c3c0Y3BWQUtPUGVZR1UxLWw3S29vNGpPQWdkMFJMZHRPd1pqa1pELS1KUXZXSVRhSjdKbXEyYWxxd091czVVcWVCaXJ1ZlltdWc?oc=5",
+    "domain": "tbsnews.net",
+    "published_utc": "2026-12-13T10:53:36Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "tbsnews.net",
+      "reasons": [
+        "External domain (tbsnews.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-gnews_bd_crime-2164851",
+    "source_id": "gnews_bd_crime",
+    "source_name": "The New Indian Express",
+    "region": "Bangladesh",
+    "title": "Ruling BNP can 'rein in' Hasina's Awami League without police help: Bangladesh minister",
+    "summary": "Ruling BNP can 'rein in' Hasina's Awami League without police help: Bangladesh minister &nbsp;&nbsp; The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkExUFBYZm1jeEkwektCZ0FqZjdCQ2NoTThVelBDS1V2SGJkUkM5aC1nei1yUnc1YTVMRDhnbk1sclVqYWl2NTdKdVFxNGV2c0RXZS14T1kzVmVDVkNaSkxLMWN4dnVBMmEteHQ0XzlnUVFhdEV2ODRxX1dXc1Vod3E1eWZINUstM3FDNzVEbm52QjV0Q2hjMHNUck5yVmUyUEQ3cmxOUWtPU0ZBMXVIUUVqSEQwZUNHd3MxM2s4VjJ6RFJHMkdkUnNoR3NrdW_SAdwBQVVfeXFMTllpX1FZR0x1cE9fVUN4N2VNSTNnUzRabDI0T0J3RFVxQWU0eUF5emRjVEkxZHV1ZXFmcXRxb09JRWVkZmFzT0FrR3ZXY1p2eG16NkxNSUtsbW5hdnNENTJJR0dRY1BmNUV1blNMQ1J2cVJjU01LWEJjOFpCWmpyZlhtOGxRc3ZCRUNNR0FNNTU3NUFpbm1QUFhoRTMxNFpBY1R6X2FEZkg2QVBZdklNN09ySXFvcWVkNHpCUlRYSW1rajhDUEY4aURCVTltTzVqVHNHbktEUDRyWk5iTQ?oc=5",
+    "domain": "newindianexpress.com",
+    "published_utc": "2026-12-13T08:12:33Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "police"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "newindianexpress.com",
+      "reasons": [
+        "External domain (newindianexpress.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "severity": 53
+  },
+  {
+    "id": "rss-gnews_bd_crime-1499662",
+    "source_id": "gnews_bd_crime",
+    "source_name": "New Age BD",
+    "region": "Bangladesh",
+    "title": "406 arrested in 24-hour crackdown across Dhaka",
+    "summary": "406 arrested in 24-hour crackdown across Dhaka &nbsp;&nbsp; New Age BD",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMk4wQzRpazZVUi04ZUJxM1p1eXFDcDhHalNIVFlDUjNYTXVxVU9oaE9uUjRJOFdiY1hHTGJ4UE5LVFNTMmNwR0wycnF2RnlwaHgzOHlZZ01tcUo1X0FCcVRiYlNnZENRZ1pMcVR1aV9IdVRHQkU0MUFiZncwSWt3XzRadDNKQzN5V2RKMGhyeDRFZw?oc=5",
+    "domain": "newagebd.net",
+    "published_utc": "2026-12-12T13:07:00Z",
+    "category": "unrest_security",
+    "safety_matched": true,
+    "keywords": [
+      "arrested",
+      "crackdown"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "newagebd.net",
+      "reasons": [
+        "External domain (newagebd.net)",
+        "Single observed source"
+      ]
+    },
+    "severity": 50
+  },
+  {
+    "id": "rss-bbc_asia-1420859",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -270,7 +1888,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-8480005",
+    "id": "rss-bbc_asia-5263884",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -300,7 +1918,7 @@
     "severity": 68
   },
   {
-    "id": "rss-bbc_asia-7168941",
+    "id": "rss-bbc_asia-9829761",
     "source_id": "bbc_asia",
     "source_name": "BBC Asia",
     "region": "Asia",
@@ -328,2807 +1946,5 @@
       ]
     },
     "severity": 48
-  },
-  {
-    "id": "rss-dailystar-5978103",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "CU sexual assault: Fingers pointed at BCL men",
-    "summary": "Those who sexually assaulted a female student on Chittagong University campus on July 17 night are members of Bangladesh Chhatra League, said police sources and CU BCL insiders.",
-    "url": "https://www.thedailystar.net/news/bangladesh/crime-justice/news/cu-sexual-assault-fingers-pointed-bcl-men-3076216",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-21T21:00:00Z",
-    "category": "violent_assault",
-    "safety_matched": true,
-    "keywords": [
-      "assault"
-    ],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 68
-  },
-  {
-    "id": "rss-aljazeera-6369626",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "US Measles outbreak hits Amish community",
-    "summary": "US Measles outbreak hits Amish community",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T08:48:35Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-9957752",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-    "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T08:44:45Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-1407636",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-    "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T08:34:18Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-6033404",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "TOP SHOTS (14 December 2026)",
-    "summary": "",
-    "url": "https://en.prothomalo.com/photo/znlpyzkm1d",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T08:16:27Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-3699289",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Burnham will call out Putin if he joins G20 via video",
-    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-    "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T08:13:56Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Kyiv, Ukraine",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-4558957",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Cases rise among children in winter, new vaccine under discussion",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/v9aldnneh5",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T08:13:16Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-3166824",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "summary": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T08:11:49Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Khartoum, Sudan",
-    "lat": 15.5007,
-    "lon": 32.5599,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-gdacs-4053399",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Cameroon, Chad",
-    "summary": "On 10/12/2026, a forest fire started in Cameroon, Chad, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T08:09:18Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-3980728",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in South Africa",
-    "summary": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T08:08:33Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Johannesburg, South Africa",
-    "lat": -26.2041,
-    "lon": 28.0473,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-7421209",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "summary": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T08:03:38Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Khartoum, Sudan",
-    "lat": 15.5007,
-    "lon": 32.5599,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-gdacs-1036478",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T08:03:30Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-2821313",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-    "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T07:58:46Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-1551272",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Faridpur boy killed by falling object had metal fragment lodged in right rib: Physician",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/local-news/3hb6yfnceh",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T07:35:07Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-8628540",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Mussolini, Lazio & the legacy of fascism",
-    "summary": "Game Theory explores why Mussolini\u2019s legacy continues to surface in Italian football",
-    "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T07:33:45Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-549444",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Is the Trump administration abandoning Lebanon?",
-    "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-    "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T07:32:34Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-9406508",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Misty winter morning in rural Sylhet",
-    "summary": "",
-    "url": "https://en.prothomalo.com/photo/aafsg1jmnr",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T07:19:08Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Sylhet, Bangladesh",
-    "lat": 24.8949,
-    "lon": 91.8687,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-8652416",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "\u2018No personal remarks\u2019: India\u2019s cricket board warns after Gambhir outburst",
-    "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.",
-    "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T06:54:14Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-8486809",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Nithya Raman sworn in as Los Angeles mayor",
-    "summary": "Raman says the US city is suffering from a &#039;crisis of spirit&#039; and urges residents to &#039;raise your expectations&#039;.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T06:50:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-9589204",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Search underway for dozens trapped by India mine blast",
-    "summary": "At least two workers have died and dozens remain trapped after a coal mine explosion in India&#039;s West Bengal state.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T06:48:23Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-974842",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-    "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T06:38:01Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Kyiv, Ukraine",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-2479262",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "KNF not responding, but Bawm leaders have not given up",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/qjsnedtvu2",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T06:17:47Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-8955004",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Jamaat Ameer pays tribute to martyred intellectuals",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/politics/0endu5qxx5",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T06:10:19Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-7925286",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Facebook, WhatsApp, Messenger and Instagram services resume after reported disruption",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/lxsuxfna3o",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T06:07:37Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-7986237",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Tributes at Sydney\u2019s Bondi Beach on anniversary of Hanukkah massacre",
-    "summary": "Surf lifesavers have paused at Sydney\u2019s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T06:04:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Sydney, Australia",
-    "lat": -33.8688,
-    "lon": 151.2093,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-8980177",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Iran claims drone attack on Kuwaiti airbase",
-    "summary": "Kuwait&#039;s Foreign Ministry condemns &#039;repeated, criminal Iranian attacks&#039; on the country.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T05:35:32Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Tehran, Iran",
-    "lat": 35.6892,
-    "lon": 51.389,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-4029832",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Rain likely in 2 divisions, cold wave expected despite less fog today",
-    "summary": "",
-    "url": "https://en.prothomalo.com/environment/climate-change/3pzs7myd55",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T05:34:45Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-6646339",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T05:33:36Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-bbc_asia-6646339",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T05:33:36Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-aljazeera-822748",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "How anti-Muslim hatred was made respectable in the US",
-    "summary": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
-    "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T05:32:24Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-2965569",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "G20 Miami summit: Who\u2019s attending, who\u2019s not and what\u2019s on the agenda?",
-    "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T05:31:51Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-122572",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Somalia's national airline takes off again after 35 years on the ground",
-    "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-    "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T05:18:43Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-5437398",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Trump to host new Israeli PM in Florida next week",
-    "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-    "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T05:17:58Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-4193642",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Trump \u2018not happy\u2019 with Houthi targeting of Saudi Arabia",
-    "summary": "US President Donald Trump said he was \u2018not happy\u2019 with Houthi attacks on Saudi Arabia.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T03:52:09Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-2984167",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Australia\u2019s Albanese calls for human oversight as AI cyberattacks escalate",
-    "summary": "Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T03:41:08Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-8968014",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Abducted and killed, body tied up and dumped in river",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/fmssai9mms",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-14T03:15:09Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-aljazeera-617928",
-    "source_id": "aljazeera",
-    "source_name": "Al Jazeera",
-    "region": "Global",
-    "title": "Earthquake in northwest China kills at least 61 people",
-    "summary": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
-    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "published_utc": "2026-12-14T03:02:15Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "aljazeera.com",
-      "reasons": [
-        "Recognized outlet (aljazeera.com)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-bbc_world-7234106",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-    "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-14T01:08:02Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Ottawa, Canada",
-    "lat": 45.4215,
-    "lon": -75.6972,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-6268115",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in C\u00f4te d'Ivoire",
-    "summary": "On 11/12/2026, a forest fire started in C\u00f4te d'Ivoire, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T00:04:07Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-9470139",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-14T00:02:17Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-9297177",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Should India's bank customers be worried about their money?",
-    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T23:34:11Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-9297177",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "Should India's bank customers be worried about their money?",
-    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T23:34:11Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-5189937",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green earthquake (Magnitude 5.4M, Depth:10km) in China 13/12/2026 21:13 UTC, 40 thousand in MMI VI.",
-    "summary": "On 12/13/2026 9:13:20 PM, an earthquake occurred in China potentially affecting 40 thousand in MMI VI. The earthquake had Magnitude 5.4M, Depth:10km.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-13T21:29:15Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-5701845",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-    "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T20:59:41Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-9002043",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Journey drummer Deen Castronovo dies aged 62",
-    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-    "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T20:10:42Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-2886647",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-    "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-    "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T18:45:13Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Jerusalem",
-    "lat": 31.7683,
-    "lon": 35.2137,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-2247396",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-13T16:02:09Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-1094661",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "summary": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-13T16:01:24Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Khartoum, Sudan",
-    "lat": 15.5007,
-    "lon": 32.5599,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-gdacs-8432894",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in South Sudan",
-    "summary": "On 12/12/2026, a forest fire started in South Sudan, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-13T16:00:56Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Khartoum, Sudan",
-    "lat": 15.5007,
-    "lon": 32.5599,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-7657250",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Mystery remains over how metal objects struck the ground after loud explosions",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/local-news/dimrkvmsxh",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-13T15:49:43Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-197648",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T11:33:40Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-prothomalo_en-6717869",
-    "source_id": "prothomalo_en",
-    "source_name": "Prothom Alo EN",
-    "region": "Bangladesh",
-    "title": "Fear persists in Faridpur\u2019s Charkumari; no police presence overnight, no expert team arrives",
-    "summary": "",
-    "url": "https://en.prothomalo.com/bangladesh/local-news/46wtolt7cm",
-    "domain": "en.prothomalo.com",
-    "published_utc": "2026-12-13T11:18:41Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.prothomalo.com",
-      "reasons": [
-        "External domain (en.prothomalo.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-4611968",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T10:38:08Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-9876892",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-13T08:01:15Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-6883846",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-    "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-    "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T04:13:21Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-bbc_asia-4088665",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T00:27:57Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-745022",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-    "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-    "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-13T00:02:27Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-8558223",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "500 applications and no luck: A top student's battle to find a job in China",
-    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T22:59:55Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-8558223",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "500 applications and no luck: A top student's battle to find a job in China",
-    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T22:59:55Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-2501591",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "summary": "On 10/12/2026, a forest fire started in South Sudan, Central African Republic, until 12/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034419",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-12T20:03:09Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Khartoum, Sudan",
-    "lat": 15.5007,
-    "lon": 32.5599,
-    "verification": {
-      "tier": "CORROBORATED",
-      "confidence_score": 75,
-      "source_count": 2,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "severity": 53
-  },
-  {
-    "id": "rss-gdacs-1871287",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034414",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-12T12:03:06Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_world-1250302",
-    "source_id": "bbc_world",
-    "source_name": "BBC World",
-    "region": "Global",
-    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "summary": "A number of people are dead and hundreds injured, local officials say.",
-    "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T11:33:13Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-8619721",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034410",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-12T08:03:08Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-466579",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-12T08:02:15Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-7303141",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "The 72-metre scroll that tells the story of an entire Indian epic",
-    "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-12T00:27:21Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-8764714",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-    "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-    "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-11T23:37:14Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-9246934",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-    "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-    "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-11T23:09:01Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Asia",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-3310457",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
-    "summary": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind ",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-11T20:21:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-5828683",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-11T17:03:26Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Asia",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-388429",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "Viral star Punch, the Japanese baby monkey, dies",
-    "summary": "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.",
-    "url": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-11T14:13:49Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Asia",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-gdacs-5923088",
-    "source_id": "gdacs",
-    "source_name": "GDACS Alerts",
-    "region": "Global",
-    "title": "Green forest fire notification in Australia",
-    "summary": "On 10/12/2026, a forest fire started in Australia, until 12/12/2026.",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034387",
-    "domain": "gdacs.org",
-    "published_utc": "2026-12-11T12:00:44Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "gdacs.org",
-      "reasons": [
-        "Recognized outlet (gdacs.org)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-987956",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-    "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-10T19:28:58Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-bbc_asia-3586463",
-    "source_id": "bbc_asia",
-    "source_name": "BBC Asia",
-    "region": "Asia",
-    "title": "Elephants join search for Indian tiger on the loose for six days",
-    "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-    "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.co.uk",
-    "published_utc": "2026-12-10T09:53:36Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-2817025",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
-    "summary": "Bringing the second day of this year's Coachella to a close, K-Pop girl group Blackpink made history Saturday night when they became the first Asian act to ever headline the festival. To a crowd of, reportedly, over 125,000 people, Jennie, Jisoo, Lisa and Ros\u00e9",
-    "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-18T15:39:40Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-3700083",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Still haven't filed your taxes? Here's what you need to know",
-    "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
-    "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-14T20:07:40Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-2514497",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Markets digest bank earnings after recent turmoil",
-    "summary": "",
-    "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-14T20:00:28Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-1654573",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Retail spending fell in March as consumers pull back",
-    "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
-    "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-14T14:29:52Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-1888194",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Analysis: Fox News is about to enter the true No Spin Zone",
-    "summary": "This is it.",
-    "url": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-14T06:41:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-5921814",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
-    "summary": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
-    "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-13T21:13:04Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-3526888",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "'I was up to my waist down a hippo's throat.' He survived, and here's his advice",
-    "summary": "Paul Templer was living his best life.",
-    "url": "https://www.cnn.com/travel/article/hippo-attack-avoid-survive-paul-templer/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-12T12:44:43Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-3730760",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Michael Jordan's 1998 NBA Finals sneakers sell for a record $2.2 million",
-    "summary": "In 1998, Michael Jordan laced up a pair of his iconic black and red Air Jordan 13s to bring home a Bulls victory during Game 2 of his final NBA championship \u2014 and now they are the most expensive sneakers ever to sell at auction. The game-winning sneakers sold ",
-    "url": "https://www.cnn.com/style/article/michael-jordan-sneakers-1998-finals-sothebys-auction-record/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-12T03:17:57Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "New York, USA",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-7131932",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "How Playboy cut ties with Hugh Hefner to create a post-MeToo brand",
-    "summary": "Hugh Hefner launched Playboy Magazine 70 years ago this year. The first issue included a nude photograph of Marilyn Monroe, which he had purchased and published without her knowledge or consent.",
-    "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-11T07:10:28Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-8313636",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
-    "summary": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
-    "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-10T12:22:59Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-2960021",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Here's the real reason to turn on airplane mode when you fly",
-    "summary": "We all know the routine by heart: \"Please ensure your seats are in the upright position, tray tables stowed, window shades are up, laptops are stored in the overhead bins and electronic devices are set to flight mode.\"",
-    "url": "https://www.cnn.com/travel/article/airplane-mode-reasons-why/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-07T12:52:23Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-9479524",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "'A definitive backslide.' Inside fashion's worrying runway trend",
-    "summary": "Now that the Fall-Winter 2023 catwalks have been disassembled, it's clear one trend was more pervasive than any collective penchant for ruffles, pleated skirts or tailored coats.",
-    "url": "https://www.cnn.com/style/article/fashion-week-fall-winter-2023-size-diversity-skinny-wegovy/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-04-06T20:53:38Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-1821346",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Relaxed entry rules make it easier than ever to visit this stunning Asian nation",
-    "summary": "Due to its remoteness and short summer season, Mongolia has long been a destination overlooked by travelers.",
-    "url": "https://www.cnn.com/travel/article/mongolia-reasons-to-visit-2023/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-03-31T04:25:31Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-3421346",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Scientists identify secret ingredient in Leonardo da Vinci paintings",
-    "summary": "\"Old Masters\" such as Leonardo da Vinci, Sandro Botticelli and Rembrandt may have used proteins, especially egg yolk, in their oil paintings, according to a new study.",
-    "url": "https://www.cnn.com/style/article/old-masters-da-vinci-egg-yolk-painting-scn/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-03-30T17:43:18Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-3999052",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "The surreal facades of America's strip clubs",
-    "summary": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer Fran\u00e7ois Prost was looking for something altogether different during his recent road trip across Ame",
-    "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2023-03-06T14:13:40Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-2443666",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "CU admin identifies 2 molesters",
-    "summary": "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night.",
-    "url": "https://www.thedailystar.net/youth/education/campus/news/cu-admin-identifies-2-molesters-3076956",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-22T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Chattogram, Bangladesh",
-    "lat": 22.3569,
-    "lon": 91.7832,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-7359457",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Rohingya genocide case to proceed",
-    "summary": "The World Court yesterday rejected Myanmar\u2019s objections to a genocide case over its treatment of the Muslim Rohingya minority, paving the way for the case to be heard in full.",
-    "url": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-22T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Yangon, Myanmar",
-    "lat": 16.8409,
-    "lon": 96.1735,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-7479043",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Need 1 week to assess situation",
-    "summary": "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week\u2019s time to address the issue.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-22T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-4338966",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Wasfia 1st Bangladeshi to conquer K2",
-    "summary": "Renowned Bangladeshi mountaineer Wasfia Nazreen conquered the treacherous K2 in Pakistan, becoming the first person from Bangladesh to summit the second-tallest mountain in the world.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-22T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-6157773",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Noab hikes newspaper price by Tk 2 from Jul 25",
-    "summary": "All newspapers owned by the members of Newspaper Owners\u2019 Association of Bangladesh (Noab) will see a price increase of at least Tk 2 per issue from July 25.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/noab-hikes-newspaper-price-tk-2-jul-25-3076201",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-21T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-5270458",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Yet-to-start mega projects: Consider putting them on hold",
-    "summary": "Given the current economic situation, the government should consider suspending mega projects the physical work of which has yet to begin, economist Debapriya Bhattacharya said yesterday.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/yet-start-mega-projects-consider-putting-them-hold-3076221",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-21T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-780665",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "\u2018You cannot remain silent\u2019",
-    "summary": "The High Court yesterday came down hard on Bangladesh Railway for mismanagement, ticket scalping and carrying passengers on the train roofs.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/you-cannot-remain-silent-3076231",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-21T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-7056602",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "Electricity crisis may worsen",
-    "summary": "The government\u2019s plan for one to two hours of daily power cuts is failing, especially in the north, and the signs are that the electricity crisis may worsen across the country in the coming days.",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/power-crisis-may-worsen-3075341",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-20T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-dailystar-2944244",
-    "source_id": "dailystar",
-    "source_name": "The Daily Star",
-    "region": "Bangladesh",
-    "title": "EC\u2019s dialogue hits a snag as BNP skips it",
-    "summary": "The BNP yesterday skipped Election Commission\u2019s dialogue seeking recommendations of political parties on how to hold a free and fair general election.",
-    "url": "https://www.thedailystar.net/news/bangladesh/politics/news/ecs-dialogue-parties-runs-snag-3075346",
-    "domain": "thedailystar.net",
-    "published_utc": "2022-07-20T12:00:00Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-5516098",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "These were the best and worst places for air quality in 2021, new report shows",
-    "summary": "Air pollution spiked to unhealthy levels around the world in 2021, according to a new report.",
-    "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2022-03-22T16:43:47Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Global",
-    "lat": null,
-    "lon": null,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-8650203",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Not only is Lake Powell's water level plummeting because of drought, its total capacity is shrinking, too",
-    "summary": "Lake Powell, the second-largest human-made reservoir in the US, has lost nearly 7% of its potential storage capacity since 1963, when Glen Canyon Dam was built, a new report shows.",
-    "url": "https://www.cnn.com/2022/03/21/us/lake-powell-capacity-shrinking-drought-climate/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2022-03-21T19:54:24Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
-  },
-  {
-    "id": "rss-cnn_world-1130123",
-    "source_id": "cnn_world",
-    "source_name": "CNN World",
-    "region": "Global",
-    "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
-    "summary": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
-    "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
-    "domain": "cnn.com",
-    "published_utc": "2022-03-20T07:01:50Z",
-    "category": "unrest_security",
-    "safety_matched": false,
-    "keywords": [],
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "cnn.com",
-      "reasons": [
-        "Recognized outlet (cnn.com)",
-        "Single observed source"
-      ]
-    },
-    "severity": 50
   }
 ]

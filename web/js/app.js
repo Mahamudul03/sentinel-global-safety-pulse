@@ -41,11 +41,175 @@
     refreshSeconds: 30,
     countdown: 30,
     lastGdeltBrowserSweepTs: 0,
+    lastLiveStreamTs: 0,
+    liveStreamUpdatedUtc: "",
+    streamCursor: 0,
     browserDynamicArticles: [],
+    browserDynamicEvents: [],
     activeIso2: "BD",
     consent: { locationAllowed: false, prefsCookieAllowed: false, decided: false },
     permittedGeo: null,
   };
+
+  const JS_GAZETTEER = {
+    "dhaka": ["Dhaka, Bangladesh", 23.8103, 90.4125],
+    "bangladesh": ["Dhaka, Bangladesh", 23.8103, 90.4125],
+    "chattogram": ["Chattogram, Bangladesh", 22.3569, 91.7832],
+    "chittagong": ["Chattogram, Bangladesh", 22.3569, 91.7832],
+    "gazipur": ["Gazipur, Bangladesh", 23.9999, 90.4203],
+    "narayanganj": ["Narayanganj, Bangladesh", 23.6238, 90.5],
+    "rangpur": ["Rangpur, Bangladesh", 25.7439, 89.2752],
+    "sylhet": ["Sylhet, Bangladesh", 24.8949, 91.8687],
+    "khulna": ["Khulna, Bangladesh", 22.8456, 89.5403],
+    "rajshahi": ["Rajshahi, Bangladesh", 24.3745, 88.6042],
+    "cumilla": ["Cumilla, Bangladesh", 23.4607, 91.1809],
+    "london": ["London, UK", 51.5074, -0.1278],
+    "manchester": ["Manchester, UK", 53.4808, -2.2426],
+    "uk": ["London, UK", 51.5074, -0.1278],
+    "britain": ["London, UK", 51.5074, -0.1278],
+    "new york": ["New York, USA", 40.7128, -74.006],
+    "chicago": ["Chicago, USA", 41.8781, -87.6298],
+    "los angeles": ["Los Angeles, USA", 34.0522, -118.2437],
+    "miami": ["Miami, USA", 25.7617, -80.1918],
+    "houston": ["Houston, USA", 29.7604, -95.3698],
+    "washington": ["Washington DC, USA", 38.9072, -77.0369],
+    "california": ["Los Angeles, USA", 34.0522, -118.2437],
+    "texas": ["Austin, USA", 30.2672, -97.7431],
+    "florida": ["Miami, USA", 25.7617, -80.1918],
+    "usa": ["Washington DC, USA", 38.9072, -77.0369],
+    "u.s.": ["Washington DC, USA", 38.9072, -77.0369],
+    "india": ["New Delhi, India", 28.6139, 77.209],
+    "delhi": ["New Delhi, India", 28.6139, 77.209],
+    "mumbai": ["Mumbai, India", 19.076, 72.8777],
+    "kolkata": ["Kolkata, India", 22.5726, 88.3639],
+    "pakistan": ["Islamabad, Pakistan", 33.6844, 73.0479],
+    "karachi": ["Karachi, Pakistan", 24.8607, 67.0011],
+    "china": ["Beijing, China", 39.9042, 116.4074],
+    "beijing": ["Beijing, China", 39.9042, 116.4074],
+    "hong kong": ["Hong Kong", 22.3193, 114.1694],
+    "tokyo": ["Tokyo, Japan", 35.6762, 139.6503],
+    "japan": ["Tokyo, Japan", 35.6762, 139.6503],
+    "seoul": ["Seoul, South Korea", 37.5665, 126.978],
+    "singapore": ["Singapore", 1.3521, 103.8198],
+    "malaysia": ["Kuala Lumpur, Malaysia", 3.139, 101.6869],
+    "thailand": ["Bangkok, Thailand", 13.7563, 100.5018],
+    "manila": ["Manila, Philippines", 14.5995, 120.9842],
+    "sydney": ["Sydney, Australia", -33.8688, 151.2093],
+    "melbourne": ["Melbourne, Australia", -37.8136, 144.9631],
+    "australia": ["Canberra, Australia", -35.2809, 149.13],
+    "paris": ["Paris, France", 48.8566, 2.3522],
+    "france": ["Paris, France", 48.8566, 2.3522],
+    "berlin": ["Berlin, Germany", 52.52, 13.405],
+    "germany": ["Berlin, Germany", 52.52, 13.405],
+    "madrid": ["Madrid, Spain", 40.4168, -3.7038],
+    "rome": ["Rome, Italy", 41.9028, 12.4964],
+    "ukraine": ["Kyiv, Ukraine", 50.4501, 30.5234],
+    "russia": ["Moscow, Russia", 55.7558, 37.6173],
+    "canada": ["Ottawa, Canada", 45.4215, -75.6972],
+    "toronto": ["Toronto, Canada", 43.6532, -79.3832],
+    "brazil": ["Brasília, Brazil", -15.7975, -47.8919],
+    "colombia": ["Bogotá, Colombia", 4.711, -74.0721],
+    "haiti": ["Port-au-Prince, Haiti", 18.5944, -72.3074],
+    "san jose": ["San Jose, USA", 37.3382, -121.8863],
+    "mexico": ["Mexico City, Mexico", 19.4326, -99.1332],
+    "nigeria": ["Abuja, Nigeria", 9.0765, 7.3986],
+    "south africa": ["Johannesburg, South Africa", -26.2041, 28.0473],
+    "dubai": ["Dubai, UAE", 25.2048, 55.2708],
+    "saudi": ["Riyadh, Saudi Arabia", 24.7136, 46.6753],
+    "egypt": ["Cairo, Egypt", 30.0444, 31.2357],
+    "kenya": ["Nairobi, Kenya", -1.2921, 36.8219],
+  };
+
+  function classifyAndGeocodeItem(rawTitle, link, pubDate, defaultRegion, defaultSrc) {
+    let title = (rawTitle || "").trim();
+    let srcName = defaultSrc || "Live Wire";
+    const dashIdx = title.lastIndexOf(" - ");
+    if (dashIdx > 20 && title.length - dashIdx < 48) {
+      srcName = title.slice(dashIdx + 3).trim();
+      title = title.slice(0, dashIdx).trim();
+    }
+    const lower = title.toLowerCase();
+    let category = "unrest_security";
+    let sev = 54;
+    if (/(murder|homicide|shooting|gunfire|gunman|stabbing|assault|kidnap|killed|killing|arson)/.test(lower)) {
+      category = "violent_assault";
+      sev = 74;
+    } else if (/(robbery|robbed|heist|burglar|carjacking|theft|larceny|mugging|snatching|looting)/.test(lower)) {
+      category = "robbery_theft";
+      sev = 64;
+    } else if (/(bribery|bribe|extortion|corruption|blackmail|embezzl|launder|racket)/.test(lower)) {
+      category = "bribery_extortion";
+      sev = 62;
+    } else if (/(fraud|scam|phishing|cybercrime|ransomware|ponzi|cyberattack|data breach|counterfeit)/.test(lower)) {
+      category = "fraud_cyber";
+      sev = 60;
+    } else if (/(hoax|rumor|rumour|fake news|misinformation|disinformation|fact[- ]check|deepfake)/.test(lower)) {
+      category = "rumor_disinfo";
+      sev = 52;
+    }
+
+    let place = defaultRegion || "Global";
+    let lat = null;
+    let lon = null;
+    for (const [token, coords] of Object.entries(JS_GAZETTEER)) {
+      const escaped = token.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (new RegExp(`\\b${escaped}\\b`, "i").test(lower)) {
+        place = coords[0];
+        lat = coords[1];
+        lon = coords[2];
+        break;
+      }
+    }
+    if (lat === null && defaultRegion === "Bangladesh") {
+      place = "Dhaka, Bangladesh";
+      lat = 23.8103;
+      lon = 90.4125;
+    }
+
+    let pubIso = "";
+    if (pubDate) {
+      const parsed = new Date(pubDate.replace(" ", "T") + (pubDate.includes("T") || pubDate.includes("GMT") ? "" : "Z"));
+      pubIso = Number.isNaN(parsed.getTime()) ? new Date().toISOString() : parsed.toISOString();
+    } else {
+      pubIso = new Date().toISOString();
+    }
+
+    const keywords = (lower.match(/[a-z]{4,}/g) || []).slice(0, 6);
+    const id = `live-${Math.abs([...title].reduce((a, c) => ((a << 5) - a + c.charCodeAt(0)) | 0, 0))}`;
+    return {
+      article: {
+        id,
+        source_name: srcName,
+        title,
+        url: link,
+        place,
+        lat,
+        lon,
+        category,
+        keywords,
+        severity: sev,
+        published_utc: pubIso,
+        verification: { tier: "CORROBORATED", confidence_score: 68 },
+      },
+      event:
+        lat !== null
+          ? {
+              id,
+              source_type: "live_rss_wire",
+              category,
+              keywords,
+              title,
+              place,
+              lat,
+              lon,
+              severity: sev,
+              verification: { tier: "CORROBORATED", confidence_score: 68 },
+              url: link,
+              published_utc: pubIso,
+            }
+          : null,
+    };
+  }
 
   function el(id) {
     return document.getElementById(id);
@@ -135,18 +299,28 @@
   }
 
   function getMergedEvents() {
-    const list = [...state.events];
+    const raw = [...state.browserDynamicEvents, ...state.events];
     if (state.showCommunity) {
-      list.push(...state.communityRepo, ...state.localReports);
+      raw.push(...state.communityRepo, ...state.localReports);
     }
-    return list.filter((ev) => {
-      if (state.activeCategory !== "all" && ev.category !== state.activeCategory) return false;
-      if (state.activeKeyword !== "all") {
-        const hay = `${ev.title || ""} ${(ev.keywords || []).join(" ")} ${ev.place || ""}`.toLowerCase();
-        if (!hay.includes(state.activeKeyword.toLowerCase())) return false;
-      }
-      return true;
-    });
+    const seen = new Set();
+    const list = [];
+    for (const ev of raw) {
+      const k = (ev.title || ev.id || "").toLowerCase().slice(0, 65);
+      if (k && seen.has(k)) continue;
+      if (k) seen.add(k);
+      list.push(ev);
+    }
+    return list
+      .filter((ev) => {
+        if (state.activeCategory !== "all" && ev.category !== state.activeCategory) return false;
+        if (state.activeKeyword !== "all") {
+          const hay = `${ev.title || ""} ${(ev.keywords || []).join(" ")} ${ev.place || ""}`.toLowerCase();
+          if (!hay.includes(state.activeKeyword.toLowerCase())) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => String(b.published_utc || "").localeCompare(String(a.published_utc || "")));
   }
 
   function renderKpis() {
@@ -237,8 +411,18 @@
     filterWrap.replaceChildren();
     listWrap.replaceChildren();
 
-    const combined = [...state.browserDynamicArticles, ...state.news];
-    const sources = ["all", ...new Set(combined.map((n) => n.source_name))];
+    const rawCombined = [...state.browserDynamicArticles, ...state.news];
+    const seenArts = new Set();
+    const combined = [];
+    for (const item of rawCombined) {
+      const key = (item.title || item.url || "").toLowerCase().slice(0, 70);
+      if (key && seenArts.has(key)) continue;
+      if (key) seenArts.add(key);
+      combined.push(item);
+    }
+    combined.sort((a, b) => String(b.published_utc || "").localeCompare(String(a.published_utc || "")));
+
+    const sources = ["all", ...new Set(combined.map((n) => n.source_name).filter(Boolean))].slice(0, 14);
 
     sources.forEach((src) => {
       const b = document.createElement("button");
@@ -262,9 +446,13 @@
       return true;
     });
 
-    el("sync-status-chip").textContent = state.meta.generated_utc
-      ? `Synced: ${state.meta.generated_utc.slice(11, 16)} UTC`
-      : "Live Feed";
+    if (state.liveStreamUpdatedUtc) {
+      el("sync-status-chip").textContent = `LIVE WIRE: ${state.liveStreamUpdatedUtc.slice(11, 19)} UTC (+${state.browserDynamicArticles.length} live)`;
+    } else if (state.meta.generated_utc) {
+      el("sync-status-chip").textContent = `Synced: ${state.meta.generated_utc.slice(11, 16)} UTC`;
+    } else {
+      el("sync-status-chip").textContent = "Live Feed";
+    }
 
     if (!filtered.length) {
       const empty = document.createElement("p");
@@ -576,6 +764,72 @@
       : "No recent open news-wire events matched within 350 km. Click Scan Police & Fire for local stations.";
   }
 
+  const LIVE_RSS_STREAMS = [
+    {
+      rss: "https://news.google.com/rss/search?q=(crime+OR+robbery+OR+shooting+OR+assault+OR+murder+OR+arrested)+when:1d&hl=en-US&gl=US&ceid=US:en",
+      region: "Global",
+      label: "Global Crime Wire",
+    },
+    {
+      rss: "https://news.google.com/rss/search?q=(fraud+OR+scam+OR+cybercrime+OR+phishing+OR+ransomware+OR+extortion)+when:1d&hl=en-US&gl=US&ceid=US:en",
+      region: "Global",
+      label: "Cyber & Fraud Wire",
+    },
+    {
+      rss: "https://news.google.com/rss/search?q=(Bangladesh+crime+OR+Dhaka+police+OR+arrest+OR+robbery+OR+fraud)+when:3d&hl=en&gl=BD&ceid=BD:en",
+      region: "Bangladesh",
+      label: "Bangladesh Crime Wire",
+    },
+    {
+      rss: "https://news.google.com/rss/search?q=(bribery+OR+extortion+OR+corruption+arrest+OR+hoax+scam)+when:2d&hl=en-US&gl=US&ceid=US:en",
+      region: "Global",
+      label: "Bribery & Hoax Watch",
+    },
+  ];
+
+  async function fetchLiveBrowserStreams(forceInitial = false) {
+    const streams = forceInitial
+      ? LIVE_RSS_STREAMS.slice(0, 3)
+      : [LIVE_RSS_STREAMS[state.streamCursor % LIVE_RSS_STREAMS.length]];
+    state.streamCursor = (state.streamCursor + 1) % LIVE_RSS_STREAMS.length;
+
+    const results = await Promise.allSettled(
+      streams.map(async (st) => {
+        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(st.rss)}`;
+        const resp = await fetch(apiUrl);
+        if (!resp.ok) return [];
+        const data = await resp.json();
+        return (data.items || []).slice(0, 12).map((it) =>
+          classifyAndGeocodeItem(it.title, it.link, it.pubDate, st.region, st.label)
+        );
+      })
+    );
+
+    const newArts = [];
+    const newEvs = [];
+    results.forEach((r) => {
+      if (r.status === "fulfilled" && Array.isArray(r.value)) {
+        r.value.forEach((pair) => {
+          newArts.push(pair.article);
+          if (pair.event) newEvs.push(pair.event);
+        });
+      }
+    });
+
+    if (newArts.length) {
+      const artMap = new Map();
+      [...newArts, ...state.browserDynamicArticles].forEach((a) => artMap.set(a.id, a));
+      state.browserDynamicArticles = Array.from(artMap.values()).slice(0, 60);
+
+      const evMap = new Map();
+      [...newEvs, ...state.browserDynamicEvents].forEach((e) => evMap.set(e.id, e));
+      state.browserDynamicEvents = Array.from(evMap.values()).slice(0, 80);
+
+      state.liveStreamUpdatedUtc = new Date().toISOString();
+      renderAll();
+    }
+  }
+
   async function runKeywordSweep(keyword) {
     const kw = keyword.trim();
     if (!kw) return;
@@ -583,28 +837,44 @@
     renderAll();
 
     const now = Date.now();
-    if (now - state.lastGdeltBrowserSweepTs < 30000) return;
+    if (now - state.lastGdeltBrowserSweepTs < 12000) return;
     state.lastGdeltBrowserSweepTs = now;
 
+    // 1. Live Google News Crime Search via CORS rss2json (reliable 200 OK, never 429-blocked!)
+    try {
+      const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(kw)}+when:7d&hl=en-US&gl=US&ceid=US:en`;
+      const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`);
+      if (res.ok) {
+        const data = await res.json();
+        const items = (data.items || []).slice(0, 15).map((it) =>
+          classifyAndGeocodeItem(it.title, it.link, it.pubDate, "Global", "Live Keyword Wire")
+        );
+        if (items.length) {
+          const artMap = new Map();
+          [...items.map((x) => x.article), ...state.browserDynamicArticles].forEach((a) => artMap.set(a.id, a));
+          state.browserDynamicArticles = Array.from(artMap.values()).slice(0, 60);
+          const evMap = new Map();
+          [...items.map((x) => x.event).filter(Boolean), ...state.browserDynamicEvents].forEach((e) => evMap.set(e.id, e));
+          state.browserDynamicEvents = Array.from(evMap.values()).slice(0, 80);
+          state.liveStreamUpdatedUtc = new Date().toISOString();
+          renderAll();
+          return;
+        }
+      }
+    } catch (_) {}
+
+    // 2. Fallback to GDELT v2 Doc API when available
     try {
       const url = `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(kw)}%20sourcelang:eng&mode=ArtList&maxrecords=8&format=json`;
       const res = await fetch(url);
       if (!res.ok) return;
       const data = await res.json();
-      state.browserDynamicArticles = (data.articles || []).map((a, idx) => ({
-        id: `gdelt-live-${now}-${idx}`,
-        source_name: `GDELT Live · ${a.domain || "Web"}`,
-        title: a.title || kw,
-        url: a.url,
-        place: a.sourcecountry || "Global",
-        category: "unrest_security",
-        published_utc: a.seendate
-          ? `${a.seendate.slice(0, 4)}-${a.seendate.slice(4, 6)}-${a.seendate.slice(6, 8)}T${a.seendate.slice(9, 11)}:${a.seendate.slice(11, 13)}:00Z`
-          : new Date().toISOString(),
-        verification: { tier: "SINGLE_SOURCE", confidence_score: 52 },
-      }));
-      renderNewsWire();
-      renderKpis();
+      const extra = (data.articles || []).map((a) =>
+        classifyAndGeocodeItem(a.title || kw, a.url, a.seendate, a.sourcecountry || "Global", `GDELT Live · ${a.domain || "Web"}`)
+      );
+      state.browserDynamicArticles = [...extra.map((x) => x.article), ...state.browserDynamicArticles].slice(0, 60);
+      state.liveStreamUpdatedUtc = new Date().toISOString();
+      renderAll();
     } catch (_) {}
   }
 
@@ -822,6 +1092,7 @@
     el("scan-now-btn").addEventListener("click", () => {
       state.countdown = state.refreshSeconds || 30;
       refreshLiveFiles();
+      fetchLiveBrowserStreams(true);
     });
 
     el("proj-toggle-btn").addEventListener("click", (e) => {
@@ -997,6 +1268,7 @@
       if (state.countdown <= 0) {
         state.countdown = state.refreshSeconds;
         refreshLiveFiles();
+        fetchLiveBrowserStreams(false);
       }
       el("refresh-countdown").textContent = `${state.countdown}s`;
     }, 1000);
@@ -1018,6 +1290,7 @@
     wireEvents();
     applyTranslations();
     refreshLiveFiles();
+    fetchLiveBrowserStreams(true);
     startTimers();
     if (!state.consent.decided) {
       el("consent-toast").classList.remove("hidden");

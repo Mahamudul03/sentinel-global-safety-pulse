@@ -1,927 +1,1188 @@
 [
   {
-    "id": "gdelt-1337915096",
+    "id": "gdelt-1338003916",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
-    "keywords": [
-      "killing"
-    ],
-    "title": "Ukrainian army strikes russias belgorod region killing two and injuring eight",
-    "place": "Shuvayev, Krasnodarskiy Kray, Russia",
-    "fips_country": "RS",
-    "lat": 44.8737,
-    "lon": 38.9118,
-    "cameo_code": "190",
+    "keywords": [],
+    "title": "7 killed 6 wounded metro manila shootings",
+    "place": "Manila, Manila, Philippines",
+    "fips_country": "RP",
+    "lat": 14.6042,
+    "lon": 120.982,
+    "cameo_code": "193",
     "goldstein": -10.0,
-    "avg_tone": -11.36,
-    "num_mentions": 2,
+    "avg_tone": -10.89,
+    "num_mentions": 6,
     "num_sources": 1,
     "severity": 83,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "en.apa.az",
+      "domain": "philstar.com",
       "reasons": [
-        "External domain (en.apa.az)",
+        "External domain (philstar.com)",
         "Single observed source"
       ]
     },
-    "url": "https://en.apa.az/cis-countries/ukrainian-army-strikes-russias-belgorod-region-killing-two-and-injuring-eight-542019",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.philstar.com/nation/2026/12/15/2576874/7-killed-6-wounded-metro-manila-shootings",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915027",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [
-      "murder",
-      "shooting"
-    ],
-    "title": "Alicante shooting gym police murder",
-    "place": "Guardamar Del Segura, Valenciana, Spain",
-    "fips_country": "SP",
-    "lat": 38.0865,
-    "lon": -0.6486,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -8.66,
-    "num_mentions": 9,
-    "num_sources": 1,
-    "severity": 81,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "mirror.co.uk",
-      "reasons": [
-        "External domain (mirror.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.mirror.co.uk/news/world-news/alicante-shooting-gym-police-murder-37974668",
-    "published_utc": "2026-11-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915028",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [
-      "murder",
-      "shooting"
-    ],
-    "title": "Alicante shooting gym police murder",
-    "place": "Russia",
-    "fips_country": "RS",
-    "lat": 60.0,
-    "lon": 100.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -8.66,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 81,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "mirror.co.uk",
-      "reasons": [
-        "External domain (mirror.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.mirror.co.uk/news/world-news/alicante-shooting-gym-police-murder-37974668",
-    "published_utc": "2026-11-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915070",
+    "id": "gdelt-1338004252",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
     "keywords": [],
-    "title": "The weekend toll about 64 fatal pedestrian crashes every weekend across american states",
-    "place": "Washington, District of Columbia, United States",
-    "fips_country": "US",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -7.71,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 80,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "bnonews.com",
-      "reasons": [
-        "External domain (bnonews.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://bnonews.com/index.php/2026/12/the-weekend-toll-about-64-fatal-pedestrian-crashes-every-weekend-across-american-states/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915855",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Why attacks in barkin ladi escalated army",
-    "place": "Gashish, Nigeria (general), Nigeria",
-    "fips_country": "NI",
-    "lat": 9.45,
-    "lon": 8.7667,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -7.6,
-    "num_mentions": 3,
-    "num_sources": 1,
-    "severity": 80,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "dailytrust.com",
-      "reasons": [
-        "External domain (dailytrust.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915020",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Russia to intensify ukraine attacks and hybrid warfare in 2027 uk military chief to warn",
-    "place": "United Kingdom",
-    "fips_country": "UK",
-    "lat": 54.0,
-    "lon": -4.0,
-    "cameo_code": "194",
-    "goldstein": -10.0,
-    "avg_tone": -5.16,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 78,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.apa.az",
-      "reasons": [
-        "External domain (en.apa.az)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://en.apa.az/europe/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn-541999",
-    "published_utc": "2025-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915021",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Russia to intensify ukraine attacks and hybrid warfare in 2027 uk military chief to warn",
-    "place": "Russia",
-    "fips_country": "RS",
-    "lat": 60.0,
-    "lon": 100.0,
-    "cameo_code": "194",
-    "goldstein": -10.0,
-    "avg_tone": -5.16,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 78,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "en.apa.az",
-      "reasons": [
-        "External domain (en.apa.az)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://en.apa.az/europe/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn-541999",
-    "published_utc": "2025-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916181",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Saudi arabia houthi drone downed near riyadh",
-    "place": "Yemen",
+    "title": "Fifth day taiz defenses foil houthi attack city",
+    "place": "Al-Hawban, Ta\u0091izz, Yemen",
     "fips_country": "YM",
-    "lat": 15.5,
-    "lon": 47.5,
+    "lat": 13.6005,
+    "lon": 44.0653,
     "cameo_code": "190",
     "goldstein": -10.0,
-    "avg_tone": -5.1,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 78,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "dailytrust.com",
-      "reasons": [
-        "External domain (dailytrust.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://dailytrust.com/saudi-arabia-houthi-drone-downed-near-riyadh/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916182",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Saudi arabia houthi drone downed near riyadh",
-    "place": "Nigeria",
-    "fips_country": "NI",
-    "lat": 10.0,
-    "lon": 8.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -5.1,
+    "avg_tone": -7.77,
     "num_mentions": 5,
     "num_sources": 1,
-    "severity": 78,
+    "severity": 80,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "english.aawsat.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (english.aawsat.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/saudi-arabia-houthi-drone-downed-near-riyadh/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://english.aawsat.com/arab-world/5352664-fifth-day-taiz-defenses-foil-houthi-attack-city",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915519",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Uk says russian spy agency behind cyberattack on energy infra slaps tough sanctions",
-    "place": "Moscow, Moskva, Russia",
-    "fips_country": "RS",
-    "lat": 55.7522,
-    "lon": 37.6156,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -4.26,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 77,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "timesofindia.indiatimes.com",
-      "reasons": [
-        "External domain (timesofindia.indiatimes.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915520",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Uk says russian spy agency behind cyberattack on energy infra slaps tough sanctions",
-    "place": "United Kingdom",
-    "fips_country": "UK",
-    "lat": 54.0,
-    "lon": -4.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -4.26,
-    "num_mentions": 4,
-    "num_sources": 1,
-    "severity": 77,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "timesofindia.indiatimes.com",
-      "reasons": [
-        "External domain (timesofindia.indiatimes.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915162",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Uk inquiry to forensically examine  images linked to alleged sas killings in afghanistan",
-    "place": "Kabul, Kabol, Afghanistan",
-    "fips_country": "AF",
-    "lat": 34.5167,
-    "lon": 69.1833,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -3.33,
-    "num_mentions": 5,
-    "num_sources": 1,
-    "severity": 76,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "ariananews.af",
-      "reasons": [
-        "External domain (ariananews.af)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.ariananews.af/uk-inquiry-to-forensically-examine-10000-images-linked-to-alleged-sas-killings-in-afghanistan/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915187",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Nigerias troubled human rights record",
-    "place": "Kaduna State, Kaduna, Nigeria",
-    "fips_country": "NI",
-    "lat": 10.3333,
-    "lon": 7.75,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -3.81,
-    "num_mentions": 5,
-    "num_sources": 1,
-    "severity": 76,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "dailytrust.com",
-      "reasons": [
-        "External domain (dailytrust.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://dailytrust.com/nigerias-troubled-human-rights-record/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916114",
+    "id": "gdelt-1338004501",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
     "keywords": [
-      "murder",
-      "shooting"
+      "gunman"
     ],
-    "title": "Alicante shooting gym police murder",
-    "place": "United Kingdom",
-    "fips_country": "UK",
-    "lat": 54.0,
-    "lon": -4.0,
-    "cameo_code": "1014",
-    "goldstein": -5.0,
-    "avg_tone": -8.66,
-    "num_mentions": 4,
-    "num_sources": 1,
-    "severity": 76,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "mirror.co.uk",
-      "reasons": [
-        "External domain (mirror.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.mirror.co.uk/news/world-news/alicante-shooting-gym-police-murder-37974668",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915325",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Canadair cl515 offered india forest firefighting",
-    "place": "Canada",
-    "fips_country": "CA",
-    "lat": 60.0,
-    "lon": -96.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.24,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "idrw.org",
-      "reasons": [
-        "External domain (idrw.org)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://idrw.org/canadair-cl515-offered-india-forest-firefighting/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915379",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Community rallies around woman who was critically injured car was hit in state police cruiser crash",
-    "place": "Bristol County, Massachusetts, United States",
+    "title": "Gunman with swastika kills one at us mosque before being shot",
+    "place": "California, United States",
     "fips_country": "US",
-    "lat": 41.8334,
-    "lon": -71.1662,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.33,
-    "num_mentions": 6,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wcvb.com",
-      "reasons": [
-        "External domain (wcvb.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wcvb.com/article/community-rallies-around-woman-who-was-critically-injured-car-was-hit-in-state-police-cruiser-crash/74689982",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915380",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Community rallies around woman who was critically injured car was hit in state police cruiser crash",
-    "place": "Massachusetts, United States",
-    "fips_country": "US",
-    "lat": 42.2373,
-    "lon": -71.5314,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.33,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wcvb.com",
-      "reasons": [
-        "External domain (wcvb.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wcvb.com/article/community-rallies-around-woman-who-was-critically-injured-car-was-hit-in-state-police-cruiser-crash/74689982",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915382",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Community rallies around woman who was critically injured car was hit in state police cruiser crash",
-    "place": "Brockton, Massachusetts, United States",
-    "fips_country": "US",
-    "lat": 42.0834,
-    "lon": -71.0184,
+    "lat": 36.17,
+    "lon": -119.746,
     "cameo_code": "193",
     "goldstein": -10.0,
-    "avg_tone": -1.33,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wcvb.com",
-      "reasons": [
-        "External domain (wcvb.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wcvb.com/article/community-rallies-around-woman-who-was-critically-injured-car-was-hit-in-state-police-cruiser-crash/74689982",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915503",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Ai is rapidly advancing while we dangerously sleepwalk and time is running out",
-    "place": "Stanford, Leicestershire, United Kingdom",
-    "fips_country": "UK",
-    "lat": 52.7833,
-    "lon": -1.1833,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.75,
+    "avg_tone": -7.36,
     "num_mentions": 5,
     "num_sources": 1,
-    "severity": 74,
+    "severity": 80,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "wits.ac.za",
+      "domain": "mobile.naharnet.com",
       "reasons": [
-        "External domain (wits.ac.za)",
+        "External domain (mobile.naharnet.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.wits.ac.za/news/latest-news/opinion/2026/2026-12/ai-is-rapidly-advancing-while-we-dangerously-sleepwalk-and-time-is-running-out.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://mobile.naharnet.com/stories/en/324390-gunman-with-swastika-kills-one-at-us-mosque-before-being-shot",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915504",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Ai is rapidly advancing while we dangerously sleepwalk and time is running out",
-    "place": "South Africa",
-    "fips_country": "SF",
-    "lat": -30.0,
-    "lon": 26.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.75,
-    "num_mentions": 5,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wits.ac.za",
-      "reasons": [
-        "External domain (wits.ac.za)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wits.ac.za/news/latest-news/opinion/2026/2026-12/ai-is-rapidly-advancing-while-we-dangerously-sleepwalk-and-time-is-running-out.html",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915858",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Canadair cl515 offered india forest firefighting",
-    "place": "Nilgiris, Tamil Nadu, India",
-    "fips_country": "IN",
-    "lat": 11.4,
-    "lon": 76.7,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -1.24,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 74,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "idrw.org",
-      "reasons": [
-        "External domain (idrw.org)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://idrw.org/canadair-cl515-offered-india-forest-firefighting/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915280",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Banking finance quarterly pes legal maneuver",
-    "place": "Williamsburg, Virginia, United States",
-    "fips_country": "US",
-    "lat": 37.2707,
-    "lon": -76.7075,
-    "cameo_code": "192",
-    "goldstein": -9.5,
-    "avg_tone": -0.96,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "labusinessjournal.com",
-      "reasons": [
-        "External domain (labusinessjournal.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://labusinessjournal.com/special-reports/banking-finance-quarterly-pes-legal-maneuver/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915281",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Banking finance quarterly pes legal maneuver",
-    "place": "Virginia, United States",
-    "fips_country": "US",
-    "lat": 37.768,
-    "lon": -78.2057,
-    "cameo_code": "192",
-    "goldstein": -9.5,
-    "avg_tone": -0.96,
-    "num_mentions": 8,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "labusinessjournal.com",
-      "reasons": [
-        "External domain (labusinessjournal.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://labusinessjournal.com/special-reports/banking-finance-quarterly-pes-legal-maneuver/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915290",
+    "id": "gdelt-1338004714",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
     "keywords": [
-      "shooting"
+      "murder"
     ],
-    "title": "Simbu to resume shooting for vetrimarans arasan from december 21",
-    "place": "Chennai, Tamil Nadu, India",
-    "fips_country": "IN",
-    "lat": 13.0833,
-    "lon": 80.2833,
-    "cameo_code": "193",
-    "goldstein": -10.0,
-    "avg_tone": -0.69,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "ianslive.in",
-      "reasons": [
-        "External domain (ianslive.in)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://ianslive.in/simbu-to-resume-shooting-for-vetrimarans-arasan-from-december-21--20261214133130",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915299",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Banking finance quarterly pes legal maneuver",
-    "place": "Chicago, Illinois, United States",
-    "fips_country": "US",
-    "lat": 41.85,
-    "lon": -87.6501,
-    "cameo_code": "192",
-    "goldstein": -9.5,
-    "avg_tone": -0.96,
-    "num_mentions": 6,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "labusinessjournal.com",
-      "reasons": [
-        "External domain (labusinessjournal.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://labusinessjournal.com/special-reports/banking-finance-quarterly-pes-legal-maneuver/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915320",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Why im having a brief flashback to another ndp byelection win in montreal",
-    "place": "Montreal, Quebec, Canada",
-    "fips_country": "CA",
-    "lat": 45.5,
-    "lon": -73.5833,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": -0.8,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "hilltimes.com",
-      "reasons": [
-        "External domain (hilltimes.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.hilltimes.com/2026/12/14/why-im-having-a-brief-flashback-to-another-ndp-byelection-win-in-montreal/529953/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915567",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Scaling and growing a late stage private swiss biotech with quercis pharma s nishant pandey 0001",
+    "title": "New york subway attack teen murder charges 9.",
     "place": "China",
     "fips_country": "CH",
     "lat": 35.0,
     "lon": 105.0,
-    "cameo_code": "192",
-    "goldstein": -9.5,
-    "avg_tone": 0.73,
-    "num_mentions": 3,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "lifescienceleader.com",
-      "reasons": [
-        "External domain (lifescienceleader.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.lifescienceleader.com/doc/scaling-and-growing-a-late-stage-private-swiss-biotech-with-quercis-pharma-s-nishant-pandey-0001",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915595",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Trump will host eisenkot for talks in florida officials say",
-    "place": "Iran",
-    "fips_country": "IR",
-    "lat": 32.0,
-    "lon": 53.0,
     "cameo_code": "190",
     "goldstein": -10.0,
-    "avg_tone": 0.39,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "latimes.com",
-      "reasons": [
-        "External domain (latimes.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.latimes.com/world-nation/story/2026-12-13/trump-will-host-eisenkot-for-talks-in-florida-officials-say",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915713",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Iwakuni carrier wing 5 george washington",
-    "place": "Iran",
-    "fips_country": "IR",
-    "lat": 32.0,
-    "lon": 53.0,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": 0.27,
-    "num_mentions": 6,
-    "num_sources": 1,
-    "severity": 73,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "stripes.com",
-      "reasons": [
-        "External domain (stripes.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.stripes.com/branches/navy/2026-12-14/iwakuni-carrier-wing-5-george-washington-23754353.html",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915761",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [],
-    "title": "Iwakuni carrier wing 5 george washington",
-    "place": "Iwakuni, Yamaguchi, Japan",
-    "fips_country": "JA",
-    "lat": 34.15,
-    "lon": 132.183,
-    "cameo_code": "190",
-    "goldstein": -10.0,
-    "avg_tone": 0.27,
+    "avg_tone": -7.81,
     "num_mentions": 2,
     "num_sources": 1,
+    "severity": 80,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004012",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "54anbwnnl46zbbzv5asiorjkqa",
+    "place": "Philadelphia, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 39.9523,
+    "lon": -75.1638,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": 0.35,
+    "num_mentions": 30,
+    "num_sources": 3,
+    "severity": 79,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "k923orlando.com",
+      "reasons": [
+        "External domain (k923orlando.com)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "url": "https://www.k923orlando.com/news/this-city-needs/54ANBWNNL46ZBBZV5ASIORJKQA/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003787",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Houthis report new attack on yemen s ras isa oil port",
+    "place": "Al Hudaydah, Al ?udaydah, Yemen",
+    "fips_country": "YM",
+    "lat": 14.7978,
+    "lon": 42.9545,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -6.03,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 79,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "aa.com.tr",
+      "reasons": [
+        "External domain (aa.com.tr)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://aa.com.tr/en/middle-east/houthis-report-new-attack-on-yemen-s-ras-isa-oil-port/4158608",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004171",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Gunmen kill 13 attack southwestern colombia",
+    "place": "Bogota, Cundinamarca, Colombia",
+    "fips_country": "CO",
+    "lat": 4.6,
+    "lon": -74.0833,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -6.32,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 79,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abcnews.com",
+      "reasons": [
+        "External domain (abcnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004781",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Houthis report new attack on yemen s ras isa oil port",
+    "place": "Red Sea, Djibouti (general), Djibouti",
+    "fips_country": "DJ",
+    "lat": 19.0,
+    "lon": 39.5,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -6.03,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 79,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "aa.com.tr",
+      "reasons": [
+        "External domain (aa.com.tr)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://aa.com.tr/en/middle-east/houthis-report-new-attack-on-yemen-s-ras-isa-oil-port/4158608",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003694",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Deputies viral canadian pilot literally fought the law after south florida crash landing",
+    "place": "Polk County, Florida, United States",
+    "fips_country": "US",
+    "lat": 27.9586,
+    "lon": -81.7081,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.19,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "miaminewtimes.com",
+      "reasons": [
+        "External domain (miaminewtimes.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.miaminewtimes.com/news/deputies-viral-canadian-pilot-literally-fought-the-law-after-south-florida-crash-landing-40604547/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003742",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "assault",
+      "police",
+      "robbery"
+    ],
+    "title": "Amsterdam man accused of robbery assault after victim found bleeding inside apartment edgardo padro mercado amsterdam police patrol division",
+    "place": "Amsterdam, Noord-Holland, Netherlands",
+    "fips_country": "NL",
+    "lat": 52.35,
+    "lon": 4.9167,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -10.7,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbs6albany.com",
+      "reasons": [
+        "External domain (cbs6albany.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://cbs6albany.com/news/local/amsterdam-man-accused-of-robbery-assault-after-victim-found-bleeding-inside-apartment-edgardo-padro-mercado-amsterdam-police-patrol-division-montgomery-county-sheriffs-office-guy-park-avenue-facility-felony-cbs6-wrgb",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003925",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "assault",
+      "police"
+    ],
+    "title": "Police shoot dead 2 attackers in kps bajaur after assault on polio vaccination team",
+    "place": "Shangla, North-West Frontier, Pakistan",
+    "fips_country": "PK",
+    "lat": 34.8873,
+    "lon": 72.6009,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -5.95,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dawn.com",
+      "reasons": [
+        "External domain (dawn.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004304",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "Jacky liang murder suspect 17 year old in court",
+    "place": "Brooklyn, New York, United States",
+    "fips_country": "US",
+    "lat": 42.3442,
+    "lon": -75.1704,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -10.75,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "fox13seattle.com",
+      "reasons": [
+        "External domain (fox13seattle.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.fox13seattle.com/news/jacky-liang-murder-suspect-17-year-old-in-court",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004406",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "assault",
+      "police"
+    ],
+    "title": "Police shoot dead 2 attackers in kps bajaur after assault on polio vaccination team",
+    "place": "Lara Banda, North-West Frontier, Pakistan",
+    "fips_country": "PK",
+    "lat": 35.209,
+    "lon": 71.8802,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.95,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dawn.com",
+      "reasons": [
+        "External domain (dawn.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004408",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "assault",
+      "police"
+    ],
+    "title": "Police shoot dead 2 attackers in kps bajaur after assault on polio vaccination team",
+    "place": "Bajaur, North-West Frontier, Pakistan",
+    "fips_country": "PK",
+    "lat": 34.8333,
+    "lon": 71.9167,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.95,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dawn.com",
+      "reasons": [
+        "External domain (dawn.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004763",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Michael ruiz luigi mangione followed ceo night before assassination prosecutors say",
+    "place": "Utah, United States",
+    "fips_country": "US",
+    "lat": 40.1135,
+    "lon": -111.854,
+    "cameo_code": "186",
+    "goldstein": -10.0,
+    "avg_tone": -10.88,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 78,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wrganews.com",
+      "reasons": [
+        "External domain (wrganews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.wrganews.com/2026/12/14/michael-ruiz-luigi-mangione-followed-ceo-night-before-assassination-prosecutors-say/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003749",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "The 2026 midterms a symposium",
+    "place": "Georgia, United States",
+    "fips_country": "US",
+    "lat": 32.9866,
+    "lon": -83.6487,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -4.84,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 77,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theamericanconservative.com",
+      "reasons": [
+        "External domain (theamericanconservative.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.theamericanconservative.com/the-2026-midterms-a-symposium/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003914",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "crime"
+    ],
+    "title": "Mexicos deepest problem infiltration by organized crime",
+    "place": "Valle De Bravo, M\u00e9co, Mexico",
+    "fips_country": "MX",
+    "lat": 19.1833,
+    "lon": -100.133,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -4.36,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 77,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.elpais.com",
+      "reasons": [
+        "External domain (english.elpais.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.elpais.com/international/2026-12-14/mexicos-deepest-problem-infiltration-by-organized-crime.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003650",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Russian defence ministry confirms holiday ceasefires",
+    "place": "Moscow, Moskva, Russia",
+    "fips_country": "RS",
+    "lat": 55.7522,
+    "lon": 37.6156,
+    "cameo_code": "196",
+    "goldstein": -9.5,
+    "avg_tone": -3.15,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "euronews.com",
+      "reasons": [
+        "External domain (euronews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003752",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Todays top news occupied palestinian territory ukraine democratic republic congo sudan haiti",
+    "place": "Darfur, Gharb Darfur, Sudan",
+    "fips_country": "SU",
+    "lat": 13.5,
+    "lon": 23.5,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -3.81,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "unocha.org",
+      "reasons": [
+        "External domain (unocha.org)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.unocha.org:443/news/todays-top-news-occupied-palestinian-territory-ukraine-democratic-republic-congo-sudan-haiti",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003790",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Todays top news occupied palestinian territory ukraine democratic republic congo sudan haiti",
+    "place": "Nimroz, Nimruz, Afghanistan",
+    "fips_country": "AF",
+    "lat": 31.0,
+    "lon": 62.5,
+    "cameo_code": "195",
+    "goldstein": -10.0,
+    "avg_tone": -3.81,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "unocha.org",
+      "reasons": [
+        "External domain (unocha.org)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.unocha.org:443/news/todays-top-news-occupied-palestinian-territory-ukraine-democratic-republic-congo-sudan-haiti",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003804",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Bondi beach attack 9.",
+    "place": "Sydney, New South Wales, Australia",
+    "fips_country": "AS",
+    "lat": -33.8833,
+    "lon": 151.217,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -3.03,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/bondi-beach-attack-9.7460730",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004465",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Todays top news occupied palestinian territory ukraine democratic republic congo sudan haiti",
+    "place": "Kordofan, Shamal Kurdufan, Sudan",
+    "fips_country": "SU",
+    "lat": 13.0833,
+    "lon": 30.35,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -3.81,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 76,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "unocha.org",
+      "reasons": [
+        "External domain (unocha.org)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.unocha.org:443/news/todays-top-news-occupied-palestinian-territory-ukraine-democratic-republic-congo-sudan-haiti",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003767",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "New york subway attack teen murder charges 9.",
+    "place": "Vancouver, British Columbia, Canada",
+    "fips_country": "CA",
+    "lat": 49.25,
+    "lon": -123.133,
+    "cameo_code": "043",
+    "goldstein": 2.8,
+    "avg_tone": -7.81,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003849",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Prominent attorney who was rescued from",
+    "place": "Reunion",
+    "fips_country": "RE",
+    "lat": -21.1,
+    "lon": 55.6,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -2.86,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "chattanoogan.com",
+      "reasons": [
+        "External domain (chattanoogan.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.chattanoogan.com/2026/12/14/527156/Prominent-Attorney-Who-Was-Rescued-From.aspx",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003913",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "New york subway attack teen murder charges 9.",
+    "place": "Boston, Massachusetts, United States",
+    "fips_country": "US",
+    "lat": 42.3584,
+    "lon": -71.0598,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -7.81,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003931",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "gunman"
+    ],
+    "title": "Gunman with swastika kills one at us mosque before being shot",
+    "place": "Milwaukee, Wisconsin, United States",
+    "fips_country": "US",
+    "lat": 43.0389,
+    "lon": -87.9065,
+    "cameo_code": "130",
+    "goldstein": -4.4,
+    "avg_tone": -7.36,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "mobile.naharnet.com",
+      "reasons": [
+        "External domain (mobile.naharnet.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://mobile.naharnet.com/stories/en/324390-gunman-with-swastika-kills-one-at-us-mosque-before-being-shot",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003979",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "New york subway attack teen murder charges 9.",
+    "place": "New York, United States",
+    "fips_country": "US",
+    "lat": 42.1497,
+    "lon": -74.9384,
+    "cameo_code": "017",
+    "goldstein": 0.0,
+    "avg_tone": -7.81,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004278",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "New york subway attack teen murder charges 9.",
+    "place": "Fort Hamilton, New York, United States",
+    "fips_country": "US",
+    "lat": 40.6187,
+    "lon": -74.0332,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -7.81,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004298",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "New york subway attack teen murder charges 9.",
+    "place": "Brooklyn, New York, United States",
+    "fips_country": "US",
+    "lat": 42.3442,
+    "lon": -75.1704,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -7.81,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 75,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003691",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "police",
+      "shooting"
+    ],
+    "title": "Man hospitalized after shooting lampasas home police say",
+    "place": "Lampasas, Texas, United States",
+    "fips_country": "US",
+    "lat": 31.0638,
+    "lon": -98.1817,
+    "cameo_code": "042",
+    "goldstein": 1.9,
+    "avg_tone": -6.59,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "kwtx.com",
+      "reasons": [
+        "External domain (kwtx.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.kwtx.com/2026/12/14/man-hospitalized-after-shooting-lampasas-home-police-say/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003777",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "Attorney amends proposed juror questionnaire in hawk murder case but this time files it under seal motion says race likely to be issue at tr",
+    "place": "Douglas County Jail, Kansas, United States",
+    "fips_country": "US",
+    "lat": 38.938,
+    "lon": -95.1944,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -6.25,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "www2.ljworld.com",
+      "reasons": [
+        "External domain (www2.ljworld.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www2.ljworld.com/news/public-safety/2026/dec/14/attorney-amends-proposed-juror-questionnaire-in-hawk-murder-case-but-this-time-files-it-under-seal-motion-says-race-likely-to-be-issue-at-trial/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003778",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "Attorney amends proposed juror questionnaire in hawk murder case but this time files it under seal motion says race likely to be issue at tr",
+    "place": "Shawnee, Kansas, United States",
+    "fips_country": "US",
+    "lat": 39.0417,
+    "lon": -94.7202,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -6.25,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "www2.ljworld.com",
+      "reasons": [
+        "External domain (www2.ljworld.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www2.ljworld.com/news/public-safety/2026/dec/14/attorney-amends-proposed-juror-questionnaire-in-hawk-murder-case-but-this-time-files-it-under-seal-motion-says-race-likely-to-be-issue-at-trial/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003990",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "In the winter of 1908 providence opened americas first outdoor school after doctors began questioning whether ordinary classrooms were makin",
+    "place": "Berlin, Berlin, Germany",
+    "fips_country": "GM",
+    "lat": 52.5167,
+    "lon": 13.4,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -1.49,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "timesofindia.indiatimes.com",
+      "reasons": [
+        "External domain (timesofindia.indiatimes.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://timesofindia.indiatimes.com/world/us/in-the-winter-of-1908-providence-opened-americas-first-outdoor-school-after-doctors-began-questioning-whether-ordinary-classrooms-were-making-children-sick/articleshow/136677603.cms",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003991",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "In the winter of 1908 providence opened americas first outdoor school after doctors began questioning whether ordinary classrooms were makin",
+    "place": "Charlottenburg, Berlin, Germany",
+    "fips_country": "GM",
+    "lat": 52.5167,
+    "lon": 13.3,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -1.49,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 74,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "timesofindia.indiatimes.com",
+      "reasons": [
+        "External domain (timesofindia.indiatimes.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://timesofindia.indiatimes.com/world/us/in-the-winter-of-1908-providence-opened-americas-first-outdoor-school-after-doctors-began-questioning-whether-ordinary-classrooms-were-making-children-sick/articleshow/136677603.cms",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003685",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Bell helicopter mechanic hillcrest aircraft company",
+    "place": "Hillcrest, Idaho, United States",
+    "fips_country": "US",
+    "lat": 43.5635,
+    "lon": -116.183,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": 5.89,
+    "num_mentions": 4,
+    "num_sources": 1,
     "severity": 73,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "stripes.com",
+      "domain": "verticalmag.com",
       "reasons": [
-        "External domain (stripes.com)",
+        "External domain (verticalmag.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.stripes.com/branches/navy/2026-12-14/iwakuni-carrier-wing-5-george-washington-23754353.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://verticalmag.com/careers/bell-helicopter-mechanic-hillcrest-aircraft-company/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915854",
+    "id": "gdelt-1338003748",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
     "keywords": [],
-    "title": "Index id news sc africa byo",
-    "place": "Mpenduza, Eastern Cape, South Africa",
-    "fips_country": "SF",
-    "lat": -32.35,
-    "lon": 28.1,
+    "title": "Fire crews respond to electrical fire at oil plant in sparks",
+    "place": "Peru",
+    "fips_country": "PE",
+    "lat": -10.0,
+    "lon": -76.0,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": 0.0,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "2news.com",
+      "reasons": [
+        "External domain (2news.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.2news.com/news/local/fire-crews-respond-to-electrical-fire-at-oil-plant-in-sparks/article_615a42b2-2a97-4910-8c0c-fd6067607ddb.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004047",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "Milwaukee islamic center shooting david alston family",
+    "place": "Egypt",
+    "fips_country": "EG",
+    "lat": 27.0,
+    "lon": 30.0,
+    "cameo_code": "193",
+    "goldstein": -10.0,
+    "avg_tone": -0.16,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "ketv.com",
+      "reasons": [
+        "External domain (ketv.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.ketv.com/article/milwaukee-islamic-center-shooting-david-alston-family/74699199",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004607",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Jake reiner speaks out rob michele deaths",
+    "place": "Brentwood, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.3706,
+    "lon": -79.9748,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -0.72,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 73,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "nbcphiladelphia.com",
+      "reasons": [
+        "External domain (nbcphiladelphia.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.nbcphiladelphia.com/news/national-international/jake-reiner-speaks-out-rob-michele-deaths/4512266/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003737",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Australia weapons arms exports transfers uae sudan civil war",
+    "place": "Darfur, Gharb Darfur, Sudan",
+    "fips_country": "SU",
+    "lat": 13.5,
+    "lon": 23.5,
     "cameo_code": "1821",
     "goldstein": -9.0,
-    "avg_tone": -4.8,
-    "num_mentions": 4,
+    "avg_tone": -4.89,
+    "num_mentions": 8,
     "num_sources": 1,
     "severity": 72,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "bulawayo24.com",
+      "domain": "abc.net.au",
       "reasons": [
-        "External domain (bulawayo24.com)",
+        "External domain (abc.net.au)",
         "Single observed source"
       ]
     },
-    "url": "https://bulawayo24.com/index-id-news-sc-africa-byo-268275.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915186",
+    "id": "gdelt-1338004208",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
     "keywords": [],
-    "title": "Nigerias troubled human rights record",
-    "place": "Onitsha, Anambra, Nigeria",
-    "fips_country": "NI",
-    "lat": 6.1454,
-    "lon": 6.7885,
-    "cameo_code": "181",
+    "title": "Todays top news occupied palestinian territory ukraine democratic republic congo sudan haiti",
+    "place": "Port-Au-Prince, Ouest, Haiti",
+    "fips_country": "HA",
+    "lat": 18.5392,
+    "lon": -72.335,
+    "cameo_code": "1821",
     "goldstein": -9.0,
     "avg_tone": -3.81,
     "num_mentions": 5,
@@ -931,30 +1192,28 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "unocha.org",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (unocha.org)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/nigerias-troubled-human-rights-record/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.unocha.org:443/news/todays-top-news-occupied-palestinian-territory-ukraine-democratic-republic-congo-sudan-haiti",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915072",
+    "id": "gdelt-1338004368",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
-    "keywords": [
-      "shooting"
-    ],
-    "title": "Brown university still grieving one year after mass shooting killed two students",
-    "place": "Rhode Island, United States",
-    "fips_country": "US",
-    "lat": 41.6772,
-    "lon": -71.5101,
-    "cameo_code": "042",
-    "goldstein": 1.9,
-    "avg_tone": -2.01,
+    "keywords": [],
+    "title": "Narco themed productions are evolving from drug lords to films that portray the victims and trauma",
+    "place": "Mexico",
+    "fips_country": "MX",
+    "lat": 23.0,
+    "lon": -102.0,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -2.83,
     "num_mentions": 10,
     "num_sources": 1,
     "severity": 70,
@@ -962,92 +1221,57 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "hanfordsentinel.com",
+      "domain": "english.elpais.com",
       "reasons": [
-        "External domain (hanfordsentinel.com)",
+        "External domain (english.elpais.com)",
         "Single observed source"
       ]
     },
-    "url": "https://hanfordsentinel.com/news/national/brown-university-still-grieving-one-year-after-mass-shooting-killed-two-students/article_d6fa3d48-ac63-5c6d-ad2e-f2f7f01fe47b.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://english.elpais.com/international/2026-12-14/narco-themed-productions-are-evolving-from-drug-lords-to-films-that-portray-the-victims-and-trauma.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915073",
+    "id": "gdelt-1338004625",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
-    "keywords": [
-      "shooting"
-    ],
-    "title": "Brown university still grieving one year after mass shooting killed two students",
-    "place": "Brown University, Rhode Island, United States",
+    "keywords": [],
+    "title": "Photos miami residents demand answers over citys ice partnership",
+    "place": "Miami, Florida, United States",
     "fips_country": "US",
-    "lat": 41.8262,
-    "lon": -71.3976,
-    "cameo_code": "051",
-    "goldstein": 3.4,
-    "avg_tone": -2.01,
-    "num_mentions": 2,
+    "lat": 25.7743,
+    "lon": -80.1937,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -1.64,
+    "num_mentions": 3,
     "num_sources": 1,
-    "severity": 70,
+    "severity": 69,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "hanfordsentinel.com",
+      "domain": "miaminewtimes.com",
       "reasons": [
-        "External domain (hanfordsentinel.com)",
+        "External domain (miaminewtimes.com)",
         "Single observed source"
       ]
     },
-    "url": "https://hanfordsentinel.com/news/national/brown-university-still-grieving-one-year-after-mass-shooting-killed-two-students/article_d6fa3d48-ac63-5c6d-ad2e-f2f7f01fe47b.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.miaminewtimes.com/news/photos-miami-residents-demand-answers-over-citys-ice-partnership-40604520/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915053",
+    "id": "gdelt-1338004053",
     "source_type": "gdelt_v2",
     "category": "violent_assault",
-    "keywords": [
-      "terror"
-    ],
-    "title": "Nsw bondi terror attack one year anniversary tributes torah",
-    "place": "Bondi Beach, New South Wales, Australia",
-    "fips_country": "AS",
-    "lat": -33.8902,
-    "lon": 151.276,
-    "cameo_code": "043",
-    "goldstein": 2.8,
-    "avg_tone": 0.79,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 68,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "abc.net.au",
-      "reasons": [
-        "External domain (abc.net.au)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-tributes-torah/107496470",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915551",
-    "source_type": "gdelt_v2",
-    "category": "violent_assault",
-    "keywords": [
-      "terror"
-    ],
-    "title": "Nsw bondi terror attack one year anniversary tributes torah",
-    "place": "Canberra, Australian Capital Territory, Australia",
-    "fips_country": "AS",
-    "lat": -35.2833,
-    "lon": 149.217,
-    "cameo_code": "042",
-    "goldstein": 1.9,
-    "avg_tone": 0.79,
+    "keywords": [],
+    "title": "10 movies like you can see everything",
+    "place": "Iran",
+    "fips_country": "IR",
+    "lat": 32.0,
+    "lon": 53.0,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -0.33,
     "num_mentions": 6,
     "num_sources": 1,
     "severity": 68,
@@ -1055,28 +1279,464 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "abc.net.au",
+      "domain": "lifehacker.com",
       "reasons": [
-        "External domain (abc.net.au)",
+        "External domain (lifehacker.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-tributes-torah/107496470",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://lifehacker.com/entertainment/10-movies-like-you-can-see-everything",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915366",
+    "id": "gdelt-1338004087",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "10 movies like you can see everything",
+    "place": "France",
+    "fips_country": "FR",
+    "lat": 46.0,
+    "lon": 2.0,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -0.33,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "lifehacker.com",
+      "reasons": [
+        "External domain (lifehacker.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://lifehacker.com/entertainment/10-movies-like-you-can-see-everything",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004167",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [],
+    "title": "Presidential fitness test returns to hawai%ca%bbi after 2025 executive order from president donald j trump",
+    "place": "United States",
+    "fips_country": "US",
+    "lat": 39.8282,
+    "lon": -98.5795,
+    "cameo_code": "186",
+    "goldstein": -10.0,
+    "avg_tone": 4.27,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "bigislandnow.com",
+      "reasons": [
+        "External domain (bigislandnow.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://bigislandnow.com/2026/12/14/presidential-fitness-test-returns-to-hawai%CA%BBi-after-2025-executive-order-from-president-donald-j-trump/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004527",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "homicide"
+    ],
+    "title": "5000 reward offered in 2010 chester co cold case homicide",
+    "place": "Pennsylvania State Police, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.4723,
+    "lon": -78.7484,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": 2.92,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "nbcphiladelphia.com",
+      "reasons": [
+        "External domain (nbcphiladelphia.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.nbcphiladelphia.com/news/local/5000-reward-offered-in-2010-chester-co-cold-case-homicide/4512278/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004602",
+    "source_type": "gdelt_v2",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "Milwaukee islamic center shooting david alston family",
+    "place": "Illinois, United States",
+    "fips_country": "US",
+    "lat": 40.3363,
+    "lon": -89.0022,
+    "cameo_code": "138",
+    "goldstein": -7.0,
+    "avg_tone": -0.16,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "ketv.com",
+      "reasons": [
+        "External domain (ketv.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.ketv.com/article/milwaukee-islamic-center-shooting-david-alston-family/74699199",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003746",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
-    "keywords": [],
-    "title": "Oman approves amendments to criminal procedures law introducing alternative penalties",
-    "place": "Oman",
-    "fips_country": "MU",
-    "lat": 21.0,
-    "lon": 57.0,
+    "keywords": [
+      "clash"
+    ],
+    "title": "Four killed as vehicle runs over people during clash in gujrat",
+    "place": "Gujrat, Punjab, Pakistan",
+    "fips_country": "PK",
+    "lat": 32.043,
+    "lon": 72.8767,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -9.94,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 64,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "arynews.tv",
+      "reasons": [
+        "External domain (arynews.tv)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://arynews.tv/four-killed-as-vehicle-runs-over-people-during-clash-in-gujrat",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003933",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "clash"
+    ],
+    "title": "Four killed as vehicle runs over people during clash in gujrat",
+    "place": "Peshawar, North-West Frontier, Pakistan",
+    "fips_country": "PK",
+    "lat": 34.0078,
+    "lon": 71.5733,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -9.94,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 64,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "arynews.tv",
+      "reasons": [
+        "External domain (arynews.tv)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://arynews.tv/four-killed-as-vehicle-runs-over-people-during-clash-in-gujrat",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003789",
+    "source_type": "gdelt_v2",
+    "category": "robbery_theft",
+    "keywords": [
+      "robbery"
+    ],
+    "title": "Woman faces robbery dwi charges after stolen suv chase sioux falls",
+    "place": "South Dakota, United States",
+    "fips_country": "US",
+    "lat": 44.2853,
+    "lon": -99.4632,
     "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": -10.59,
+    "avg_tone": -9.2,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 63,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dakotanewsnow.com",
+      "reasons": [
+        "External domain (dakotanewsnow.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dakotanewsnow.com/2026/12/14/woman-faces-robbery-dwi-charges-after-stolen-suv-chase-sioux-falls/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003774",
+    "source_type": "gdelt_v2",
+    "category": "robbery_theft",
+    "keywords": [
+      "arrested",
+      "theft"
+    ],
+    "title": "Berks county man is arrested for lowe s theft scheme another local man faces charges",
+    "place": "Berks County Prison, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.3851,
+    "lon": -76.0205,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -8.14,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 62,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wfmz.com",
+      "reasons": [
+        "External domain (wfmz.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.wfmz.com/news/area/berks/reading-area/berks-county-man-is-arrested-for-lowe-s-theft-scheme-another-local-man-faces-charges/article_bb9432f7-61f7-47f5-bd19-2e110797a91a.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003775",
+    "source_type": "gdelt_v2",
+    "category": "robbery_theft",
+    "keywords": [
+      "arrested",
+      "theft"
+    ],
+    "title": "Berks county man is arrested for lowe s theft scheme another local man faces charges",
+    "place": "Berks County, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.6254,
+    "lon": -75.8749,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -8.14,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 62,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wfmz.com",
+      "reasons": [
+        "External domain (wfmz.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.wfmz.com/news/area/berks/reading-area/berks-county-man-is-arrested-for-lowe-s-theft-scheme-another-local-man-faces-charges/article_bb9432f7-61f7-47f5-bd19-2e110797a91a.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003776",
+    "source_type": "gdelt_v2",
+    "category": "robbery_theft",
+    "keywords": [
+      "arrested",
+      "theft"
+    ],
+    "title": "Berks county man is arrested for lowe s theft scheme another local man faces charges",
+    "place": "Dominican Republic",
+    "fips_country": "DR",
+    "lat": 19.0,
+    "lon": -70.6667,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -8.14,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 62,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wfmz.com",
+      "reasons": [
+        "External domain (wfmz.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.wfmz.com/news/area/berks/reading-area/berks-county-man-is-arrested-for-lowe-s-theft-scheme-another-local-man-faces-charges/article_bb9432f7-61f7-47f5-bd19-2e110797a91a.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003900",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "smuggling"
+    ],
+    "title": "Man sentenced to prison for smuggling pregnant woman who drowned jhader augusto uribe tobar colombia united states mexican citizen av f grea",
+    "place": "Colombia",
+    "fips_country": "CO",
+    "lat": 4.0,
+    "lon": -72.0,
+    "cameo_code": "192",
+    "goldstein": -9.5,
+    "avg_tone": -7.77,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 62,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbs6albany.com",
+      "reasons": [
+        "External domain (cbs6albany.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://cbs6albany.com/news/local/man-sentenced-to-prison-for-smuggling-pregnant-woman-who-drowned-jhader-augusto-uribe-tobar-colombia-united-states-mexican-citizen-av-f-great-chazy-river-mcdonald-champlain-google-earth-perry-mills-road-cbs6-wrgb",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003901",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "smuggling"
+    ],
+    "title": "Man sentenced to prison for smuggling pregnant woman who drowned jhader augusto uribe tobar colombia united states mexican citizen av f grea",
+    "place": "United States",
+    "fips_country": "US",
+    "lat": 39.8282,
+    "lon": -98.5795,
+    "cameo_code": "192",
+    "goldstein": -9.5,
+    "avg_tone": -7.77,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 62,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbs6albany.com",
+      "reasons": [
+        "External domain (cbs6albany.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://cbs6albany.com/news/local/man-sentenced-to-prison-for-smuggling-pregnant-woman-who-drowned-jhader-augusto-uribe-tobar-colombia-united-states-mexican-citizen-av-f-great-chazy-river-mcdonald-champlain-google-earth-perry-mills-road-cbs6-wrgb",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003949",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "charged"
+    ],
+    "title": "18 year old charged with child rape waives preliminary hearing in expectation of plea agreement",
+    "place": "Douglas County, Kansas, United States",
+    "fips_country": "US",
+    "lat": 38.8667,
+    "lon": -95.2336,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -10.49,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 60,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "www2.ljworld.com",
+      "reasons": [
+        "External domain (www2.ljworld.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www2.ljworld.com/news/public-safety/2026/dec/14/18-year-old-charged-with-child-rape-waives-preliminary-hearing-in-expectation-of-plea-agreement/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004604",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "charged"
+    ],
+    "title": "18 year old charged with child rape waives preliminary hearing in expectation of plea agreement",
+    "place": "Kansas, United States",
+    "fips_country": "US",
+    "lat": 38.5111,
+    "lon": -96.8005,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -10.49,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 60,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "www2.ljworld.com",
+      "reasons": [
+        "External domain (www2.ljworld.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www2.ljworld.com/news/public-safety/2026/dec/14/18-year-old-charged-with-child-rape-waives-preliminary-hearing-in-expectation-of-plea-agreement/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004773",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested",
+      "police"
+    ],
+    "title": "York man arrested stealing former police cruiser new hampshire officials say",
+    "place": "Massachusetts, United States",
+    "fips_country": "US",
+    "lat": 42.2373,
+    "lon": -71.5314,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -11.93,
     "num_mentions": 10,
     "num_sources": 1,
     "severity": 60,
@@ -1084,208 +1744,700 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "timesofoman.com",
+      "domain": "wabi.tv",
       "reasons": [
-        "External domain (timesofoman.com)",
+        "External domain (wabi.tv)",
         "Single observed source"
       ]
     },
-    "url": "https://timesofoman.com/article/180336-oman-approves-amendments-to-criminal-procedures-law-introducing-alternative-penalties",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.wabi.tv:443/2026/12/14/york-man-arrested-stealing-former-police-cruiser-new-hampshire-officials-say/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915385",
+    "id": "gdelt-1338003902",
     "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Former polk county deputy pleads not guilty in evidence falsification case",
-    "place": "Dallas County, Iowa, United States",
-    "fips_country": "US",
-    "lat": 41.6833,
-    "lon": -94.0502,
-    "cameo_code": "173",
-    "goldstein": -5.0,
-    "avg_tone": -14.65,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 60,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "kcci.com",
-      "reasons": [
-        "External domain (kcci.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.kcci.com/article/former-polk-county-deputy-pleads-not-guilty-in-evidence-falsification-case/74689796",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915386",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Former polk county deputy pleads not guilty in evidence falsification case",
-    "place": "Polk County, Iowa, United States",
-    "fips_country": "US",
-    "lat": 41.6833,
-    "lon": -93.5835,
-    "cameo_code": "173",
-    "goldstein": -5.0,
-    "avg_tone": -14.65,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 60,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "kcci.com",
-      "reasons": [
-        "External domain (kcci.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.kcci.com/article/former-polk-county-deputy-pleads-not-guilty-in-evidence-falsification-case/74689796",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915730",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
+    "category": "robbery_theft",
     "keywords": [
-      "arrested"
+      "carjacking",
+      "charged"
     ],
-    "title": "Right wing protesters try to block ayalon highway 16 arrested",
-    "place": "Israel",
-    "fips_country": "IS",
-    "lat": 31.5,
-    "lon": 34.75,
-    "cameo_code": "080",
-    "goldstein": 5.0,
-    "avg_tone": -9.04,
-    "num_mentions": 5,
+    "title": "Article e9ff898c 2089 4136 8a5e 58f92fcd91c8",
+    "place": "New Jersey, United States",
+    "fips_country": "US",
+    "lat": 40.314,
+    "lon": -74.5089,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -5.81,
+    "num_mentions": 10,
     "num_sources": 1,
     "severity": 59,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "clevelandjewishnews.com",
+      "domain": "wfmz.com",
       "reasons": [
-        "External domain (clevelandjewishnews.com)",
+        "External domain (wfmz.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.clevelandjewishnews.com/jns/right-wing-protesters-try-to-block-ayalon-highway-16-arrested/article_61f092f6-a6f2-5cb4-bb0f-0f6b7f7a2f4a.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.wfmz.com/news/area/lehighvalley/northampton-county/slate-belt/person-charged-after-carjacking-in-roseto/article_e9ff898c-2089-4136-8a5e-58f92fcd91c8.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915363",
+    "id": "gdelt-1338004310",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Teenager critically injured stolen car kununurra",
-    "place": "Kununurra, Western Australia, Australia",
-    "fips_country": "AS",
-    "lat": -15.7781,
-    "lon": 128.744,
+    "title": "Massachusetts irs agent convicted of cheating on her own taxes after years auditing everyone else",
+    "place": "Massachusetts, United States",
+    "fips_country": "US",
+    "lat": 42.2373,
+    "lon": -71.5314,
     "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": -7.22,
+    "avg_tone": -9.66,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "investmentwatchblog.com",
+      "reasons": [
+        "External domain (investmentwatchblog.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.investmentwatchblog.com/massachusetts-irs-agent-convicted-of-cheating-on-her-own-taxes-after-years-auditing-everyone-else/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004605",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Southcentral",
+    "place": "Ascension Parish, Louisiana, United States",
+    "fips_country": "US",
+    "lat": 30.2169,
+    "lon": -90.9001,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -9.4,
     "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "insurancejournal.com",
+      "reasons": [
+        "External domain (insurancejournal.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/14/895750.htm",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003663",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Murderer escapes prison daughters clothes police hunt partner belgium",
+    "place": "Brussels, Bruxelles-Capitale, Belgium",
+    "fips_country": "BE",
+    "lat": 50.8333,
+    "lon": 4.3333,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -8.43,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 58,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbsnews.com",
+      "reasons": [
+        "External domain (cbsnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbsnews.com/news/murderer-escapes-prison-daughters-clothes-police-hunt-partner-belgium/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003710",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Man sentenced to five years for stealing honda crown and sensor",
+    "place": "Kumasi, Ashanti, Ghana",
+    "fips_country": "GH",
+    "lat": 6.6833,
+    "lon": -1.6167,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -8.64,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 58,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "graphic.com.gh",
+      "reasons": [
+        "External domain (graphic.com.gh)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-five-years-for-stealing-honda-crown-and-sensor.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003780",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested",
+      "police"
+    ],
+    "title": "South dakota man arrested after firing gun near woman during argument police say",
+    "place": "Sioux Falls, South Dakota, United States",
+    "fips_country": "US",
+    "lat": 43.55,
+    "lon": -96.7003,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -8.74,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 58,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dakotanewsnow.com",
+      "reasons": [
+        "External domain (dakotanewsnow.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dakotanewsnow.com/2026/12/14/south-dakota-man-arrested-after-firing-gun-near-woman-during-argument-police-say/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004449",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyber attack"
+    ],
+    "title": "Russian cyber attack took uk power plant offline",
+    "place": "United Kingdom",
+    "fips_country": "UK",
+    "lat": 54.0,
+    "lon": -4.0,
+    "cameo_code": "190",
+    "goldstein": -10.0,
+    "avg_tone": -5.69,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 58,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailymail.com",
+      "reasons": [
+        "External domain (dailymail.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003741",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Paris court convicts omar sy of insulting sncf train controller fines him 1000",
+    "place": "Paris, France (general), France",
+    "fips_country": "FR",
+    "lat": 48.8667,
+    "lon": 2.3333,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -7.46,
+    "num_mentions": 10,
     "num_sources": 1,
     "severity": 57,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "abc.net.au",
+      "domain": "euronews.com",
       "reasons": [
-        "External domain (abc.net.au)",
+        "External domain (euronews.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.abc.net.au/news/2026-12-14/teenager-critically-injured-stolen-car-kununurra/107498230",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.euronews.com/2026/12/14/paris-court-convicts-omar-sy-of-insulting-sncf-train-controller-fines-him-1000",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915364",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Teenager critically injured stolen car kununurra",
-    "place": "Perth, Western Australia, Australia",
-    "fips_country": "AS",
-    "lat": -31.9333,
-    "lon": 115.833,
-    "cameo_code": "173",
-    "goldstein": -5.0,
-    "avg_tone": -7.22,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 57,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "abc.net.au",
-      "reasons": [
-        "External domain (abc.net.au)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.abc.net.au/news/2026-12-14/teenager-critically-injured-stolen-car-kununurra/107498230",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915925",
+    "id": "gdelt-1338003908",
     "source_type": "gdelt_v2",
     "category": "robbery_theft",
     "keywords": [
-      "snatching"
+      "burglary"
     ],
-    "title": "Inec warns youths against ballot box snatching",
-    "place": "Federal Capital Territory, Abuja Federal Capital Territory, Nigeria",
-    "fips_country": "NI",
-    "lat": 8.8333,
-    "lon": 7.1667,
-    "cameo_code": "010",
-    "goldstein": 0.0,
-    "avg_tone": -3.52,
-    "num_mentions": 1,
+    "title": "Lynnewood hall burglary cheltenham montgomery county",
+    "place": "Montgomery County Correctional Facility, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.1579,
+    "lon": -75.422,
+    "cameo_code": "090",
+    "goldstein": -2.0,
+    "avg_tone": -3.65,
+    "num_mentions": 10,
     "num_sources": 1,
     "severity": 57,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "nbcphiladelphia.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (nbcphiladelphia.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/inec-warns-youths-against-ballot-box-snatching/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.nbcphiladelphia.com/news/local/lynnewood-hall-burglary-cheltenham-montgomery-county/4512364/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915042",
+    "id": "gdelt-1338003943",
+    "source_type": "gdelt_v2",
+    "category": "robbery_theft",
+    "keywords": [
+      "burglary"
+    ],
+    "title": "Lynnewood hall burglary cheltenham montgomery county",
+    "place": "Montgomery County, Pennsylvania, United States",
+    "fips_country": "US",
+    "lat": 40.3754,
+    "lon": -75.4999,
+    "cameo_code": "171",
+    "goldstein": -9.2,
+    "avg_tone": -3.65,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 57,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "nbcphiladelphia.com",
+      "reasons": [
+        "External domain (nbcphiladelphia.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.nbcphiladelphia.com/news/local/lynnewood-hall-burglary-cheltenham-montgomery-county/4512364/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004405",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Nccia clears pml n mpa saqib chadhar his wife of harassment allegations against actor momina iqbal",
+    "place": "Lahore, Punjab, Pakistan",
+    "fips_country": "PK",
+    "lat": 31.5497,
+    "lon": 74.3436,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -7.34,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 57,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dawn.com",
+      "reasons": [
+        "External domain (dawn.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dawn.com/news/2051216/nccia-clears-pml-n-mpa-saqib-chadhar-his-wife-of-harassment-allegations-against-actor-momina-iqbal",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004436",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Event report on en.interfax.com.ua",
+    "place": "Vovchansk, Kharkivs'ka Oblast', Ukraine",
+    "fips_country": "UP",
+    "lat": 50.2908,
+    "lon": 36.9411,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -7.69,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 57,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.interfax.com.ua",
+      "reasons": [
+        "External domain (en.interfax.com.ua)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://en.interfax.com.ua/news/general/1252101.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003762",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "charged"
+    ],
+    "title": "17 old suspect charged jacky",
+    "place": "Fort Hamilton, New York, United States",
+    "fips_country": "US",
+    "lat": 40.6187,
+    "lon": -74.0332,
+    "cameo_code": "036",
+    "goldstein": 4.0,
+    "avg_tone": -6.9,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "aol.com",
+      "reasons": [
+        "External domain (aol.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.aol.com/articles/17-old-suspect-charged-jacky-162356000.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003782",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested"
+    ],
+    "title": "Canadian pilot havana flight arrested florida 9.",
+    "place": "Polk County, Florida, United States",
+    "fips_country": "US",
+    "lat": 27.9586,
+    "lon": -81.7081,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -6.38,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-flight-arrested-florida-9.7460788",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003904",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud",
+      "identity theft",
+      "theft"
+    ],
+    "title": "Uk to evaluate identity repair solution in fight against rising identity theft and fraud",
+    "place": "United Kingdom",
+    "fips_country": "UK",
+    "lat": 54.0,
+    "lon": -4.0,
+    "cameo_code": "060",
+    "goldstein": 6.0,
+    "avg_tone": -8.24,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "biometricupdate.com",
+      "reasons": [
+        "External domain (biometricupdate.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.biometricupdate.com/202612/uk-to-evaluate-identity-repair-solution-in-fight-against-rising-identity-theft-and-fraud",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003937",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Syria says captured isis leader close former chief baghdadi",
+    "place": "Iraq",
+    "fips_country": "IZ",
+    "lat": 33.0,
+    "lon": 44.0,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -6.02,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.aawsat.com",
+      "reasons": [
+        "External domain (english.aawsat.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.aawsat.com/arab-world/5352669-syria-says-captured-isis-leader-close-former-chief-baghdadi",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003938",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Syria says captured isis leader close former chief baghdadi",
+    "place": "Raqqa, Ar Raqqah, Syria",
+    "fips_country": "SY",
+    "lat": 35.95,
+    "lon": 39.0167,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -6.02,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.aawsat.com",
+      "reasons": [
+        "External domain (english.aawsat.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.aawsat.com/arab-world/5352669-syria-says-captured-isis-leader-close-former-chief-baghdadi",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004154",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [
       "crime"
     ],
-    "title": "When journalism becomes a crime in nigeria",
-    "place": "Kuje, Abuja Federal Capital Territory, Nigeria",
-    "fips_country": "NI",
-    "lat": 8.8964,
-    "lon": 7.2431,
-    "cameo_code": "016",
+    "title": "Nancy guthrie case ex fbi agent weighs in on whether crime scene was staged",
+    "place": "Pima County, Arizona, United States",
+    "fips_country": "US",
+    "lat": 32.0004,
+    "lon": -112.003,
+    "cameo_code": "020",
+    "goldstein": 3.0,
+    "avg_tone": -6.32,
+    "num_mentions": 6,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "thenews.com.pk",
+      "reasons": [
+        "External domain (thenews.com.pk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.thenews.com.pk/latest/1427695-nancy-guthrie-case-ex-fbi-agent-weighs-in-on-whether-crime-scene-was-staged",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004161",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud",
+      "identity theft",
+      "theft"
+    ],
+    "title": "Uk to evaluate identity repair solution in fight against rising identity theft and fraud",
+    "place": "Australia",
+    "fips_country": "AS",
+    "lat": -25.0,
+    "lon": 135.0,
+    "cameo_code": "090",
     "goldstein": -2.0,
-    "avg_tone": -5.93,
+    "avg_tone": -8.24,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "biometricupdate.com",
+      "reasons": [
+        "External domain (biometricupdate.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.biometricupdate.com/202612/uk-to-evaluate-identity-repair-solution-in-fight-against-rising-identity-theft-and-fraud",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004198",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "charged"
+    ],
+    "title": "17 old suspect charged jacky",
+    "place": "New York, United States",
+    "fips_country": "US",
+    "lat": 42.1497,
+    "lon": -74.9384,
+    "cameo_code": "051",
+    "goldstein": 3.4,
+    "avg_tone": -6.9,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "aol.com",
+      "reasons": [
+        "External domain (aol.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.aol.com/articles/17-old-suspect-charged-jacky-162356000.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004628",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested"
+    ],
+    "title": "Canadian pilot havana flight arrested florida 9.",
+    "place": "Havana, Ciudad de La Habana, Cuba",
+    "fips_country": "CU",
+    "lat": 23.1319,
+    "lon": -82.3642,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -6.38,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-flight-arrested-florida-9.7460788",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004629",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested"
+    ],
+    "title": "Canadian pilot havana flight arrested florida 9.",
+    "place": "Canada",
+    "fips_country": "CA",
+    "lat": 60.0,
+    "lon": -96.0,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -6.38,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "cbc.ca",
+      "reasons": [
+        "External domain (cbc.ca)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-flight-arrested-florida-9.7460788",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003781",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Local news headlines",
+    "place": "Jamestown, New York, United States",
+    "fips_country": "US",
+    "lat": 42.097,
+    "lon": -79.2353,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -5.16,
     "num_mentions": 4,
     "num_sources": 1,
     "severity": 55,
@@ -1293,123 +2445,123 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "se933.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (se933.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/when-journalism-becomes-a-crime-in-nigeria/",
-    "published_utc": "2026-12-07T00:00:00Z"
+    "url": "https://se933.com/news-and-closings/local-news-headlines/970938",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915103",
+    "id": "gdelt-1338003924",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
-    "keywords": [
-      "crime"
-    ],
-    "title": "When journalism becomes a crime in nigeria",
-    "place": "Osun State, Osun, Nigeria",
-    "fips_country": "NI",
-    "lat": 7.5,
-    "lon": 4.5,
-    "cameo_code": "036",
-    "goldstein": 4.0,
-    "avg_tone": -5.93,
-    "num_mentions": 1,
+    "keywords": [],
+    "title": "Local news headlines",
+    "place": "New York, United States",
+    "fips_country": "US",
+    "lat": 42.1497,
+    "lon": -74.9384,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -5.16,
+    "num_mentions": 6,
     "num_sources": 1,
     "severity": 55,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "se933.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (se933.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/when-journalism-becomes-a-crime-in-nigeria/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://se933.com/news-and-closings/local-news-headlines/970938",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915684",
+    "id": "gdelt-1338004102",
     "source_type": "gdelt_v2",
-    "category": "bribery_extortion",
+    "category": "fraud_cyber",
     "keywords": [
-      "corruption"
+      "cyberattack"
     ],
-    "title": "2027 general elections preventing electoral civil and judicial corruption in nigeria",
-    "place": "Bayero, Nigeria (general), Nigeria",
-    "fips_country": "NI",
-    "lat": 8.4333,
-    "lon": 4.8667,
+    "title": "News french treasury cyberattack microsoft flaw",
+    "place": "France",
+    "fips_country": "FR",
+    "lat": 46.0,
+    "lon": 2.0,
     "cameo_code": "020",
     "goldstein": 3.0,
-    "avg_tone": -3.03,
-    "num_mentions": 10,
+    "avg_tone": -7.42,
+    "num_mentions": 3,
     "num_sources": 1,
     "severity": 55,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "esecurityplanet.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (esecurityplanet.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/2027-general-elections-preventing-electoral-civil-and-judicial-corruption-in-nigeria/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.esecurityplanet.com/cybersecurity-threats/news-french-treasury-cyberattack-microsoft-flaw/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915802",
+    "id": "gdelt-1338004288",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested",
+      "crime",
+      "police"
+    ],
+    "title": "Police wrong way driver arrested over a year after fatal crash on pa turnpike copy",
+    "place": "Washington, District of Columbia, United States",
+    "fips_country": "US",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -5.42,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 55,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "wfmz.com",
+      "reasons": [
+        "External domain (wfmz.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.wfmz.com/news/crime/police-wrong-way-driver-arrested-over-a-year-after-fatal-crash-on-pa-turnpike-copy/article_a7dd5ade-eb8d-4ef9-84d4-dc16f3f03546.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003678",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [
       "crime"
     ],
-    "title": "When journalism becomes a crime in nigeria",
-    "place": "Ilesa, Osun, Nigeria",
-    "fips_country": "NI",
-    "lat": 7.6167,
-    "lon": 4.7333,
-    "cameo_code": "036",
-    "goldstein": 4.0,
-    "avg_tone": -5.93,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 55,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "dailytrust.com",
-      "reasons": [
-        "External domain (dailytrust.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://dailytrust.com/when-journalism-becomes-a-crime-in-nigeria/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915397",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [
-      "arrested"
-    ],
-    "title": "Canadian pilot leaflets cuba arrested south florida dec 13 26",
-    "place": "Florida Keys, Florida, United States",
-    "fips_country": "US",
-    "lat": 24.6671,
-    "lon": -81.5831,
-    "cameo_code": "060",
-    "goldstein": 6.0,
-    "avg_tone": -4.26,
+    "title": "Mexicos deepest problem infiltration by organized crime",
+    "place": "Sinaloa, Tabasco, Mexico",
+    "fips_country": "MX",
+    "lat": 18.4917,
+    "lon": -93.75,
+    "cameo_code": "040",
+    "goldstein": 1.0,
+    "avg_tone": -4.36,
     "num_mentions": 3,
     "num_sources": 1,
     "severity": 54,
@@ -1417,293 +2569,725 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "cbsnews.com",
+      "domain": "english.elpais.com",
       "reasons": [
-        "External domain (cbsnews.com)",
+        "External domain (english.elpais.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://english.elpais.com/international/2026-12-14/mexicos-deepest-problem-infiltration-by-organized-crime.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915398",
+    "id": "gdelt-1338003731",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [
-      "arrested"
+      "crime"
     ],
-    "title": "Canadian pilot leaflets cuba arrested south florida dec 13 26",
-    "place": "Polk County, Florida, United States",
+    "title": "Mexicos deepest problem infiltration by organized crime",
+    "place": "Washington, District of Columbia, United States",
     "fips_country": "US",
-    "lat": 27.9586,
-    "lon": -81.7081,
-    "cameo_code": "060",
-    "goldstein": 6.0,
-    "avg_tone": -4.26,
-    "num_mentions": 1,
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -4.36,
+    "num_mentions": 2,
     "num_sources": 1,
     "severity": 54,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "cbsnews.com",
+      "domain": "english.elpais.com",
       "reasons": [
-        "External domain (cbsnews.com)",
+        "External domain (english.elpais.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://english.elpais.com/international/2026-12-14/mexicos-deepest-problem-infiltration-by-organized-crime.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337916116",
+    "id": "gdelt-1338004303",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [
-      "arrested"
+      "police"
     ],
-    "title": "Canadian pilot leaflets cuba arrested south florida dec 13 26",
-    "place": "Everglades National Park, Florida, United States",
+    "title": "Oklahoma police chief officers resign elderly woman taser pepper sprayed",
+    "place": "Philadelphia, Pennsylvania, United States",
     "fips_country": "US",
-    "lat": 25.3129,
-    "lon": -80.9373,
+    "lat": 39.9523,
+    "lon": -75.1638,
     "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": -4.26,
-    "num_mentions": 10,
+    "avg_tone": -4.29,
+    "num_mentions": 2,
     "num_sources": 1,
     "severity": 54,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "cbsnews.com",
+      "domain": "nbcphiladelphia.com",
       "reasons": [
-        "External domain (cbsnews.com)",
+        "External domain (nbcphiladelphia.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.nbcphiladelphia.com/news/national-international/oklahoma-police-chief-officers-resign-elderly-woman-taser-pepper-sprayed/4512298/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915501",
+    "id": "gdelt-1338004325",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Group mps urge mahmood review",
-    "place": "Sussex, East Sussex, United Kingdom",
-    "fips_country": "UK",
-    "lat": 50.9167,
-    "lon": -0.0833,
-    "cameo_code": "172",
-    "goldstein": -5.0,
-    "avg_tone": 0.85,
-    "num_mentions": 6,
+    "title": "Weed smokers have finally found their scientific witnesses",
+    "place": "Jamaica",
+    "fips_country": "JM",
+    "lat": 18.25,
+    "lon": -77.5,
+    "cameo_code": "171",
+    "goldstein": -9.2,
+    "avg_tone": 1.09,
+    "num_mentions": 4,
     "num_sources": 2,
     "severity": 53,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 45,
       "source_count": 2,
-      "domain": "aol.co.uk",
+      "domain": "ghanamma.com",
       "reasons": [
-        "External domain (aol.co.uk)",
+        "External domain (ghanamma.com)",
         "Corroborated across 2 sources"
       ]
     },
-    "url": "https://www.aol.co.uk/articles/group-mps-urge-mahmood-review-083241000.html",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.ghanamma.com/2026/12/14/weed-smokers-have-finally-found-their-scientific-witnesses/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915502",
+    "id": "gdelt-1338003712",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Entire oklahoma police force resigns after investigation pepper",
+    "place": "Choctaw, Oklahoma, United States",
+    "fips_country": "US",
+    "lat": 35.4976,
+    "lon": -97.2689,
+    "cameo_code": "030",
+    "goldstein": 4.0,
+    "avg_tone": -3.97,
+    "num_mentions": 7,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abcnews.com",
+      "reasons": [
+        "External domain (abcnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003907",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Entire oklahoma police force resigns after investigation pepper",
+    "place": "New York, United States",
+    "fips_country": "US",
+    "lat": 42.1497,
+    "lon": -74.9384,
+    "cameo_code": "090",
+    "goldstein": -2.0,
+    "avg_tone": -3.97,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abcnews.com",
+      "reasons": [
+        "External domain (abcnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003969",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Group mps urge mahmood review",
+    "title": "The g 20 summit a security challenge from mar a lago to trumps hotel in doral",
+    "place": "Cuba",
+    "fips_country": "CU",
+    "lat": 22.0,
+    "lon": -79.5,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -3.79,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.elpais.com",
+      "reasons": [
+        "External domain (english.elpais.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.elpais.com/usa/2026-12-14/the-g-20-summit-a-security-challenge-from-mar-a-lago-to-trumps-hotel-in-doral.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003972",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "The g 20 summit a security challenge from mar a lago to trumps hotel in doral",
+    "place": "Venezuela",
+    "fips_country": "VE",
+    "lat": 8.0,
+    "lon": -66.0,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -3.79,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.elpais.com",
+      "reasons": [
+        "External domain (english.elpais.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.elpais.com/usa/2026-12-14/the-g-20-summit-a-security-challenge-from-mar-a-lago-to-trumps-hotel-in-doral.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004105",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyber attack"
+    ],
+    "title": "Russian cyber attack took uk power plant offline",
+    "place": "France",
+    "fips_country": "FR",
+    "lat": 46.0,
+    "lon": 2.0,
+    "cameo_code": "042",
+    "goldstein": 1.9,
+    "avg_tone": -5.69,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailymail.com",
+      "reasons": [
+        "External domain (dailymail.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004116",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyber attack"
+    ],
+    "title": "Russian cyber attack took uk power plant offline",
+    "place": "Kremlin, Moskva, Russia",
+    "fips_country": "RS",
+    "lat": 55.7522,
+    "lon": 37.6156,
+    "cameo_code": "130",
+    "goldstein": -4.4,
+    "avg_tone": -5.69,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailymail.com",
+      "reasons": [
+        "External domain (dailymail.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004478",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyber attack"
+    ],
+    "title": "Russian cyber attack took uk power plant offline",
+    "place": "Tehran, Tehran, Iran",
+    "fips_country": "IR",
+    "lat": 35.75,
+    "lon": 51.5148,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -5.69,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailymail.com",
+      "reasons": [
+        "External domain (dailymail.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004537",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Entire oklahoma police force resigns after investigation pepper",
+    "place": "Leflore County, Oklahoma, United States",
+    "fips_country": "US",
+    "lat": 34.9001,
+    "lon": -94.7336,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -3.97,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abcnews.com",
+      "reasons": [
+        "External domain (abcnews.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004603",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Groups seek restraining order to prevent corridor h construction starting today",
+    "place": "Wardensville, West Virginia, United States",
+    "fips_country": "US",
+    "lat": 39.0751,
+    "lon": -78.5978,
+    "cameo_code": "172",
+    "goldstein": -5.0,
+    "avg_tone": -3.57,
+    "num_mentions": 3,
+    "num_sources": 1,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theintermountain.com",
+      "reasons": [
+        "External domain (theintermountain.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.theintermountain.com/news/local-news/2026/12/groups-seek-restraining-order-to-prevent-corridor-h-construction-starting-today/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003846",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "California will make employers say when ai costs workers their jobs 2",
     "place": "California, United States",
     "fips_country": "US",
     "lat": 36.17,
     "lon": -119.746,
     "cameo_code": "172",
     "goldstein": -5.0,
-    "avg_tone": 0.85,
-    "num_mentions": 2,
-    "num_sources": 2,
-    "severity": 53,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 45,
-      "source_count": 2,
-      "domain": "aol.co.uk",
-      "reasons": [
-        "External domain (aol.co.uk)",
-        "Corroborated across 2 sources"
-      ]
-    },
-    "url": "https://www.aol.co.uk/articles/group-mps-urge-mahmood-review-083241000.html",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915159",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Letter from the finger lakes",
-    "place": "Crestwood, New York, United States",
-    "fips_country": "US",
-    "lat": 40.9601,
-    "lon": -73.8243,
-    "cameo_code": "173",
-    "goldstein": -5.0,
-    "avg_tone": -3.81,
-    "num_mentions": 10,
-    "num_sources": 1,
-    "severity": 53,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wineandspiritsmagazine.com",
-      "reasons": [
-        "External domain (wineandspiritsmagazine.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wineandspiritsmagazine.com/news/wine-news/letter-from-the-finger-lakes",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915566",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Murky road to 2027 how nigerias democracy faces its greatest test i",
-    "place": "Cameroon",
-    "fips_country": "CM",
-    "lat": 6.0,
-    "lon": 12.0,
-    "cameo_code": "1724",
-    "goldstein": -5.0,
-    "avg_tone": -3.63,
+    "avg_tone": -2.19,
     "num_mentions": 5,
     "num_sources": 1,
-    "severity": 53,
+    "severity": 52,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "dailytrust.com",
+      "domain": "siliconvalley.com",
       "reasons": [
-        "External domain (dailytrust.com)",
+        "External domain (siliconvalley.com)",
         "Single observed source"
       ]
     },
-    "url": "https://dailytrust.com/murky-road-to-2027-how-nigerias-democracy-faces-its-greatest-test-i/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.siliconvalley.com/2026/12/14/california-will-make-employers-say-when-ai-costs-workers-their-jobs-2/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915633",
+    "id": "gdelt-1338003852",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Fraud israeli skin care brands mazal group",
+    "place": "Israel",
+    "fips_country": "IS",
+    "lat": 31.5,
+    "lon": 34.75,
+    "cameo_code": "111",
+    "goldstein": -2.0,
+    "avg_tone": -4.83,
+    "num_mentions": 8,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theweek.com",
+      "reasons": [
+        "External domain (theweek.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://theweek.com/law/fraud-israeli-skin-care-brands-mazal-group",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003853",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Fraud israeli skin care brands mazal group",
+    "place": "New Mexico, United States",
+    "fips_country": "US",
+    "lat": 34.8375,
+    "lon": -106.237,
+    "cameo_code": "111",
+    "goldstein": -2.0,
+    "avg_tone": -4.83,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theweek.com",
+      "reasons": [
+        "External domain (theweek.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://theweek.com/law/fraud-israeli-skin-care-brands-mazal-group",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004158",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "crime"
+    ],
+    "title": "Article b45924cf 0e22 4ccd a530 85ba1f5d089d",
+    "place": "Arizona, United States",
+    "fips_country": "US",
+    "lat": 33.7712,
+    "lon": -111.388,
+    "cameo_code": "071",
+    "goldstein": 7.4,
+    "avg_tone": -2.61,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "tucson.com",
+      "reasons": [
+        "External domain (tucson.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://tucson.com/news/state-regional/crime-courts/article_b45924cf-0e22-4ccd-a530-85ba1f5d089d.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004263",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Fraud israeli skin care brands mazal group",
+    "place": "Houston, Texas, United States",
+    "fips_country": "US",
+    "lat": 29.7633,
+    "lon": -95.3633,
+    "cameo_code": "010",
+    "goldstein": 0.0,
+    "avg_tone": -4.83,
+    "num_mentions": 4,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theweek.com",
+      "reasons": [
+        "External domain (theweek.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://theweek.com/law/fraud-israeli-skin-care-brands-mazal-group",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004280",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "crime"
+    ],
+    "title": "Article b45924cf 0e22 4ccd a530 85ba1f5d089d",
+    "place": "Maricopa County, Arizona, United States",
+    "fips_country": "US",
+    "lat": 33.5,
+    "lon": -112.501,
+    "cameo_code": "020",
+    "goldstein": 3.0,
+    "avg_tone": -2.61,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "tucson.com",
+      "reasons": [
+        "External domain (tucson.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://tucson.com/news/state-regional/crime-courts/article_b45924cf-0e22-4ccd-a530-85ba1f5d089d.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003886",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Letter from the finger lakes",
+    "title": "Nvidia changing international business wake scandal",
     "place": "New York, United States",
     "fips_country": "US",
     "lat": 42.1497,
     "lon": -74.9384,
-    "cameo_code": "172",
+    "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": -3.81,
+    "avg_tone": -1.62,
     "num_mentions": 6,
     "num_sources": 1,
-    "severity": 53,
+    "severity": 51,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "wineandspiritsmagazine.com",
+      "domain": "theweek.com",
       "reasons": [
-        "External domain (wineandspiritsmagazine.com)",
+        "External domain (theweek.com)",
         "Single observed source"
       ]
     },
-    "url": "https://www.wineandspiritsmagazine.com/news/wine-news/letter-from-the-finger-lakes",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://theweek.com/business/nvidia-changing-international-business-wake-scandal",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337916080",
+    "id": "gdelt-1338003887",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Letter from the finger lakes",
-    "place": "Seneca Lake, New York, United States",
-    "fips_country": "US",
-    "lat": 42.6129,
-    "lon": -76.9183,
-    "cameo_code": "141",
-    "goldstein": -6.5,
-    "avg_tone": -3.81,
-    "num_mentions": 2,
-    "num_sources": 1,
-    "severity": 53,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "wineandspiritsmagazine.com",
-      "reasons": [
-        "External domain (wineandspiritsmagazine.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.wineandspiritsmagazine.com/news/wine-news/letter-from-the-finger-lakes",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915138",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Artificial intelligence eats the web the end of the internet gurus",
-    "place": "Rome, Lazio, Italy",
-    "fips_country": "IT",
-    "lat": 41.9,
-    "lon": 12.4833,
-    "cameo_code": "172",
-    "goldstein": -5.0,
-    "avg_tone": -0.26,
-    "num_mentions": 5,
-    "num_sources": 1,
-    "severity": 50,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "irishdentist.ie",
-      "reasons": [
-        "External domain (irishdentist.ie)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.irishdentist.ie/artificial-intelligence-eats-the-web-the-end-of-the-internet-gurus/24747/",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337915279",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Maritime defense firm raises seed funding",
+    "title": "Nvidia changing international business wake scandal",
     "place": "China",
     "fips_country": "CH",
     "lat": 35.0,
     "lon": 105.0,
     "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": 0.82,
+    "avg_tone": -1.62,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 51,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "theweek.com",
+      "reasons": [
+        "External domain (theweek.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://theweek.com/business/nvidia-changing-international-business-wake-scandal",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004126",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "crime"
+    ],
+    "title": "Alexander condemns attack on scotland says crime has no political membership 6.2..c1e406cff6",
+    "place": "Port-Of-Spain, Port-of-Spain, Trinidad And Tobago",
+    "fips_country": "TD",
+    "lat": 10.65,
+    "lon": -61.5167,
+    "cameo_code": "042",
+    "goldstein": 1.9,
+    "avg_tone": -1.18,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 51,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "guardian.co.tt",
+      "reasons": [
+        "External domain (guardian.co.tt)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.guardian.co.tt/news/alexander-condemns-attack-on-scotland-says-crime-has-no-political-membership-6.2.2731221.c1e406cff6",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004164",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Netanyahus bid to topple eisenkot government faces coalition public support test",
+    "place": "Washington, District of Columbia, United States",
+    "fips_country": "US",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "cameo_code": "141",
+    "goldstein": -6.5,
+    "avg_tone": -1.81,
+    "num_mentions": 1,
+    "num_sources": 1,
+    "severity": 51,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "channelafrica.co.za",
+      "reasons": [
+        "External domain (channelafrica.co.za)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.channelafrica.co.za/channelafrica/news/netanyahus-bid-to-topple-eisenkot-government-faces-coalition-public-support-test/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004485",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [
+      "crime"
+    ],
+    "title": "Alexander condemns attack on scotland says crime has no political membership 6.2..c1e406cff6",
+    "place": "United Kingdom",
+    "fips_country": "UK",
+    "lat": 54.0,
+    "lon": -4.0,
+    "cameo_code": "043",
+    "goldstein": 2.8,
+    "avg_tone": -1.18,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 51,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "guardian.co.tt",
+      "reasons": [
+        "External domain (guardian.co.tt)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.guardian.co.tt/news/alexander-condemns-attack-on-scotland-says-crime-has-no-political-membership-6.2.2731221.c1e406cff6",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003866",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Event report on insurancejournal.com",
+    "place": "Michigan, United States",
+    "fips_country": "US",
+    "lat": 43.3504,
+    "lon": -84.5603,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": -0.99,
     "num_mentions": 10,
     "num_sources": 1,
     "severity": 50,
@@ -1711,57 +3295,148 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "labusinessjournal.com",
+      "domain": "insurancejournal.com",
       "reasons": [
-        "External domain (labusinessjournal.com)",
+        "External domain (insurancejournal.com)",
         "Single observed source"
       ]
     },
-    "url": "https://labusinessjournal.com/technology/maritime-defense-firm-raises-seed-funding/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.insurancejournal.com/news/midwest/2026/12/14/895754.htm",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915655",
+    "id": "gdelt-1338003967",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Dr romesh k japra founder chairman of americans4hindus among eminent speakers at world hindu congress 2026 in mumbai",
-    "place": "Chicago, Illinois, United States",
+    "title": "Nithya raman the socialist immigrant taking on ice becomes mayor of los angeles",
+    "place": "Boyle Heights, California, United States",
     "fips_country": "US",
-    "lat": 41.85,
-    "lon": -87.6501,
-    "cameo_code": "173",
+    "lat": 34.0339,
+    "lon": -118.205,
+    "cameo_code": "172",
     "goldstein": -5.0,
-    "avg_tone": 2.86,
-    "num_mentions": 3,
+    "avg_tone": -0.9,
+    "num_mentions": 2,
     "num_sources": 1,
     "severity": 50,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "indiapost.com",
+      "domain": "english.elpais.com",
       "reasons": [
-        "External domain (indiapost.com)",
+        "External domain (english.elpais.com)",
         "Single observed source"
       ]
     },
-    "url": "https://indiapost.com/dr-romesh-k-japra-founder-chairman-of-americans4hindus-among-eminent-speakers-at-world-hindu-congress-2026-in-mumbai/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://english.elpais.com/usa/2026-12-14/nithya-raman-the-socialist-immigrant-taking-on-ice-becomes-mayor-of-los-angeles.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337915661",
+    "id": "gdelt-1338004113",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Dr romesh k japra founder chairman of americans4hindus among eminent speakers at world hindu congress 2026 in mumbai",
-    "place": "Mumbai, Maharashtra, India",
-    "fips_country": "IN",
-    "lat": 18.975,
-    "lon": 72.8258,
+    "title": "The bible says little about jesus childhood but that didnt stop medieval christians from enjoying tales of him as holy rascal",
+    "place": "Jerusalem, Israel (general), Israel",
+    "fips_country": "IS",
+    "lat": 31.7667,
+    "lon": 35.2333,
     "cameo_code": "173",
     "goldstein": -5.0,
-    "avg_tone": 2.86,
+    "avg_tone": 0.32,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "westhawaiitoday.com",
+      "reasons": [
+        "External domain (westhawaiitoday.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.westhawaiitoday.com/syndicated/the-bible-says-little-about-jesus-childhood-but-that-didnt-stop-medieval-christians-from-enjoying-tales-of-him-as-holy-rascal",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004121",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyberattack"
+    ],
+    "title": "Russia behind june cyberattack on uk energy sector says uk pm andy burnham  1",
+    "place": "United Kingdom",
+    "fips_country": "UK",
+    "lat": 54.0,
+    "lon": -4.0,
+    "cameo_code": "015",
+    "goldstein": 0.0,
+    "avg_tone": -2.88,
+    "num_mentions": 2,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "business-standard.com",
+      "reasons": [
+        "External domain (business-standard.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.business-standard.com/world-news/russia-behind-june-cyberattack-on-uk-energy-sector-says-uk-pm-andy-burnham-126121400527_1.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004123",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyberattack"
+    ],
+    "title": "Russia behind june cyberattack on uk energy sector says uk pm andy burnham  1",
+    "place": "Ukraine",
+    "fips_country": "UP",
+    "lat": 49.0,
+    "lon": 32.0,
+    "cameo_code": "112",
+    "goldstein": -2.0,
+    "avg_tone": -2.88,
+    "num_mentions": 7,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "business-standard.com",
+      "reasons": [
+        "External domain (business-standard.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.business-standard.com/world-news/russia-behind-june-cyberattack-on-uk-energy-sector-says-uk-pm-andy-burnham-126121400527_1.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338004268",
+    "source_type": "gdelt_v2",
+    "category": "unrest_security",
+    "keywords": [],
+    "title": "Utc celebrates class of 2026",
+    "place": "Chattanooga, Tennessee, United States",
+    "fips_country": "US",
+    "lat": 35.0456,
+    "lon": -85.3097,
+    "cameo_code": "173",
+    "goldstein": -5.0,
+    "avg_tone": 6.17,
     "num_mentions": 1,
     "num_sources": 1,
     "severity": 50,
@@ -1769,168 +3444,401 @@
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "indiapost.com",
+      "domain": "chattanoogan.com",
       "reasons": [
-        "External domain (indiapost.com)",
+        "External domain (chattanoogan.com)",
         "Single observed source"
       ]
     },
-    "url": "https://indiapost.com/dr-romesh-k-japra-founder-chairman-of-americans4hindus-among-eminent-speakers-at-world-hindu-congress-2026-in-mumbai/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.chattanoogan.com/2026/12/14/527277/UTC-Celebrates-Class-Of-2026.aspx",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337916081",
+    "id": "gdelt-1338004326",
     "source_type": "gdelt_v2",
     "category": "unrest_security",
     "keywords": [],
-    "title": "Ellen hanson stretches twists and distorts fabric to make paintings that mess with your head",
-    "place": "Mexico City, Distrito Federal, Mexico",
-    "fips_country": "MX",
-    "lat": 19.4342,
-    "lon": -99.1386,
+    "title": "Pokemon center flowing fists drop today etb booster tcg preorder",
+    "place": "Egypt",
+    "fips_country": "EG",
+    "lat": 27.0,
+    "lon": 30.0,
     "cameo_code": "172",
     "goldstein": -5.0,
-    "avg_tone": -0.29,
+    "avg_tone": 0.0,
+    "num_mentions": 10,
+    "num_sources": 1,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "polygon.com",
+      "reasons": [
+        "External domain (polygon.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "gdelt-1338003662",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Ghana news greda president loses 1 3m in property fraud",
+    "place": "Accra, Greater Accra, Ghana",
+    "fips_country": "GH",
+    "lat": 5.55,
+    "lon": -0.2167,
+    "cameo_code": "0214",
+    "goldstein": 3.4,
+    "avg_tone": -1.86,
     "num_mentions": 3,
     "num_sources": 1,
-    "severity": 50,
+    "severity": 49,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "creativeboom.com",
+      "domain": "graphic.com.gh",
       "reasons": [
-        "External domain (creativeboom.com)",
+        "External domain (graphic.com.gh)",
         "Single observed source"
       ]
     },
-    "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.graphic.com.gh/news/general-news/ghana-news-greda-president-loses-1-3m-in-property-fraud.html",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "gdelt-1337916082",
+    "id": "gdelt-1338003727",
     "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Blank park zoo hosts holiday market with shopping and seasonal activities",
-    "place": "Blank Park Zoo, Iowa, United States",
-    "fips_country": "US",
-    "lat": 41.5186,
-    "lon": -93.6249,
-    "cameo_code": "172",
-    "goldstein": -5.0,
-    "avg_tone": 6.83,
-    "num_mentions": 1,
-    "num_sources": 1,
-    "severity": 50,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "kcci.com",
-      "reasons": [
-        "External domain (kcci.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.kcci.com/article/blank-park-zoo-hosts-holiday-market-with-shopping-and-seasonal-activities/74689806",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916083",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Blank park zoo hosts holiday market with shopping and seasonal activities",
-    "place": "Iowa, United States",
-    "fips_country": "US",
-    "lat": 42.0046,
-    "lon": -93.214,
-    "cameo_code": "172",
-    "goldstein": -5.0,
-    "avg_tone": 6.83,
-    "num_mentions": 9,
-    "num_sources": 1,
-    "severity": 50,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "kcci.com",
-      "reasons": [
-        "External domain (kcci.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.kcci.com/article/blank-park-zoo-hosts-holiday-market-with-shopping-and-seasonal-activities/74689806",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916084",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Black women saved pop music in 2026",
-    "place": "Blue Island, Illinois, United States",
-    "fips_country": "US",
-    "lat": 41.6573,
-    "lon": -87.68,
-    "cameo_code": "173",
-    "goldstein": -5.0,
-    "avg_tone": 1.91,
-    "num_mentions": 4,
-    "num_sources": 1,
-    "severity": 50,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 30,
-      "source_count": 1,
-      "domain": "dazeddigital.com",
-      "reasons": [
-        "External domain (dazeddigital.com)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.dazeddigital.com/music/article/71508/1/black-women-saved-pop-music-in-2026",
-    "published_utc": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "gdelt-1337916140",
-    "source_type": "gdelt_v2",
-    "category": "unrest_security",
-    "keywords": [],
-    "title": "Banking finance quarterly pes legal maneuver",
+    "category": "fraud_cyber",
+    "keywords": [
+      "data breach"
+    ],
+    "title": "News deloitte us payroll data breach",
     "place": "California, United States",
     "fips_country": "US",
     "lat": 36.17,
     "lon": -119.746,
-    "cameo_code": "172",
-    "goldstein": -5.0,
-    "avg_tone": -0.96,
-    "num_mentions": 1,
+    "cameo_code": "040",
+    "goldstein": 1.0,
+    "avg_tone": -1.95,
+    "num_mentions": 10,
     "num_sources": 1,
-    "severity": 50,
+    "severity": 49,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 30,
       "source_count": 1,
-      "domain": "labusinessjournal.com",
+      "domain": "esecurityplanet.com",
       "reasons": [
-        "External domain (labusinessjournal.com)",
+        "External domain (esecurityplanet.com)",
         "Single observed source"
       ]
     },
-    "url": "https://labusinessjournal.com/special-reports/banking-finance-quarterly-pes-legal-maneuver/",
-    "published_utc": "2026-12-14T00:00:00Z"
+    "url": "https://www.esecurityplanet.com/threats/news-deloitte-us-payroll-data-breach/",
+    "published_utc": "2026-12-14T19:15:00Z"
   },
   {
-    "id": "rss-prothomalo_en-3973276",
-    "source_type": "news_prothomalo_en",
+    "id": "gdelt-1338004168",
+    "source_type": "gdelt_v2",
+    "category": "fraud_cyber",
+    "keywords": [
+      "cyberattack"
+    ],
+    "title": "Launching a cyberattack without any programming knowledge how ai lets anyone become a cybercriminal",
+    "place": "China",
+    "fips_country": "CH",
+    "lat": 35.0,
+    "lon": 105.0,
+    "cameo_code": "180",
+    "goldstein": -9.0,
+    "avg_tone": -0.9,
+    "num_mentions": 5,
+    "num_sources": 1,
+    "severity": 48,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "english.elpais.com",
+      "reasons": [
+        "External domain (english.elpais.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://english.elpais.com/technology/2026-12-14/launching-a-cyberattack-without-any-programming-knowledge-how-ai-lets-anyone-become-a-cybercriminal.html",
+    "published_utc": "2026-12-14T19:15:00Z"
+  },
+  {
+    "id": "rss-gnews_crime_global-8446809",
+    "source_type": "news_gnews_crime_global",
+    "category": "violent_assault",
+    "keywords": [
+      "arrested",
+      "police",
+      "shooting"
+    ],
+    "title": "59-year-old arrested for allegedly shooting man in head with arrow in San Jose, police say",
+    "place": "San Jose, USA",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "abc7news.com",
+      "reasons": [
+        "External domain (abc7news.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0NMclpudHBBb1czdWVfbEV6QnpFNVBTWWV3RHYtbEFjX2E4RlpWN01jNHRUZjVUdkZKeWRvVVpHeDBPUy1kbHpsZTNGRnR0dXZOckJ5eE5GQTdRR1U5N2VXMzI1ZndMMFJkankwSHhrWmxsYXkzbkFDUHRjakd5U1FzY3ZuSnYtOVk4Z0dmbnZyYWEwQmd3ZWxTUFN1SXJOajJkTWJHUFlxRGpEVUNF0gG0AUFVX3lxTFBNakI2d1pOMS1jOVpIZUxCWkprdFdYQVpyNTRfOVVXTFYwYnFfUFBRWnh0cXN3Z0lETWxHZmdTd3A4VWVuRV9pMnpzamRzdVhkWXVUZW5aYkpZWGhzRUVRZW9mdlQwTkluaUNvZ1hzUVJucWRRVFdscG9ZWGk2TkJ3REpLQmo3Q2FJbVJabXBoTzMzUmJ5aFlmaWlWeDNGcHUxNF9vcFdaV2ZlTHJfWTFBNWhXQw?oc=5",
+    "published_utc": "2026-12-14T19:08:49Z"
+  },
+  {
+    "id": "rss-aljazeera-238524",
+    "source_type": "news_aljazeera",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "Thirteen killed in Colombia\u2019s Cauca region amid wave of attacks",
+    "place": "Bogot\u00e1, Colombia",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+    "published_utc": "2026-12-14T18:51:45Z"
+  },
+  {
+    "id": "rss-gnews_cyber_fraud-8576080",
+    "source_type": "news_gnews_cyber_fraud",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Opinion | The U.S. needs a national fraud strategy to fight scammers",
+    "place": "Washington DC, USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "severity": 48,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "washingtonpost.com",
+      "reasons": [
+        "External domain (washingtonpost.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3FjRlp5cHlTeTlSRFp5UWtzdmtpM1ZOLXp6SXlocHpjUkZfLVZLYjg1akZGa0FvRDBWSF9GY3Z3Qmg0SmlPeWJBTllEVTRXNjZzR01oOUw5V2Rsa1RJT0FJZHdRLUMzQUdSdXJha28wS1lnSFN2cjdGcGtVSGd6OWFWOWtUUURfN2s1Q0VKMUFBRnYzMnhKM091TUxIQVY4SE5SRmw4ak0?oc=5",
+    "published_utc": "2026-12-14T18:28:45Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-1631970",
+    "source_type": "news_gnews_bd_crime",
+    "category": "violent_assault",
+    "keywords": [
+      "arson"
+    ],
+    "title": "Two crude bombs at the Secretariat bring back the weeks of arson",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "dailyvoa.com",
+      "reasons": [
+        "External domain (dailyvoa.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVJES2UtSlA0Q0hsc2I1NURvWmFYWGMzTlJDa05ZM0ZlWlFfdnpieUp4eUVnWlo3MVZWTU9MN211OE5na3ZEZTVKQzJGdkdkWTVnUm9oejh3YUppejVUd2dKelhIMW56RmFrYTJHbEdTUXNBeFJ3T1RhcHBBNHc0QkFGMGNmSGxjLWlDWUkyUVhXcFZoT25VSE5QeXZob2tPU0E?oc=5",
+    "published_utc": "2026-12-14T18:27:50Z"
+  },
+  {
+    "id": "rss-dhaka_tribune-7774350",
+    "source_type": "news_dhaka_tribune",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Miscreants set passenger bus on fire in Dhaka's Badda",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "dhakatribune.com",
+      "reasons": [
+        "Recognized outlet (dhakatribune.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dhakatribune.com/bangladesh/dhaka/427580/miscreants-set-passenger-bus-on-fire-in-dhaka-s",
+    "published_utc": "2026-12-14T18:21:28Z"
+  },
+  {
+    "id": "rss-bbc_world-2233305",
+    "source_type": "news_bbc_world",
     "category": "violent_assault",
     "keywords": [
       "killing"
     ],
-    "title": "Mystery behind killing of intellectuals remains unsolved: Nahid Islam",
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "place": "Kyiv, Ukraine",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-14T18:17:42Z"
+  },
+  {
+    "id": "rss-bbc_world-6725247",
+    "source_type": "news_bbc_world",
+    "category": "violent_assault",
+    "keywords": [
+      "armed attack",
+      "shooting"
+    ],
+    "title": "At least 13 killed in armed attack in Colombia, president says",
+    "place": "Bogot\u00e1, Colombia",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-14T18:16:02Z"
+  },
+  {
+    "id": "rss-bbc_world-658453",
+    "source_type": "news_bbc_world",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "severity": 71,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "bbc.co.uk",
+      "reasons": [
+        "Recognized outlet (bbc.co.uk)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "published_utc": "2026-12-14T17:53:10Z"
+  },
+  {
+    "id": "rss-gnews_crime_global-146138",
+    "source_type": "news_gnews_crime_global",
+    "category": "violent_assault",
+    "keywords": [
+      "murder"
+    ],
+    "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai",
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "severity": 71,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "nytimes.com",
+      "reasons": [
+        "External domain (nytimes.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEt0Y1NxU3VkbjZSV3J1b3FSZ3k0a3pEckNKWVBhMVJUM2FXZi04R2ktdi1uWlFiQjJQUnpNTnM2VEZnRjQ4RUhLaXhmYUxySWdJSG1jVGtUU2hIX3ltLVJQVVhUNGNOVkdWaXRSR0E3X3g5cU5IRm5VZWh2VkJyb3BCSGxVdkc4YTN0WXJHMmpvaW5YSkp3ZThNSzFZeVE?oc=5",
+    "published_utc": "2026-12-14T17:49:17Z"
+  },
+  {
+    "id": "rss-aljazeera-4412617",
+    "source_type": "news_aljazeera",
+    "category": "unrest_security",
+    "keywords": [
+      "arrest",
+      "arrested",
+      "corruption",
+      "police"
+    ],
+    "title": "UK\u2019s Metropolitan Police arrest senior officers amid corruption probe",
+    "place": "London, UK",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "severity": 53,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 75,
+      "source_count": 2,
+      "domain": "aljazeera.com",
+      "reasons": [
+        "Recognized outlet (aljazeera.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
+    "published_utc": "2026-12-14T17:39:50Z"
+  },
+  {
+    "id": "rss-prothomalo_en-3298228",
+    "source_type": "news_prothomalo_en",
+    "category": "violent_assault",
+    "keywords": [
+      "abduction"
+    ],
+    "title": "NCP leader hospitalised after alleged abduction and torture in Muksudpur",
     "place": "Dhaka, Bangladesh",
     "lat": 23.8103,
     "lon": 90.4125,
@@ -1945,36 +3853,340 @@
         "Single observed source"
       ]
     },
-    "url": "https://en.prothomalo.com/bangladesh/politics/i2gg5iktmt",
-    "published_utc": "2026-12-14T08:07:24Z"
+    "url": "https://en.prothomalo.com/bangladesh/local-news/xrb4ldev4t",
+    "published_utc": "2026-12-14T17:06:18Z"
   },
   {
-    "id": "rss-aljazeera-989454",
-    "source_type": "news_aljazeera",
+    "id": "rss-dhaka_tribune-7984551",
+    "source_type": "news_dhaka_tribune",
+    "category": "fraud_cyber",
+    "keywords": [
+      "embezzlement"
+    ],
+    "title": "Embezzlement case: Ex-BKTTC accountant Abdul Karim sentenced to 25 years",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 48,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "dhakatribune.com",
+      "reasons": [
+        "Recognized outlet (dhakatribune.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.dhakatribune.com/bangladesh/court/427570/embezzlement-case-ex-bkttc-accountant-abdul-karim",
+    "published_utc": "2026-12-14T15:42:41Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-2957147",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "arrest",
+      "police"
+    ],
+    "title": "Bangladesh Police arrest former Awami League MP and two other senior party leaders",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 56,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 3,
+      "domain": "newsonair.gov.in",
+      "reasons": [
+        "External domain (newsonair.gov.in)",
+        "Corroborated across 3 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTNRbEQyOEVtT2Mxd2RrQ1EtbDNsZFpfRXhLb1VnR0RGTklzOHhaMWdST0ptNjZ0VkozNFhadmhyR3hJVnlYcWNLaXY1LXY1Rk9peC1JV0g4d2ZVX1g3cU9seXFKYlpNeEMtdnRSUllRbXhTbEN0aXdpb2NiVUFYT01NWGFPX2x5Uldzbm04Ykt6N3VwdHhqdG9yTS1mdzNfc0ZhZU9JdkMzTmNT?oc=5",
+    "published_utc": "2026-12-14T15:42:20Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-1179514",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "BDT 66bn vehicle project underway to address acute police fleet shortage",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "en.bonikbarta.com",
+      "reasons": [
+        "External domain (en.bonikbarta.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR0puQjVkeDVvZWlVclVlRGttY2c0b0J2UG12ZzVQNkhjMFF2Zl96aTkwdUNjcy1tRW5YbGR2dTlaUGkwQTlFQXRBZGtEaldTQm1BalJwU21xY2xsT3Y4dmZYRQ?oc=5",
+    "published_utc": "2026-12-14T15:28:04Z"
+  },
+  {
+    "id": "rss-dailystar_crime-9262502",
+    "source_type": "news_dailystar_crime",
     "category": "violent_assault",
     "keywords": [
-      "killing"
+      "murder"
     ],
-    "title": "Death tolls rises after earthquake hits northwest China",
-    "place": "Beijing, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
+    "title": "Opratim murder case: Six testify in trial of two minors",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
     "severity": 68,
     "verification": {
       "tier": "SINGLE_SOURCE",
       "confidence_score": 60,
       "source_count": 1,
-      "domain": "aljazeera.com",
+      "domain": "thedailystar.net",
       "reasons": [
-        "Recognized outlet (aljazeera.com)",
+        "Recognized outlet (thedailystar.net)",
         "Single observed source"
       ]
     },
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-    "published_utc": "2026-12-14T05:17:33Z"
+    "url": "https://www.thedailystar.net/news/crime-justice/news/opratim-murder-case-six-testify-trial-two-minors-4360876",
+    "published_utc": "2026-12-14T14:58:25Z"
   },
   {
-    "id": "rss-bbc_world-7298970",
+    "id": "rss-gnews_cyber_fraud-5790773",
+    "source_type": "news_gnews_cyber_fraud",
+    "category": "fraud_cyber",
+    "keywords": [
+      "fraud"
+    ],
+    "title": "Office of Public Affairs | Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+    "place": "Madrid, Spain",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "severity": 48,
+    "verification": {
+      "tier": "CORROBORATED",
+      "confidence_score": 70,
+      "source_count": 1,
+      "domain": "justice.gov",
+      "reasons": [
+        "Official government/institutional domain",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTBQQ1NYSVhWWm53bzE2UDJwOUpDcTRPMTM3YVV5ZUhFTUhQOXpCQTBUdjBMeWZVWjRtV3NNSlFjZHljM1RNWVpyd1o1YkdpMmxoMGdSb0EtQ1EzWTBuQWZsLWNmX1FmWFkwTWhTSm1zWFNMbG1Rem0tNDVmTHQ0T1E2eld5ek13Ymo4NU85Y1hPN1VJd2pvdFc2LW5aTzFLcFVZSkhR?oc=5",
+    "published_utc": "2026-12-14T14:50:05Z"
+  },
+  {
+    "id": "rss-gnews_crime_global-3315520",
+    "source_type": "news_gnews_crime_global",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "Sister remembers Aurora man killed in Milwaukee mosque shooting as 'hero'",
+    "place": "Chicago, USA",
+    "lat": 41.8781,
+    "lon": -87.6298,
+    "severity": 71,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "abc7chicago.com",
+      "reasons": [
+        "External domain (abc7chicago.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVlwdF9BajFzbzhBOXhMcTlrQkRJWjgyZnNDWmwxaEhpeHYxbko3SE1wRERvb08yQ2JRS1I1c19GdktUQkNHTDB6d0JBbVFiQTk2bkVKbTBmUG5ZbnVBZlhnTUJmODI2UDRpWmlGQ0RQMmp5WERPMmd4X3V4dkRsQjVSOXdEVnNZaTNhaVhNbFYxRmF4VlFNb1hZOHloYjczc181ZVdyY9IBrAFBVV95cUxPTUFTV0lqeUhxMEVneU5NU09yUkJiLWY0SUQ2Y0Fid2ZJdUVIUkFrdnR2QTNSVDBpbkp0NS1SNzhyNzVhSzAwU1dMZlFPTzE3WE44U1doRHJGb0RBVGlEb0tuclg5SklEN0Q2czF3aHhPbjdnZm5lbTJCa2VwblZ2S09TQlphcndKMDdsQnYxbkdXRzhZc2NvTEo4VHBCTWRTamN0Z1I1T2tid2xv?oc=5",
+    "published_utc": "2026-12-14T14:49:34Z"
+  },
+  {
+    "id": "rss-gnews_crime_global-8437706",
+    "source_type": "news_gnews_crime_global",
+    "category": "violent_assault",
+    "keywords": [
+      "shooting"
+    ],
+    "title": "1 killed in Houston drive-by shooting at birthday party on Blueberry Street",
+    "place": "Houston, USA",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "severity": 68,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "fox26houston.com",
+      "reasons": [
+        "External domain (fox26houston.com)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzJGam1UdEVHc1U5SVJNOFdUVVRuRk9HV2xDSkdvVTN5ZE9WM29OcEc3Yk5TZ3M4azk0TTk0VWdmT1I4VFFJRnVmYjJQTGZRNTI1YW5nV2w5WFotZGxWTnF6UHljdS13MlhzcUpzV1hCQTJNRnV2al9id0NnOUliZlB6UHRidHN6eTVQVlBMT0EyQjdHZ2Y1RUIzUG8wdWMyS3fSAacBQVVfeXFMTVBCNFZPWkRURXJLdnYzZXR4UUt4bVBwTmhtN2ZZVTZJSnFGYjRoSkt0X002MHpRTEhraEtDMGFhdC0tb1d5VFVXdEhzR1R4WXh4RTJiVjRhQnB2QlBRZHRKckhUUXdURTNYaHJaMEEtUkxKWEJqLXBWVUJlUGVwZG1BdV8taUZKLUhwY3gtS0wzNlZDUmE0QXZpX0cyQ1h6NmQyanRKcHc?oc=5",
+    "published_utc": "2026-12-14T14:02:20Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-4397082",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "gang",
+      "police"
+    ],
+    "title": "Bangladesh to Deploy 317 Troops, Police to Haiti Gang Suppression Force",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "thedefensepost.com",
+      "reasons": [
+        "External domain (thedefensepost.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCTTUtZGlKdU8yWk9WNy0wY25hTmpnUTRRU0ZucU5MLWp6RWwydmhhZDVDMEtMWWE3UVhQSm1DN0xLODBGMzR1RmtLTHFLMFNVSFE0UTBvX00tRGNIcE9EY0JiOU91NGEwbl9YOUQ5VQ?oc=5",
+    "published_utc": "2026-12-14T10:00:20Z"
+  },
+  {
+    "id": "rss-dailystar_crime-7157542",
+    "source_type": "news_dailystar_crime",
+    "category": "bribery_extortion",
+    "keywords": [
+      "extortion",
+      "gang"
+    ],
+    "title": "Man abducted from fair, shot and abandoned on bridge in Khulna",
+    "place": "Khulna, Bangladesh",
+    "lat": 22.8456,
+    "lon": 89.5403,
+    "severity": 52,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 60,
+      "source_count": 1,
+      "domain": "thedailystar.net",
+      "reasons": [
+        "Recognized outlet (thedailystar.net)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://www.thedailystar.net/news/crime-justice/news/man-abducted-fair-shot-and-abandoned-bridge-khulna-4360681",
+    "published_utc": "2026-12-14T09:56:57Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-4025017",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Bangladesh, Maldives sign two MoUs to strengthen police cooperation",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "bssnews.net",
+      "reasons": [
+        "External domain (bssnews.net)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUQmh5cnc1LUdaalF3aF8wQTlTTG9uT0ZqbFhzNmE4WjZlUk9qMVR3ZFZCSWVsU0JVYXpielctbklHNkxJZlhMaGdfMA?oc=5",
+    "published_utc": "2026-12-14T09:41:02Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-2709615",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "arrest",
+      "police"
+    ],
+    "title": "Dhaka police arrest 509, including 57 linked to banned groups",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "thefinancialexpress.com.bd",
+      "reasons": [
+        "External domain (thefinancialexpress.com.bd)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY29aTFdpazVadkgxLTRfVi1WZVJvUmZkOWxIbjJhZC05QzR4MFNvZDhiN19uTi16REZDM20ydFRqeG11dnZfeU1ob1UtYTZLaC1nSWdhMHd6ODFIQ0lwTHZ6RHJqWlVndnA5RkJxd1RJb3B1WlRCXy1hdXY0clZoZkpKZTkzMFpDNHFaa1lzbWdVYVltZi1uN21zb1pHaTJMNEZrQm9wZw?oc=5",
+    "published_utc": "2026-12-14T04:36:01Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-5088399",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Bangladesh prepares to send 317 soldiers and police officers to Haiti",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "antigua.news",
+      "reasons": [
+        "External domain (antigua.news)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXlDWWJBWDFfZjk2QjZQU0RuMkg3WjFrSnJ0YzhwenByOU5oUTZBdHhXV0xWWnI0bXpDV0tKOC1oUW5aUi1TS0xqWEhpSURPcS1WMHpSMTRuSGRpWmpZV0tFeXc3bVE0ZmFjTFRXUUJRX2l5MDl2R0t5LUN6RWZyNGtVWUltYXF1MlI4dm9FbjJWbU1tZFE?oc=5",
+    "published_utc": "2026-12-14T04:30:55Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-791819",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Bangladesh to deploy 317 military and police personnel to Haiti",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 59,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "thestkittsnevisobserver.com",
+      "reasons": [
+        "External domain (thestkittsnevisobserver.com)",
+        "Corroborated across 4 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHptRmxWclgxWXFnbmN4eEZmOVN3MHFYUFR1QTNyQXpyM010RWN1TGtTOWQ5SFhtdDBBTFhiU1U3MlVkS2lMeVNrZ2NkdWR3QlZKQjlnM2hJeVc5bmNNWnRxM2JYMGdQRWppNlFFY01iZnlJbU5mVE9mRnlZRmtmR3hVMFNxZ1FIcEgxdE9CX1FFZF9GV2FvZlNfUGtRLVpBNzlnaHQxRQ?oc=5",
+    "published_utc": "2026-12-14T03:53:47Z"
+  },
+  {
+    "id": "rss-bbc_world-9156477",
     "source_type": "news_bbc_world",
     "category": "violent_assault",
     "keywords": [
@@ -1999,7 +4211,7 @@
     "published_utc": "2026-12-14T01:45:17Z"
   },
   {
-    "id": "rss-bbc_asia-918376",
+    "id": "rss-bbc_asia-3853933",
     "source_type": "news_bbc_asia",
     "category": "violent_assault",
     "keywords": [
@@ -2024,57 +4236,32 @@
     "published_utc": "2026-12-14T01:45:17Z"
   },
   {
-    "id": "rss-bbc_asia-4612407",
-    "source_type": "news_bbc_asia",
-    "category": "violent_assault",
+    "id": "rss-gnews_bd_crime-2890998",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
     "keywords": [
-      "killing"
+      "police"
     ],
-    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-    "place": "Washington DC, USA",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "severity": 68,
+    "title": "Bangladesh to deploy 317 military and police personnel to Haiti",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 59,
     "verification": {
       "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
+      "confidence_score": 55,
+      "source_count": 4,
+      "domain": "caribbeannationalweekly.com",
       "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
+        "External domain (caribbeannationalweekly.com)",
+        "Corroborated across 4 sources"
       ]
     },
-    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-    "published_utc": "2026-12-13T19:22:18Z"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmxEZ2c4c2FEMkhaYm1OclpCRHd0MWhBaTZQbW9oWGpEWXhJcUlOSmJCQUxPbnBadGRrZ09ubkRwaUlwVkRFRG03OW5qUFNlVWtrRG54NXRycFNxblEtdmZhZDBnMnRSRUJLVy1GX2FhZ19TOXNyVk1IeVNjc0VhQ0Z4V0lfVnhmVUcyRnkwVWZzd2NuLVFZaXAzTFQxRjZmdGNNLUhiQWpNWkxSNnc?oc=5",
+    "published_utc": "2026-12-14T00:44:00Z"
   },
   {
-    "id": "rss-bbc_world-4589557",
-    "source_type": "news_bbc_world",
-    "category": "violent_assault",
-    "keywords": [
-      "shooting"
-    ],
-    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-    "place": "Canberra, Australia",
-    "lat": -35.2809,
-    "lon": 149.13,
-    "severity": 68,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "bbc.co.uk",
-      "reasons": [
-        "Recognized outlet (bbc.co.uk)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "published_utc": "2026-12-13T19:02:42Z"
-  },
-  {
-    "id": "rss-bbc_asia-4589557",
+    "id": "rss-bbc_asia-8187598",
     "source_type": "news_bbc_asia",
     "category": "violent_assault",
     "keywords": [
@@ -2099,7 +4286,83 @@
     "published_utc": "2026-12-13T19:02:42Z"
   },
   {
-    "id": "rss-bbc_asia-5877796",
+    "id": "rss-gnews_bd_crime-8631948",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "DMP asks traffic police not to fine vehicles for using regular fog lights",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "tbsnews.net",
+      "reasons": [
+        "External domain (tbsnews.net)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW5UakpNdXZ1UnRQbTdGTWZwWTZieFFjMDE4SmFSVjlWVmF4SDdONm1SSnc5SVZHMzVseDdRel9CQlc5YVFSa0dseGVCM1Rodkptc1BlT3dZSklpSzNHSm9yVUt5c3c0Y3BWQUtPUGVZR1UxLWw3S29vNGpPQWdkMFJMZHRPd1pqa1pELS1KUXZXSVRhSjdKbXEyYWxxd091czVVcWVCaXJ1ZlltdWc?oc=5",
+    "published_utc": "2026-12-13T10:53:36Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-2164851",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "police"
+    ],
+    "title": "Ruling BNP can 'rein in' Hasina's Awami League without police help: Bangladesh minister",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 53,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 45,
+      "source_count": 2,
+      "domain": "newindianexpress.com",
+      "reasons": [
+        "External domain (newindianexpress.com)",
+        "Corroborated across 2 sources"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkExUFBYZm1jeEkwektCZ0FqZjdCQ2NoTThVelBDS1V2SGJkUkM5aC1nei1yUnc1YTVMRDhnbk1sclVqYWl2NTdKdVFxNGV2c0RXZS14T1kzVmVDVkNaSkxLMWN4dnVBMmEteHQ0XzlnUVFhdEV2ODRxX1dXc1Vod3E1eWZINUstM3FDNzVEbm52QjV0Q2hjMHNUck5yVmUyUEQ3cmxOUWtPU0ZBMXVIUUVqSEQwZUNHd3MxM2s4VjJ6RFJHMkdkUnNoR3NrdW_SAdwBQVVfeXFMTllpX1FZR0x1cE9fVUN4N2VNSTNnUzRabDI0T0J3RFVxQWU0eUF5emRjVEkxZHV1ZXFmcXRxb09JRWVkZmFzT0FrR3ZXY1p2eG16NkxNSUtsbW5hdnNENTJJR0dRY1BmNUV1blNMQ1J2cVJjU01LWEJjOFpCWmpyZlhtOGxRc3ZCRUNNR0FNNTU3NUFpbm1QUFhoRTMxNFpBY1R6X2FEZkg2QVBZdklNN09ySXFvcWVkNHpCUlRYSW1rajhDUEY4aURCVTltTzVqVHNHbktEUDRyWk5iTQ?oc=5",
+    "published_utc": "2026-12-13T08:12:33Z"
+  },
+  {
+    "id": "rss-gnews_bd_crime-1499662",
+    "source_type": "news_gnews_bd_crime",
+    "category": "unrest_security",
+    "keywords": [
+      "arrested",
+      "crackdown"
+    ],
+    "title": "406 arrested in 24-hour crackdown across Dhaka",
+    "place": "Dhaka, Bangladesh",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "severity": 50,
+    "verification": {
+      "tier": "SINGLE_SOURCE",
+      "confidence_score": 30,
+      "source_count": 1,
+      "domain": "newagebd.net",
+      "reasons": [
+        "External domain (newagebd.net)",
+        "Single observed source"
+      ]
+    },
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMk4wQzRpazZVUi04ZUJxM1p1eXFDcDhHalNIVFlDUjNYTXVxVU9oaE9uUjRJOFdiY1hHTGJ4UE5LVFNTMmNwR0wycnF2RnlwaHgzOHlZZ01tcUo1X0FCcVRiYlNnZENRZ1pMcVR1aV9IdVRHQkU0MUFiZncwSWt3XzRadDNKQzN5V2RKMGhyeDRFZw?oc=5",
+    "published_utc": "2026-12-12T13:07:00Z"
+  },
+  {
+    "id": "rss-bbc_asia-1420859",
     "source_type": "news_bbc_asia",
     "category": "violent_assault",
     "keywords": [
@@ -2124,7 +4387,7 @@
     "published_utc": "2026-12-10T23:43:05Z"
   },
   {
-    "id": "rss-bbc_asia-8480005",
+    "id": "rss-bbc_asia-5263884",
     "source_type": "news_bbc_asia",
     "category": "violent_assault",
     "keywords": [
@@ -2149,7 +4412,7 @@
     "published_utc": "2026-12-10T12:21:28Z"
   },
   {
-    "id": "rss-bbc_asia-7168941",
+    "id": "rss-bbc_asia-9829761",
     "source_type": "news_bbc_asia",
     "category": "fraud_cyber",
     "keywords": [
@@ -2172,30 +4435,5 @@
     },
     "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
     "published_utc": "2026-12-10T11:25:53Z"
-  },
-  {
-    "id": "rss-dailystar-5978103",
-    "source_type": "news_dailystar",
-    "category": "violent_assault",
-    "keywords": [
-      "assault"
-    ],
-    "title": "CU sexual assault: Fingers pointed at BCL men",
-    "place": "Dhaka, Bangladesh",
-    "lat": 23.8103,
-    "lon": 90.4125,
-    "severity": 68,
-    "verification": {
-      "tier": "SINGLE_SOURCE",
-      "confidence_score": 60,
-      "source_count": 1,
-      "domain": "thedailystar.net",
-      "reasons": [
-        "Recognized outlet (thedailystar.net)",
-        "Single observed source"
-      ]
-    },
-    "url": "https://www.thedailystar.net/news/bangladesh/crime-justice/news/cu-sexual-assault-fingers-pointed-bcl-men-3076216",
-    "published_utc": "2022-07-21T21:00:00Z"
   }
 ]

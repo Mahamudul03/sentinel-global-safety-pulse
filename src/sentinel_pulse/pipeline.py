@@ -77,6 +77,11 @@ def run_ingest_pipeline(data_dir: Path, skip_network: bool = False) -> dict[str,
         except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
             wb_status = f"fallback ({type(exc).__name__})"
 
+    # Prioritize crime & safety matched articles cleanly so general non-crime noise never saturates
+    matched_news = [a for a in news_articles if isinstance(a, dict) and a.get("safety_matched")]
+    filtered_news = matched_news if len(matched_news) >= 18 else news_articles
+    filtered_news = sorted(filtered_news, key=lambda a: str(a.get("published_utc") or ""), reverse=True)
+
     # Combine geolocated safety news items with GDELT map points for unified geospatial canvas
     geo_news = [
         {
@@ -93,18 +98,21 @@ def run_ingest_pipeline(data_dir: Path, skip_network: bool = False) -> dict[str,
             "url": a["url"],
             "published_utc": a["published_utc"],
         }
-        for a in news_articles
-        if a.get("lat") is not None and a.get("lon") is not None and a.get("safety_matched")
+        for a in filtered_news
+        if a.get("lat") is not None and a.get("lon") is not None
     ]
     seen_ids: set[str] = set()
     map_events: list[dict[str, object]] = []
-    for item in gdelt_events + geo_news:
+    for item in geo_news + gdelt_events:
         item_id = str(item.get("id") or "")
         if item_id and item_id in seen_ids:
             continue
         if item_id:
             seen_ids.add(item_id)
         map_events.append(item)
+
+    map_events.sort(key=lambda e: str(e.get("published_utc") or ""), reverse=True)
+    news_articles = filtered_news
 
     corpus_texts = [str(e.get("title", "")) for e in map_events] + [str(n.get("title", "")) for n in news_articles]
     trending_keywords = extract_trending_keywords(corpus_texts, limit=14)
