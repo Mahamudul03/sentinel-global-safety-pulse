@@ -42,6 +42,7 @@
     countdown: 30,
     lastGdeltBrowserSweepTs: 0,
     lastLiveStreamTs: 0,
+    lastGdeltZipUrl: "",
     liveStreamUpdatedUtc: "",
     streamCursor: 0,
     browserDynamicArticles: [],
@@ -382,7 +383,18 @@
     const wrap = el("keyword-pills");
     wrap.replaceChildren();
     const base = state.meta.base_keywords || [];
-    const trending = state.meta.trending_keywords || [];
+    const baseSet = new Set(base);
+    const freq = new Map();
+    (state.meta.trending_keywords || []).forEach((t) => freq.set(t.keyword, t.count));
+
+    const stop = new Set(["about", "after", "their", "there", "these", "which", "where", "could", "would", "today", "report", "news"]);
+    [...state.browserDynamicArticles, ...state.browserDynamicEvents].forEach((item) => {
+      const toks = new Set((String(item.title || "").toLowerCase().match(/[a-z]{5,}/g) || []).filter((w) => !stop.has(w)));
+      toks.forEach((tok) => freq.set(tok, (freq.get(tok) || 0) + 1));
+    });
+    const trending = Array.from(freq.entries())
+      .map(([keyword, count]) => ({ keyword, count, kind: baseSet.has(keyword) ? "base" : "adaptive" }))
+      .sort((a, b) => b.count - a.count);
 
     const makePill = (kw, label, extraClass = "") => {
       const b = document.createElement("button");
@@ -447,7 +459,7 @@
     });
 
     if (state.liveStreamUpdatedUtc) {
-      el("sync-status-chip").textContent = `LIVE WIRE: ${state.liveStreamUpdatedUtc.slice(11, 19)} UTC (+${state.browserDynamicArticles.length} live)`;
+      el("sync-status-chip").textContent = `LIVE GDELT: ${state.liveStreamUpdatedUtc.slice(11, 19)} UTC (+${state.browserDynamicEvents.length} map / +${state.browserDynamicArticles.length} wire)`;
     } else if (state.meta.generated_utc) {
       el("sync-status-chip").textContent = `Synced: ${state.meta.generated_utc.slice(11, 16)} UTC`;
     } else {
@@ -787,47 +799,168 @@
     },
   ];
 
-  async function fetchLiveBrowserStreams(forceInitial = false) {
-    const streams = forceInitial
-      ? LIVE_RSS_STREAMS.slice(0, 3)
-      : [LIVE_RSS_STREAMS[state.streamCursor % LIVE_RSS_STREAMS.length]];
-    state.streamCursor = (state.streamCursor + 1) % LIVE_RSS_STREAMS.length;
-
-    const results = await Promise.allSettled(
-      streams.map(async (st) => {
-        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(st.rss)}`;
-        const resp = await fetch(apiUrl);
-        if (!resp.ok) return [];
-        const data = await resp.json();
-        return (data.items || []).slice(0, 12).map((it) =>
-          classifyAndGeocodeItem(it.title, it.link, it.pubDate, st.region, st.label)
-        );
-      })
-    );
-
-    const newArts = [];
-    const newEvs = [];
-    results.forEach((r) => {
-      if (r.status === "fulfilled" && Array.isArray(r.value)) {
-        r.value.forEach((pair) => {
-          newArts.push(pair.article);
-          if (pair.event) newEvs.push(pair.event);
-        });
+  async function unzipGdeltSingleCsv(zipBuf) {
+    const dv = new DataView(zipBuf.buffer);
+    let cdOff = -1;
+    for (let i = zipBuf.length - 22; i >= Math.max(0, zipBuf.length - 65557); i--) {
+      if (zipBuf[i] === 0x50 && zipBuf[i + 1] === 0x4b && zipBuf[i + 2] === 0x05 && zipBuf[i + 3] === 0x06) {
+        cdOff = zipBuf[i + 16] | (zipBuf[i + 17] << 8) | (zipBuf[i + 18] << 16) | (zipBuf[i + 19] << 24);
+        break;
       }
-    });
+    }
+    if (cdOff < 0) return "";
+    const compSize = dv.getUint32(cdOff + 20, true);
+    const locOff = dv.getUint32(cdOff + 42, true);
+    const fnLen = dv.getUint16(locOff + 26, true);
+    const exLen = dv.getUint16(locOff + 28, true);
+    const compStart = locOff + 30 + fnLen + exLen;
+    const rawSlice = zipBuf.slice(compStart, compStart + compSize);
+    if (typeof DecompressionStream === "undefined") return "";
+    const stream = new Blob([rawSlice]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    return await new Response(stream).text();
+  }
 
-    if (newArts.length) {
+  function slugToHeadlineClient(url) {
+    try {
+      const path = new URL(url).pathname.replace(/^\/+|\/+$/g, "");
+      if (!path) return "";
+      const seg = path.split("/").sort((a, b) => b.length - a.length)[0] || "";
+      const clean = seg.replace(/\.(html?|php|aspx?|cms)$/i, "").replace(/[-_]+/g, " ").replace(/\b\d{5,}\b/g, "").trim();
+      return clean.length >= 10 ? clean.charAt(0).toUpperCase() + clean.slice(1, 130) : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  async function fetchLiveGdeltBrowserStream(force = false) {
+    try {
+      const manifestResp = await fetch(`https://data.gdeltproject.org/gdeltv2/lastupdate.txt?t=${Date.now()}`);
+      if (!manifestResp.ok) return false;
+      const manifest = await manifestResp.text();
+      const line = manifest.split(/\r?\n/).find((l) => l.includes(".export.CSV.zip"));
+      if (!line) return false;
+      const zipUrl = line.trim().split(/\s+/)[2].replace("http://", "https://");
+      if (!force && zipUrl === state.lastGdeltZipUrl) return false;
+      if (state.meta.gdelt_source === zipUrl && state.browserDynamicEvents.length > 0 && !force) return false;
+
+      const zResp = await fetch(zipUrl);
+      if (!zResp.ok) return false;
+      const csvText = await unzipGdeltSingleCsv(new Uint8Array(await zResp.arrayBuffer()));
+      if (!csvText) return false;
+
+      state.lastGdeltZipUrl = zipUrl;
+      const rows = csvText.split(/\r?\n/);
+      const liveEvs = [];
+      const liveArts = [];
+      const seen = new Set();
+
+      for (const lineRow of rows) {
+        const cols = lineRow.split("\t");
+        if (cols.length <= 60) continue;
+        const cameo = (cols[26] || "").trim();
+        const place = (cols[52] || "").trim();
+        const lat = parseFloat(cols[56]);
+        const lon = parseFloat(cols[57]);
+        const url = (cols[60] || "").trim();
+        if (!place || !url || Number.isNaN(lat) || Number.isNaN(lon) || (lat === 0 && lon === 0)) continue;
+
+        const headline = slugToHeadlineClient(url);
+        if (!headline) continue;
+        const lower = `${headline} ${url}`.toLowerCase();
+        const isCrime =
+          /(crime|robbery|shooting|gunfire|murder|homicide|assault|fraud|scam|cybercrime|ransomware|bribery|extortion|arrested|police|smuggl|kidnap|theft|burglary|hoax|disinfo)/.test(
+            lower
+          ) || cameo.startsWith("18") || cameo.startsWith("19") || cameo.startsWith("20");
+        if (!isCrime) continue;
+
+        let host = "Global Wire";
+        try {
+          host = new URL(url).hostname.replace(/^www\./, "");
+        } catch (_) {}
+        const dedupeKey = `${host}:${Math.round(lat * 10)}:${Math.round(lon * 10)}`;
+        if (seen.has(dedupeKey)) continue;
+        seen.add(dedupeKey);
+
+        const classified = classifyAndGeocodeItem(headline, url, cols[59] || "", place, `GDELT 15m · ${host}`);
+        const d14 = (cols[59] || "").trim();
+        const isoTs =
+          d14.length === 14 && /^\d+$/.test(d14)
+            ? `${d14.slice(0, 4)}-${d14.slice(4, 6)}-${d14.slice(6, 8)}T${d14.slice(8, 10)}:${d14.slice(10, 12)}:${d14.slice(12, 14)}Z`
+            : new Date().toISOString();
+
+        const sev = Number(classified.article.severity || 65);
+        liveEvs.push({
+          id: `gdelt-browser-${cols[0]}`,
+          source_type: "gdelt_live_browser",
+          category: classified.article.category,
+          keywords: classified.article.keywords,
+          title: headline,
+          place,
+          lat,
+          lon,
+          severity: sev,
+          verification: { tier: "SINGLE_SOURCE", confidence_score: 58 },
+          url,
+          published_utc: isoTs,
+        });
+        liveArts.push({
+          ...classified.article,
+          id: `gdelt-art-${cols[0]}`,
+          source_name: `GDELT 15m · ${host}`,
+          place,
+          lat,
+          lon,
+          published_utc: isoTs,
+        });
+        if (liveEvs.length >= 90) break;
+      }
+
+      if (liveEvs.length) {
+        const evMap = new Map();
+        [...liveEvs, ...state.browserDynamicEvents].forEach((e) => evMap.set(e.id, e));
+        state.browserDynamicEvents = Array.from(evMap.values()).slice(0, 120);
+
+        const artMap = new Map();
+        [...liveArts, ...state.browserDynamicArticles].forEach((a) => artMap.set(a.id, a));
+        state.browserDynamicArticles = Array.from(artMap.values()).slice(0, 90);
+
+        state.liveStreamUpdatedUtc = liveEvs[0].published_utc || new Date().toISOString();
+        renderAll();
+        return true;
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  async function fetchLiveBrowserStreams(forceInitial = false) {
+    // 1. Primary zero-limit GDELT 15-min global live stream directly unzipped in browser
+    await fetchLiveGdeltBrowserStream(forceInitial);
+
+    // 2. Gentle single RSS2JSON overlay (10-min cooldown so free quota never gets 429)
+    try {
+      const lastRssTs = Number(sessionStorage.getItem("sentinel_last_rss_ts") || "0");
+      if (Date.now() - lastRssTs < 600000 && !forceInitial) return;
+      sessionStorage.setItem("sentinel_last_rss_ts", String(Date.now()));
+      const st = LIVE_RSS_STREAMS[state.streamCursor % LIVE_RSS_STREAMS.length];
+      state.streamCursor = (state.streamCursor + 1) % LIVE_RSS_STREAMS.length;
+      const resp = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(st.rss)}`);
+      if (!resp.ok) return;
+      const data = await resp.json();
+      if (data.status !== "ok" || !Array.isArray(data.items) || !data.items.length) return;
+      const parsed = data.items.slice(0, 12).map((it) =>
+        classifyAndGeocodeItem(it.title, it.link, it.pubDate, st.region, st.label)
+      );
       const artMap = new Map();
-      [...newArts, ...state.browserDynamicArticles].forEach((a) => artMap.set(a.id, a));
-      state.browserDynamicArticles = Array.from(artMap.values()).slice(0, 60);
+      [...parsed.map((p) => p.article), ...state.browserDynamicArticles].forEach((a) => artMap.set(a.id, a));
+      state.browserDynamicArticles = Array.from(artMap.values()).slice(0, 90);
 
       const evMap = new Map();
-      [...newEvs, ...state.browserDynamicEvents].forEach((e) => evMap.set(e.id, e));
-      state.browserDynamicEvents = Array.from(evMap.values()).slice(0, 80);
+      [...parsed.map((p) => p.event).filter(Boolean), ...state.browserDynamicEvents].forEach((e) => evMap.set(e.id, e));
+      state.browserDynamicEvents = Array.from(evMap.values()).slice(0, 120);
 
       state.liveStreamUpdatedUtc = new Date().toISOString();
       renderAll();
-    }
+    } catch (_) {}
   }
 
   async function runKeywordSweep(keyword) {
