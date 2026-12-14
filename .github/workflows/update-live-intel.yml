@@ -68,6 +68,9 @@ jobs:
         with:
           path: dist
 
+      - name: Wait briefly for artifact index replication
+        run: sleep 6
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

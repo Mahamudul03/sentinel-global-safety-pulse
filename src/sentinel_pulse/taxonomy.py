@@ -172,7 +172,7 @@ _STOPWORDS = {
     "using", "video", "watch", "were", "what", "when", "where", "which", "while",
     "will", "with", "world", "would", "years", "year", "news", "breaking", "update",
     "forest", "fire", "wildfire", "earthquake", "anniversary", "south", "north",
-    "east", "west", "australia", "india", "china", "times", "post", "daily",
+    "east", "west", "australia", "india", "china", "times", "post",
 }
 
 
