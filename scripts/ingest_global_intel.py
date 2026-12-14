@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """CLI entrypoint to refresh open-source intelligence feeds and build GitHub Pages bundle."""
 
 from __future__ import annotations

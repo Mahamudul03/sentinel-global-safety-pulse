@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Sanitize and append a moderated GitHub Issue payload into data/community_reports.json."""
 
 from __future__ import annotations
